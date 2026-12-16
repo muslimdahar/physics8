@@ -1,0 +1,901 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>بحر الفيزياء · ملزمة الفيزياء للصف الثاني المتوسط</title>
+<meta name="claude:search" content="ملزمة فيزياء تفاعلية للصف الثاني المتوسط (المنهج العراقي) بعنوان بحر الفيزياء، صُممت لحسن مسلم وأعدها المهندس مسلم الدهر. صفحات A4 مع مصغّرات وأدوات قلم وتظليل، وغلاف بحري أزرق بعنوان ذهبي. فيها حتى الآن الفصل الثاني قوانين الحركة: قوانين نيوتن الثلاثة والقصور الذاتي، والجاذبية والوزن والسقوط الحر ومركز الثقل، مع أسئلة محلولة وستة مختبرات تفاعلية.">
+<meta name="theme-color" content="#021430">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="بحر الفيزياء">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=Crimson+Text:ital,wght@1,400;1,600&family=Tajawal:wght@800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="book.css?v=2">
+<style>
+/* ===== physics palette: deeper ocean blue than the chemistry booklet ===== */
+:root{--deep:#021430;--navy:#0a2c5e;--sea:#0d4f8f;--teal:#1270b5;--turq:#38bdf8;--foam:#cfeafe}
+.side{background:#06203f}.stab{background:#06203f}
+.rh{background:linear-gradient(90deg,#e8f3fd,#d6e9fa)}
+.th.on .box{outline-color:#38bdf8}
+.tg.lab{display:inline-block;position:static;inset:auto;z-index:auto;flex-direction:row;color:#fff;background:#0e7490}
+@media print{.tg.lab{display:inline-block!important}}
+.tg.law{background:#1d4ed8}.tg.tmr{background:#b45309}.tg.act{background:#0369a1}
+/* ===== cover ===== */
+.cover{background:#021430;color:#fff}
+.cover>svg.art{position:absolute;inset:0;width:100%;height:100%}
+.cover:after{content:"";position:absolute;left:0;right:0;bottom:0;height:280px;background:linear-gradient(to bottom,rgba(2,16,38,0),rgba(2,16,38,.72) 42%,rgba(1,10,26,.96));pointer-events:none}
+.cv-top{position:absolute;top:178px;left:0;right:0;text-align:center;z-index:1}
+.cv-ttl{display:inline-block}
+.cv-title{margin:0;font:800 104px/1.25 Tajawal,"IBM Plex Sans Arabic",sans-serif!important;background:linear-gradient(180deg,#fbe7a6 0%,#e7bd5e 45%,#b8862f 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 4px 14px rgba(0,0,0,.45))}
+.cv-en{display:block;margin:-4px 0 18px;font:300 25px/1.2 Inter,sans-serif;color:#f1d48c;text-transform:uppercase;white-space:nowrap;text-align:center;opacity:.95}
+.cv-en span{letter-spacing:14px;margin-right:-14px}
+.cv-sub{font:600 25px/1.4 "IBM Plex Sans Arabic",sans-serif;color:#f4ecd6;text-shadow:0 2px 14px rgba(0,0,0,.45)}
+.cv-yr{margin-top:4px;font:500 13px Inter,sans-serif;color:rgba(226,184,98,.85);letter-spacing:3px}
+.cv-by{position:absolute;bottom:66px;left:0;right:0;text-align:center;z-index:1}
+.cv-by .lbl{display:flex;align-items:center;gap:14px;margin:0 220px;color:#e2b862;font:700 14px "IBM Plex Sans Arabic",sans-serif}
+.cv-by .lbl:before{content:"";flex:1;height:1px;background:linear-gradient(to left,rgba(226,184,98,0),rgba(226,184,98,.7))}
+.cv-by .lbl:after{content:"";flex:1;height:1px;background:linear-gradient(to right,rgba(226,184,98,0),rgba(226,184,98,.7))}
+.cv-name{font:800 42px/1.35 Tajawal,"IBM Plex Sans Arabic",sans-serif;color:#f4ecd6;margin-top:2px;text-shadow:0 3px 18px rgba(0,0,0,.5)}
+.cv-foot{position:absolute;bottom:26px;left:0;right:0;text-align:center;font-size:14px;color:rgba(186,226,253,.88);z-index:1}
+.cv-foot b{color:#e2b862;font-weight:700}
+/* ===== front pages ===== */
+.tp{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:10px}
+.tp>svg.lg{width:200px;height:200px}
+.tp h1{font:800 84px/1.25 Tajawal,"IBM Plex Sans Arabic",sans-serif!important;color:var(--navy);margin:16px 0 0}
+.tp .en{font:300 20px Inter,sans-serif;letter-spacing:7px;color:#1270b5;text-transform:uppercase}
+.tp .g{font-size:20px;color:#b7862a;font-weight:700}
+.tp .wv{width:300px;height:30px;margin:14px 0}
+.tp .n{font:800 46px/1.3 Tajawal,"IBM Plex Sans Arabic",sans-serif;color:#0a2c5e}
+.tp .d{font-size:17px;color:#4a6577}
+.tp .z{position:absolute;bottom:60px;font-size:14px;color:#6b8799}.tp .z b{color:#b7862a}
+.ct .lead,.gd .lead{color:#4a6577;margin:0 0 18px;font-size:16px}
+.ct .feat{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:0 0 24px}
+.ct .feat div{background:#eef6fe;border:1px solid #d3e6f8;border-radius:12px;padding:12px 6px;text-align:center;font:700 14.5px/1.45 Inter,"IBM Plex Sans Arabic",sans-serif;color:var(--navy)}
+.ct .feat span{display:block;font-size:24px;margin-bottom:4px}
+.ct h2,.gd h2{font-size:21px;font-weight:700;color:var(--navy);margin-bottom:6px}
+.gd .tags{display:grid;grid-template-columns:1fr 1fr;gap:8px 22px;margin-bottom:22px}
+.gd .tags div{font-size:14.5px;line-height:1.55;padding:8px 10px;border-radius:10px;background:#eef6fe}
+.toc-t{width:100%;border-collapse:collapse;font-size:16px}
+.toc-t td{padding:8px 6px;border-bottom:1px dashed var(--line)}
+.toc-t td:first-child{width:48px}
+.toc-t i{font-style:normal;display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--navy);color:#fff;font:700 15px Inter,"IBM Plex Sans Arabic",sans-serif}
+.toc-t td:last-child{text-align:left;color:#6b8799;font-size:14px;white-space:nowrap}
+.toc-t small{display:block;color:#6b8799;font-size:13px;line-height:1.5}
+.toc-t .soon td:nth-child(2) b:after{content:"قريباً";font-size:12px;font-weight:500;color:#6b8799;background:#eef4f7;border-radius:6px;padding:1px 8px;margin-right:8px}
+.toc-t .rdy{font-size:12px;color:#166534;background:#dcfce7;border-radius:6px;padding:1px 8px;margin-right:8px}
+.toc-t tr.u td{border-bottom:0;padding:16px 6px 4px}
+.toc-t tr.u span{display:inline-block;font:700 13.5px "IBM Plex Sans Arabic",sans-serif;color:#fff;background:linear-gradient(90deg,#0d4f8f,#1270b5);border-radius:999px;padding:3px 14px}
+.toc-t tr.u em{font:italic 500 13px Inter,sans-serif;color:#6b8799;margin-right:10px}
+.sym{display:grid;grid-template-columns:1fr 1fr;gap:6px 14px;margin:0 0 6px}
+.sym div{display:flex;align-items:center;gap:10px;padding:4px 10px;border-radius:10px;background:#f4f9fe;border:1px solid #e2eef9;font-size:14.5px;line-height:1.45}
+.sym .f{flex:none;min-width:38px;text-align:center;font-size:21px;color:var(--navy)}
+.sym small{margin-right:auto;font:600 13px Inter,sans-serif;color:#1270b5;direction:ltr;unicode-bidi:isolate;white-space:nowrap}
+.m{font-family:Inter,sans-serif;direction:ltr;unicode-bidi:isolate;white-space:nowrap}
+.m sup,.m sub{font-size:.68em;line-height:0}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+table.t.ar td{text-align:right}
+.law{margin:4px auto 10px;padding:8px 16px;border-radius:12px;background:linear-gradient(135deg,#eaf4fe,#fdf6e3);border:1.5px solid #9cc9f0;text-align:center;font-weight:700;color:#0a2c5e;font-size:16px}
+.ceq{text-align:center;margin:5px 0 7px;font-size:16px;line-height:1.5}
+.r{color:#15803d;font-weight:700}
+.en2{font:italic 500 14px Inter,sans-serif;color:#6b8799;direction:ltr}
+.stp{margin:2px 0 8px;padding-right:22px}.stp li{margin-bottom:3px}
+.bio{font-size:13.5px;line-height:1.65;color:#41606f;background:#f4f9fe;border:1px solid #dbe9f7;border-radius:12px;padding:8px 12px;margin:0 0 10px}.bio b{color:#0d4f8f}
+.sl{margin:0 0 6px;padding:5px 12px;border-radius:12px;border:1px solid #e0ecf6;background:#fbfdff;font-size:14.5px;line-height:1.65}
+.sl .qq{font-weight:700;margin:0 0 2px}
+.sl .qq i{font-style:normal;display:inline-grid;place-items:center;min-width:30px;height:24px;border-radius:12px;background:var(--navy);color:#fff;font:700 12.5px Inter,sans-serif;margin-left:6px;padding:0 6px;direction:ltr}
+.sl .aa p{margin:0 0 2px}
+.chop{background:linear-gradient(170deg,#010d22 0%,#042a57 55%,#0d4f8f 100%)}
+.chop .en{color:#bfe3ff}.chop .inside{border-color:rgba(191,227,255,.22)}.chop .inside small{color:#9fcbef}.chop .goal{color:#d4e8fb}
+.labbtn{background:linear-gradient(135deg,#0a2c5e,#0d4f8f 55%,#1270b5)}
+
+</style>
+</head>
+<body data-book="bahr">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<linearGradient id="lgB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a7fd0"/><stop offset="1" stop-color="#031838"/></linearGradient>
+<symbol id="logo" viewBox="0 0 120 120"><circle cx="60" cy="60" r="58" fill="#e2b862"/><circle cx="60" cy="60" r="52" fill="url(#lgB)"/>
+<path d="M60 14 L60 40" stroke="#f1d48c" stroke-width="2.4" stroke-linecap="round" opacity=".9"/>
+<circle cx="60" cy="44" r="6" fill="#f1d48c"/>
+<path d="M60 14 L60 18" stroke="#f1d48c" stroke-width="4" stroke-linecap="round"/>
+<g fill="none" stroke-linecap="round"><path d="M18 66 Q28 56 38 66 T58 66 T78 66 T98 66 T104 63" stroke="#f1d48c" stroke-width="3.6"/>
+<path d="M18 79 Q28 69 38 79 T58 79 T78 79 T98 79 T104 76" stroke="#7cd3fb" stroke-width="3"/>
+<path d="M24 91 Q34 83 44 91 T64 91 T84 91 T98 89" stroke="#7cd3fb" stroke-width="2.4" opacity=".7"/></g></symbol>
+</defs></svg>
+<header class="bar">
+<div class="home"><svg><use href="#logo"/></svg><span>بحر الفيزياء<small>الصف الثاني المتوسط</small></span></div>
+<div class="sp"></div>
+<select id="chSel" aria-label="انتقل إلى فصل"><option value="0">الغلاف والفهرس</option><option value="1">الفصل الأول</option><option value="2">الفصل الثاني</option><option value="3">الفصل الثالث</option><option value="4">الفصل الرابع</option><option value="5">الفصل الخامس</option><option value="6">الفصل السادس</option></select>
+<select id="tpSel" aria-label="مواضيع الفصل"></select>
+</header>
+<nav class="side" id="side" aria-label="صفحات الملزمة"></nav>
+<main class="scroller" id="scroller"><div id="pages">
+
+<!-- ============ 1. COVER ============ -->
+<section class="page cover" data-ch="0">
+<svg class="art" viewBox="0 0 794 1123" preserveAspectRatio="none" aria-hidden="true">
+<defs>
+<linearGradient id="cvBg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#010a1c"/><stop offset=".42" stop-color="#03214a"/><stop offset=".74" stop-color="#06457f"/><stop offset="1" stop-color="#0a5a9c"/></linearGradient>
+<radialGradient id="cvGlow" cx="397" cy="690" r="400" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#4fb3ff" stop-opacity=".42"/><stop offset=".55" stop-color="#1f78c8" stop-opacity=".14"/><stop offset="1" stop-color="#1f78c8" stop-opacity="0"/></radialGradient>
+<radialGradient id="cvGlow2" cx="640" cy="300" r="380" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2a8de0" stop-opacity=".16"/><stop offset="1" stop-color="#2a8de0" stop-opacity="0"/></radialGradient>
+<linearGradient id="cvGold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbe7a6"/><stop offset=".5" stop-color="#e7bd5e"/><stop offset="1" stop-color="#b8862f"/></linearGradient>
+<linearGradient id="cvGlass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".34"/><stop offset=".5" stop-color="#bfe3ff" stop-opacity=".10"/><stop offset="1" stop-color="#7cc4ff" stop-opacity=".22"/></linearGradient>
+<linearGradient id="cvSea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b6fbf" stop-opacity=".55"/><stop offset="1" stop-color="#021632" stop-opacity="1"/></linearGradient>
+<filter id="cvBlur" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="7"/></filter>
+<filter id="cvBlur2" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="2.2"/></filter>
+<linearGradient id="cvFadeR" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="1"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<mask id="cvSpecMask"><rect x="0" y="0" width="794" height="1123" fill="url(#cvFadeR)"/></mask>
+<linearGradient id="cvFadeD" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset=".35" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<mask id="cvReflMask"><rect x="0" y="840" width="794" height="283" fill="url(#cvFadeD)"/></mask>
+</defs>
+<rect width="794" height="1123" fill="url(#cvBg)"/>
+<rect width="794" height="1123" fill="url(#cvGlow2)"/>
+<rect width="794" height="1123" fill="url(#cvGlow)"/>
+<circle cx="264.2" cy="140.7" r="0.7" fill="#cfeafe" opacity="0.18"/>
+<circle cx="424.1" cy="312.6" r="0.7" fill="#cfeafe" opacity="0.51"/>
+<circle cx="181.9" cy="88.8" r="1.4" fill="#cfeafe" opacity="0.18"/>
+<circle cx="88.4" cy="359.6" r="0.7" fill="#cfeafe" opacity="0.53"/>
+<circle cx="495.5" cy="486.4" r="0.7" fill="#cfeafe" opacity="0.38"/>
+<circle cx="319.1" cy="801.0" r="0.7" fill="#cfeafe" opacity="0.37"/>
+<circle cx="120.4" cy="355.3" r="0.7" fill="#cfeafe" opacity="0.38"/>
+<circle cx="442.4" cy="565.6" r="0.7" fill="#cfeafe" opacity="0.38"/>
+<circle cx="501.7" cy="317.9" r="0.7" fill="#cfeafe" opacity="0.38"/>
+<circle cx="486.7" cy="417.1" r="1.4" fill="#cfeafe" opacity="0.46"/>
+<circle cx="371.1" cy="758.8" r="1.1" fill="#cfeafe" opacity="0.27"/>
+<circle cx="619.0" cy="579.2" r="0.9" fill="#cfeafe" opacity="0.18"/>
+<circle cx="246.4" cy="416.1" r="1.1" fill="#cfeafe" opacity="0.44"/>
+<circle cx="237.1" cy="804.1" r="0.7" fill="#cfeafe" opacity="0.35"/>
+<circle cx="144.4" cy="293.6" r="1.4" fill="#cfeafe" opacity="0.32"/>
+<circle cx="745.4" cy="82.1" r="1.1" fill="#cfeafe" opacity="0.29"/>
+<circle cx="284.0" cy="417.3" r="1.4" fill="#cfeafe" opacity="0.18"/>
+<circle cx="90.6" cy="236.0" r="0.7" fill="#cfeafe" opacity="0.17"/>
+<circle cx="548.9" cy="537.7" r="1.4" fill="#cfeafe" opacity="0.26"/>
+<circle cx="310.9" cy="554.9" r="0.7" fill="#cfeafe" opacity="0.53"/>
+<circle cx="288.0" cy="508.7" r="1.4" fill="#cfeafe" opacity="0.17"/>
+<circle cx="599.2" cy="123.5" r="0.9" fill="#cfeafe" opacity="0.31"/>
+<circle cx="711.3" cy="417.2" r="0.9" fill="#cfeafe" opacity="0.33"/>
+<circle cx="434.3" cy="726.7" r="1.4" fill="#cfeafe" opacity="0.50"/>
+<circle cx="229.9" cy="352.2" r="1.1" fill="#cfeafe" opacity="0.42"/>
+<circle cx="306.9" cy="204.6" r="0.7" fill="#cfeafe" opacity="0.22"/>
+<circle cx="194.9" cy="206.7" r="1.4" fill="#cfeafe" opacity="0.48"/>
+<circle cx="157.5" cy="245.5" r="0.9" fill="#cfeafe" opacity="0.32"/>
+<circle cx="298.4" cy="473.1" r="0.9" fill="#cfeafe" opacity="0.43"/>
+<circle cx="408.7" cy="514.1" r="0.7" fill="#cfeafe" opacity="0.33"/>
+<circle cx="676.7" cy="781.5" r="1.4" fill="#cfeafe" opacity="0.31"/>
+<circle cx="317.2" cy="405.2" r="1.4" fill="#cfeafe" opacity="0.17"/>
+<circle cx="70.8" cy="187.0" r="0.9" fill="#cfeafe" opacity="0.19"/>
+<circle cx="472.9" cy="101.9" r="0.9" fill="#cfeafe" opacity="0.36"/>
+<circle cx="735.5" cy="511.0" r="0.7" fill="#cfeafe" opacity="0.50"/>
+<circle cx="483.0" cy="138.8" r="1.1" fill="#cfeafe" opacity="0.53"/>
+<circle cx="474.1" cy="399.3" r="0.7" fill="#cfeafe" opacity="0.49"/>
+<circle cx="768.8" cy="392.8" r="1.4" fill="#cfeafe" opacity="0.27"/>
+<circle cx="128.7" cy="619.7" r="1.1" fill="#cfeafe" opacity="0.34"/>
+<circle cx="541.8" cy="433.1" r="0.9" fill="#cfeafe" opacity="0.53"/>
+<circle cx="418.3" cy="137.3" r="0.7" fill="#cfeafe" opacity="0.45"/>
+<circle cx="244.8" cy="534.3" r="0.7" fill="#cfeafe" opacity="0.43"/>
+<circle cx="216.9" cy="313.4" r="0.9" fill="#cfeafe" opacity="0.29"/>
+<circle cx="188.0" cy="453.3" r="1.1" fill="#cfeafe" opacity="0.40"/>
+<circle cx="482.4" cy="650.7" r="0.9" fill="#cfeafe" opacity="0.47"/>
+<circle cx="637.0" cy="611.9" r="0.9" fill="#cfeafe" opacity="0.23"/>
+<circle cx="391.6" cy="604.8" r="0.7" fill="#cfeafe" opacity="0.47"/>
+<circle cx="376.1" cy="174.9" r="1.1" fill="#cfeafe" opacity="0.33"/>
+<circle cx="726.5" cy="810.4" r="1.1" fill="#cfeafe" opacity="0.18"/>
+<circle cx="97.0" cy="396.1" r="1.1" fill="#cfeafe" opacity="0.23"/>
+<circle cx="490.5" cy="740.2" r="0.7" fill="#cfeafe" opacity="0.34"/>
+<circle cx="512.3" cy="659.7" r="0.7" fill="#cfeafe" opacity="0.48"/>
+<circle cx="110.4" cy="330.8" r="0.9" fill="#cfeafe" opacity="0.34"/>
+<circle cx="154.6" cy="651.3" r="1.1" fill="#cfeafe" opacity="0.18"/>
+<circle cx="733.4" cy="597.5" r="1.4" fill="#cfeafe" opacity="0.31"/>
+<circle cx="733.9" cy="599.8" r="0.9" fill="#cfeafe" opacity="0.55"/>
+<circle cx="40.8" cy="492.6" r="1.4" fill="#cfeafe" opacity="0.47"/>
+<circle cx="130.2" cy="681.2" r="1.4" fill="#cfeafe" opacity="0.41"/>
+<circle cx="284.2" cy="458.9" r="0.9" fill="#cfeafe" opacity="0.16"/>
+<circle cx="622.7" cy="601.1" r="0.7" fill="#cfeafe" opacity="0.36"/>
+<circle cx="724.0" cy="367.0" r="0.9" fill="#cfeafe" opacity="0.48"/>
+<circle cx="179.1" cy="221.5" r="1.1" fill="#cfeafe" opacity="0.35"/>
+<circle cx="595.8" cy="280.8" r="1.4" fill="#cfeafe" opacity="0.48"/>
+<circle cx="65.9" cy="611.9" r="1.4" fill="#cfeafe" opacity="0.41"/>
+<circle cx="634.5" cy="433.4" r="0.9" fill="#cfeafe" opacity="0.36"/>
+<circle cx="414.7" cy="35.0" r="1.4" fill="#cfeafe" opacity="0.46"/>
+<circle cx="478.9" cy="640.8" r="0.9" fill="#cfeafe" opacity="0.22"/>
+<circle cx="377.0" cy="600.2" r="0.7" fill="#cfeafe" opacity="0.28"/>
+<circle cx="410.8" cy="464.4" r="0.7" fill="#cfeafe" opacity="0.50"/>
+<circle cx="62.8" cy="173.0" r="0.7" fill="#cfeafe" opacity="0.46"/>
+<path d="M0.0 500.0 L4.0 502.1 L8.0 504.1 L12.0 505.9 L16.0 507.4 L20.0 508.7 L24.0 509.5 L28.0 509.9 L32.0 509.9 L36.0 509.5 L40.0 508.7 L44.0 507.4 L48.0 505.9 L52.0 504.1 L56.0 502.1 L60.0 500.0 L64.0 497.9 L68.0 495.9 L72.0 494.1 L76.0 492.6 L80.0 491.3 L84.0 490.5 L88.0 490.1 L92.0 490.1 L96.0 490.5 L100.0 491.3 L104.0 492.6 L108.0 494.1 L112.0 495.9 L116.0 497.9 L120.0 500.0 L124.0 502.1 L128.0 504.1 L132.0 505.9 L136.0 507.4 L140.0 508.7 L144.0 509.5 L148.0 509.9 L152.0 509.9 L156.0 509.5 L160.0 508.7 L164.0 507.4 L168.0 505.9 L172.0 504.1 L176.0 502.1 L180.0 500.0 L184.0 497.9 L188.0 495.9 L192.0 494.1 L196.0 492.6 L200.0 491.3 L204.0 490.5 L208.0 490.1 L212.0 490.1 L216.0 490.5 L220.0 491.3 L224.0 492.6 L228.0 494.1 L232.0 495.9 L236.0 497.9 L240.0 500.0 L244.0 502.1 L248.0 504.1 L252.0 505.9 L256.0 507.4 L260.0 508.7 L264.0 509.5 L268.0 509.9 L272.0 509.9 L276.0 509.5 L280.0 508.7 L284.0 507.4 L288.0 505.9 L292.0 504.1 L296.0 502.1 L300.0 500.0 L304.0 497.9 L308.0 495.9 L312.0 494.1 L316.0 492.6 L320.0 491.3 L324.0 490.5 L328.0 490.1 L332.0 490.1 L336.0 490.5 L340.0 491.3 L344.0 492.6 L348.0 494.1 L352.0 495.9 L356.0 497.9 L360.0 500.0 L364.0 502.1 L368.0 504.1 L372.0 505.9 L376.0 507.4 L380.0 508.7 L384.0 509.5 L388.0 509.9 L392.0 509.9 L396.0 509.5 L400.0 508.7 L404.0 507.4 L408.0 505.9 L412.0 504.1 L416.0 502.1 L420.0 500.0 L424.0 497.9 L428.0 495.9 L432.0 494.1 L436.0 492.6 L440.0 491.3 L444.0 490.5 L448.0 490.1 L452.0 490.1 L456.0 490.5 L460.0 491.3 L464.0 492.6 L468.0 494.1 L472.0 495.9 L476.0 497.9 L480.0 500.0 L484.0 502.1 L488.0 504.1 L492.0 505.9 L496.0 507.4 L500.0 508.7 L504.0 509.5 L508.0 509.9 L512.0 509.9 L516.0 509.5 L520.0 508.7 L524.0 507.4 L528.0 505.9 L532.0 504.1 L536.0 502.1 L540.0 500.0 L544.0 497.9 L548.0 495.9 L552.0 494.1 L556.0 492.6 L560.0 491.3 L564.0 490.5 L568.0 490.1 L572.0 490.1 L576.0 490.5 L580.0 491.3 L584.0 492.6 L588.0 494.1 L592.0 495.9 L596.0 497.9 L600.0 500.0 L604.0 502.1 L608.0 504.1 L612.0 505.9 L616.0 507.4 L620.0 508.7 L624.0 509.5 L628.0 509.9 L632.0 509.9 L636.0 509.5 L640.0 508.7 L644.0 507.4 L648.0 505.9 L652.0 504.1 L656.0 502.1 L660.0 500.0 L664.0 497.9 L668.0 495.9 L672.0 494.1 L676.0 492.6 L680.0 491.3 L684.0 490.5 L688.0 490.1 L692.0 490.1 L696.0 490.5 L700.0 491.3 L704.0 492.6 L708.0 494.1 L712.0 495.9 L716.0 497.9 L720.0 500.0 L724.0 502.1 L728.0 504.1 L732.0 505.9 L736.0 507.4 L740.0 508.7 L744.0 509.5 L748.0 509.9 L752.0 509.9 L756.0 509.5 L760.0 508.7 L764.0 507.4 L768.0 505.9 L772.0 504.1 L776.0 502.1 L780.0 500.0 L784.0 497.9 L788.0 495.9 L792.0 494.1" fill="none" stroke="#e7bd5e" stroke-width="1.2" opacity="0.1"/>
+<path d="M0.0 533.5 L4.0 534.7 L8.0 535.5 L12.0 535.9 L16.0 536.0 L20.0 535.6 L24.0 534.9 L28.0 533.8 L32.0 532.4 L36.0 530.6 L40.0 528.6 L44.0 526.4 L48.0 524.1 L52.0 521.6 L56.0 519.1 L60.0 516.6 L64.0 514.2 L68.0 511.9 L72.0 509.9 L76.0 508.1 L80.0 506.5 L84.0 505.3 L88.0 504.5 L92.0 504.1 L96.0 504.0 L100.0 504.4 L104.0 505.1 L108.0 506.2 L112.0 507.6 L116.0 509.4 L120.0 511.4 L124.0 513.6 L128.0 515.9 L132.0 518.4 L136.0 520.9 L140.0 523.4 L144.0 525.8 L148.0 528.1 L152.0 530.1 L156.0 531.9 L160.0 533.5 L164.0 534.7 L168.0 535.5 L172.0 535.9 L176.0 536.0 L180.0 535.6 L184.0 534.9 L188.0 533.8 L192.0 532.4 L196.0 530.6 L200.0 528.6 L204.0 526.4 L208.0 524.1 L212.0 521.6 L216.0 519.1 L220.0 516.6 L224.0 514.2 L228.0 511.9 L232.0 509.9 L236.0 508.1 L240.0 506.5 L244.0 505.3 L248.0 504.5 L252.0 504.1 L256.0 504.0 L260.0 504.4 L264.0 505.1 L268.0 506.2 L272.0 507.6 L276.0 509.4 L280.0 511.4 L284.0 513.6 L288.0 515.9 L292.0 518.4 L296.0 520.9 L300.0 523.4 L304.0 525.8 L308.0 528.1 L312.0 530.1 L316.0 531.9 L320.0 533.5 L324.0 534.7 L328.0 535.5 L332.0 535.9 L336.0 536.0 L340.0 535.6 L344.0 534.9 L348.0 533.8 L352.0 532.4 L356.0 530.6 L360.0 528.6 L364.0 526.4 L368.0 524.1 L372.0 521.6 L376.0 519.1 L380.0 516.6 L384.0 514.2 L388.0 511.9 L392.0 509.9 L396.0 508.1 L400.0 506.5 L404.0 505.3 L408.0 504.5 L412.0 504.1 L416.0 504.0 L420.0 504.4 L424.0 505.1 L428.0 506.2 L432.0 507.6 L436.0 509.4 L440.0 511.4 L444.0 513.6 L448.0 515.9 L452.0 518.4 L456.0 520.9 L460.0 523.4 L464.0 525.8 L468.0 528.1 L472.0 530.1 L476.0 531.9 L480.0 533.5 L484.0 534.7 L488.0 535.5 L492.0 535.9 L496.0 536.0 L500.0 535.6 L504.0 534.9 L508.0 533.8 L512.0 532.4 L516.0 530.6 L520.0 528.6 L524.0 526.4 L528.0 524.1 L532.0 521.6 L536.0 519.1 L540.0 516.6 L544.0 514.2 L548.0 511.9 L552.0 509.9 L556.0 508.1 L560.0 506.5 L564.0 505.3 L568.0 504.5 L572.0 504.1 L576.0 504.0 L580.0 504.4 L584.0 505.1 L588.0 506.2 L592.0 507.6 L596.0 509.4 L600.0 511.4 L604.0 513.6 L608.0 515.9 L612.0 518.4 L616.0 520.9 L620.0 523.4 L624.0 525.8 L628.0 528.1 L632.0 530.1 L636.0 531.9 L640.0 533.5 L644.0 534.7 L648.0 535.5 L652.0 535.9 L656.0 536.0 L660.0 535.6 L664.0 534.9 L668.0 533.8 L672.0 532.4 L676.0 530.6 L680.0 528.6 L684.0 526.4 L688.0 524.1 L692.0 521.6 L696.0 519.1 L700.0 516.6 L704.0 514.2 L708.0 511.9 L712.0 509.9 L716.0 508.1 L720.0 506.5 L724.0 505.3 L728.0 504.5 L732.0 504.1 L736.0 504.0 L740.0 504.4 L744.0 505.1 L748.0 506.2 L752.0 507.6 L756.0 509.4 L760.0 511.4 L764.0 513.6 L768.0 515.9 L772.0 518.4 L776.0 520.9 L780.0 523.4 L784.0 525.8 L788.0 528.1 L792.0 530.1" fill="none" stroke="#e7bd5e" stroke-width="1.2" opacity="0.08"/>
+<path d="M0.0 551.4 L4.0 550.3 L8.0 548.9 L12.0 547.1 L16.0 545.2 L20.0 543.2 L24.0 541.4 L28.0 539.9 L32.0 538.8 L36.0 538.1 L40.0 538.0 L44.0 538.4 L48.0 539.4 L52.0 540.7 L56.0 542.4 L60.0 544.3 L64.0 546.3 L68.0 548.1 L72.0 549.7 L76.0 551.0 L80.0 551.7 L84.0 552.0 L88.0 551.7 L92.0 550.9 L96.0 549.6 L100.0 548.0 L104.0 546.1 L108.0 544.2 L112.0 542.3 L116.0 540.6 L120.0 539.3 L124.0 538.4 L128.0 538.0 L132.0 538.2 L136.0 538.9 L140.0 540.0 L144.0 541.6 L148.0 543.4 L152.0 545.3 L156.0 547.2 L160.0 549.0 L164.0 550.4 L168.0 551.4 L172.0 551.9 L176.0 551.9 L180.0 551.4 L184.0 550.3 L188.0 548.9 L192.0 547.1 L196.0 545.2 L200.0 543.2 L204.0 541.4 L208.0 539.9 L212.0 538.8 L216.0 538.1 L220.0 538.0 L224.0 538.4 L228.0 539.4 L232.0 540.7 L236.0 542.4 L240.0 544.3 L244.0 546.3 L248.0 548.1 L252.0 549.7 L256.0 551.0 L260.0 551.7 L264.0 552.0 L268.0 551.7 L272.0 550.9 L276.0 549.6 L280.0 548.0 L284.0 546.1 L288.0 544.2 L292.0 542.3 L296.0 540.6 L300.0 539.3 L304.0 538.4 L308.0 538.0 L312.0 538.2 L316.0 538.9 L320.0 540.0 L324.0 541.6 L328.0 543.4 L332.0 545.3 L336.0 547.2 L340.0 549.0 L344.0 550.4 L348.0 551.4 L352.0 551.9 L356.0 551.9 L360.0 551.4 L364.0 550.3 L368.0 548.9 L372.0 547.1 L376.0 545.2 L380.0 543.2 L384.0 541.4 L388.0 539.9 L392.0 538.8 L396.0 538.1 L400.0 538.0 L404.0 538.4 L408.0 539.4 L412.0 540.7 L416.0 542.4 L420.0 544.3 L424.0 546.3 L428.0 548.1 L432.0 549.7 L436.0 551.0 L440.0 551.7 L444.0 552.0 L448.0 551.7 L452.0 550.9 L456.0 549.6 L460.0 548.0 L464.0 546.1 L468.0 544.2 L472.0 542.3 L476.0 540.6 L480.0 539.3 L484.0 538.4 L488.0 538.0 L492.0 538.2 L496.0 538.9 L500.0 540.0 L504.0 541.6 L508.0 543.4 L512.0 545.3 L516.0 547.2 L520.0 549.0 L524.0 550.4 L528.0 551.4 L532.0 551.9 L536.0 551.9 L540.0 551.4 L544.0 550.3 L548.0 548.9 L552.0 547.1 L556.0 545.2 L560.0 543.2 L564.0 541.4 L568.0 539.9 L572.0 538.8 L576.0 538.1 L580.0 538.0 L584.0 538.4 L588.0 539.4 L592.0 540.7 L596.0 542.4 L600.0 544.3 L604.0 546.3 L608.0 548.1 L612.0 549.7 L616.0 551.0 L620.0 551.7 L624.0 552.0 L628.0 551.7 L632.0 550.9 L636.0 549.6 L640.0 548.0 L644.0 546.1 L648.0 544.2 L652.0 542.3 L656.0 540.6 L660.0 539.3 L664.0 538.4 L668.0 538.0 L672.0 538.2 L676.0 538.9 L680.0 540.0 L684.0 541.6 L688.0 543.4 L692.0 545.3 L696.0 547.2 L700.0 549.0 L704.0 550.4 L708.0 551.4 L712.0 551.9 L716.0 551.9 L720.0 551.4 L724.0 550.3 L728.0 548.9 L732.0 547.1 L736.0 545.2 L740.0 543.2 L744.0 541.4 L748.0 539.9 L752.0 538.8 L756.0 538.1 L760.0 538.0 L764.0 538.4 L768.0 539.4 L772.0 540.7 L776.0 542.4 L780.0 544.3 L784.0 546.3 L788.0 548.1 L792.0 549.7" fill="none" stroke="#e7bd5e" stroke-width="1.2" opacity="0.07"/>
+<path d="M363.0 104.0 L360.0 109.7 L357.0 114.7 L354.0 118.8 L351.0 121.5 L348.0 122.9 L345.0 122.9 L342.0 121.6 L339.0 119.0 L336.0 115.6 L333.0 111.4 L330.0 107.0 L327.0 102.5 L324.0 98.4 L321.0 94.9 L318.0 92.2 L315.0 90.4 L312.0 89.7 L309.0 90.1 L306.0 91.4 L303.0 93.6 L300.0 96.4 L297.0 99.5 L294.0 102.9 L291.0 106.2 L288.0 109.1 L285.0 111.6 L282.0 113.3 L279.0 114.4 L276.0 114.6 L273.0 114.1 L270.0 112.9 L267.0 111.1 L264.0 108.9 L261.0 106.5 L258.0 104.0 L255.0 101.6 L252.0 99.5 L249.0 97.9 L246.0 96.7 L243.0 96.1 L240.0 96.1 L237.0 96.7 L234.0 97.7 L231.0 99.2 L228.0 100.9 L225.0 102.8 L222.0 104.6 L219.0 106.3 L216.0 107.8 L213.0 108.9 L210.0 109.7 L207.0 109.9 L204.0 109.8 L201.0 109.2 L198.0 108.3 L195.0 107.2 L192.0 105.9 L189.0 104.5 L186.0 103.1 L183.0 101.9 L180.0 100.9 L177.0 100.1 L174.0 99.7 L171.0 99.6 L168.0 99.8 L165.0 100.3 L162.0 101.0 L159.0 101.9 L156.0 103.0 L153.0 104.0 L150.0 105.0 L147.0 105.9 L144.0 106.6 L141.0 107.0 L138.0 107.3 L135.0 107.3 L132.0 107.1 L129.0 106.6 L126.0 106.0 L123.0 105.3 L120.0 104.5 L117.0 103.7 L114.0 103.0 L111.0 102.4 L108.0 101.9 L105.0 101.6 L102.0 101.5 L99.0 101.6 L96.0 101.8 L93.0 102.2" fill="none" stroke="url(#cvGold)" stroke-width="1.4" opacity="0.95"/>
+<path d="M363.0 104.0 L360.0 99.8 L357.0 96.2 L354.0 93.3 L351.0 91.3 L348.0 90.2 L345.0 90.2 L342.0 91.2 L339.0 93.1 L336.0 95.6 L333.0 98.6 L330.0 101.8 L327.0 105.1 L324.0 108.1 L321.0 110.6 L318.0 112.6 L315.0 113.9 L312.0 114.4 L309.0 114.1 L306.0 113.1 L303.0 111.6 L300.0 109.6 L297.0 107.2 L294.0 104.8 L291.0 102.4 L288.0 100.3 L285.0 98.5 L282.0 97.2 L279.0 96.4 L276.0 96.3 L273.0 96.6 L270.0 97.5 L267.0 98.8 L264.0 100.4 L261.0 102.2 L258.0 104.0 L255.0 105.7 L252.0 107.3 L249.0 108.5 L246.0 109.3 L243.0 109.7 L240.0 109.7 L237.0 109.3 L234.0 108.6 L231.0 107.5 L228.0 106.3 L225.0 104.9 L222.0 103.6 L219.0 102.3 L216.0 101.2 L213.0 100.4 L210.0 99.9 L207.0 99.7 L204.0 99.8 L201.0 100.2 L198.0 100.8 L195.0 101.7 L192.0 102.6 L189.0 103.7 L186.0 104.7 L183.0 105.5 L180.0 106.3 L177.0 106.8 L174.0 107.2 L171.0 107.2 L168.0 107.1 L165.0 106.7 L162.0 106.2 L159.0 105.5 L156.0 104.8 L153.0 104.0 L150.0 103.3 L147.0 102.6 L144.0 102.1 L141.0 101.8 L138.0 101.6 L135.0 101.6 L132.0 101.8 L129.0 102.1 L126.0 102.5 L123.0 103.1 L120.0 103.6 L117.0 104.2 L114.0 104.7 L111.0 105.2 L108.0 105.5 L105.0 105.7 L102.0 105.8 L99.0 105.8 L96.0 105.6 L93.0 105.3" fill="none" stroke="url(#cvGold)" stroke-width="1.1" opacity="0.7"/>
+<path d="M363.0 110.2 L360.0 112.7 L357.0 114.1 L354.0 114.2 L351.0 113.1 L348.0 110.9 L345.0 108.1 L342.0 104.9 L339.0 101.8 L336.0 99.0 L333.0 97.0 L330.0 96.0 L327.0 95.9 L324.0 96.8 L321.0 98.5 L318.0 100.7 L315.0 103.3 L312.0 105.8 L309.0 108.0 L306.0 109.6 L303.0 110.4 L300.0 110.5 L297.0 109.8 L294.0 108.4 L291.0 106.6 L288.0 104.6 L285.0 102.6 L282.0 100.8 L279.0 99.6 L276.0 98.9 L273.0 98.8 L270.0 99.4 L267.0 100.5 L264.0 101.9 L261.0 103.5 L258.0 105.1 L255.0 106.5 L252.0 107.5 L249.0 108.1 L246.0 108.1 L243.0 107.7 L240.0 106.8 L237.0 105.7 L234.0 104.4 L231.0 103.1 L228.0 102.0 L225.0 101.2 L222.0 100.7 L219.0 100.7 L216.0 101.1 L213.0 101.7 L210.0 102.7 L207.0 103.7 L204.0 104.7 L201.0 105.6 L198.0 106.3 L195.0 106.6 L192.0 106.6 L189.0 106.4 L186.0 105.8 L183.0 105.1 L180.0 104.2 L177.0 103.4 L174.0 102.7 L171.0 102.2 L168.0 101.9 L165.0 101.9 L162.0 102.1 L159.0 102.6 L156.0 103.2 L153.0 103.8 L150.0 104.5 L147.0 105.0 L144.0 105.4 L141.0 105.7 L138.0 105.7 L135.0 105.5 L132.0 105.1 L129.0 104.7 L126.0 104.1 L123.0 103.6 L120.0 103.2 L117.0 102.8 L114.0 102.7 L111.0 102.7 L108.0 102.8 L105.0 103.1 L102.0 103.5 L99.0 103.9 L96.0 104.3 L93.0 104.7" fill="none" stroke="url(#cvGold)" stroke-width="1" opacity="0.5"/>
+<path d="M363.0 109.7 L360.0 107.5 L357.0 104.8 L354.0 102.2 L351.0 99.9 L348.0 98.5 L345.0 98.0 L342.0 98.5 L339.0 99.9 L336.0 101.8 L333.0 104.1 L330.0 106.2 L327.0 107.8 L324.0 108.8 L321.0 108.9 L318.0 108.2 L315.0 106.9 L312.0 105.2 L309.0 103.3 L306.0 101.7 L303.0 100.5 L300.0 99.9 L297.0 100.1 L294.0 100.8 L291.0 102.1 L288.0 103.5 L285.0 105.0 L282.0 106.3 L279.0 107.1 L276.0 107.4 L273.0 107.1 L270.0 106.3 L267.0 105.2 L264.0 104.0 L261.0 102.8 L258.0 101.8 L255.0 101.3 L252.0 101.2 L249.0 101.6 L246.0 102.4 L243.0 103.3 L240.0 104.4 L237.0 105.3 L234.0 106.0 L231.0 106.3 L228.0 106.2 L225.0 105.8 L222.0 105.1 L219.0 104.3 L216.0 103.4 L213.0 102.7 L210.0 102.3 L207.0 102.1 L204.0 102.3 L201.0 102.7 L198.0 103.3 L195.0 104.0 L192.0 104.7 L189.0 105.2 L186.0 105.5 L183.0 105.6 L180.0 105.3 L177.0 104.9 L174.0 104.4 L171.0 103.8 L168.0 103.3 L165.0 102.9 L162.0 102.7 L159.0 102.8 L156.0 103.0 L153.0 103.4 L150.0 103.9 L147.0 104.3 L144.0 104.7 L141.0 105.0 L138.0 105.1 L135.0 105.0 L132.0 104.7 L129.0 104.4 L126.0 104.0 L123.0 103.6 L120.0 103.3 L117.0 103.1 L114.0 103.1 L111.0 103.2 L108.0 103.5 L105.0 103.8 L102.0 104.1 L99.0 104.4 L96.0 104.6 L93.0 104.7" fill="none" stroke="url(#cvGold)" stroke-width="0.9" opacity="0.4"/>
+<line x1="363" y1="104" x2="97" y2="104" stroke="#e7bd5e" stroke-width=".8" opacity=".55"/>
+<circle cx="95" cy="104" r="2.6" fill="#f1d48c"/>
+<path d="M431.0 104.0 L434.0 109.7 L437.0 114.7 L440.0 118.8 L443.0 121.5 L446.0 122.9 L449.0 122.9 L452.0 121.6 L455.0 119.0 L458.0 115.6 L461.0 111.4 L464.0 107.0 L467.0 102.5 L470.0 98.4 L473.0 94.9 L476.0 92.2 L479.0 90.4 L482.0 89.7 L485.0 90.1 L488.0 91.4 L491.0 93.6 L494.0 96.4 L497.0 99.5 L500.0 102.9 L503.0 106.2 L506.0 109.1 L509.0 111.6 L512.0 113.3 L515.0 114.4 L518.0 114.6 L521.0 114.1 L524.0 112.9 L527.0 111.1 L530.0 108.9 L533.0 106.5 L536.0 104.0 L539.0 101.6 L542.0 99.5 L545.0 97.9 L548.0 96.7 L551.0 96.1 L554.0 96.1 L557.0 96.7 L560.0 97.7 L563.0 99.2 L566.0 100.9 L569.0 102.8 L572.0 104.6 L575.0 106.3 L578.0 107.8 L581.0 108.9 L584.0 109.7 L587.0 109.9 L590.0 109.8 L593.0 109.2 L596.0 108.3 L599.0 107.2 L602.0 105.9 L605.0 104.5 L608.0 103.1 L611.0 101.9 L614.0 100.9 L617.0 100.1 L620.0 99.7 L623.0 99.6 L626.0 99.8 L629.0 100.3 L632.0 101.0 L635.0 101.9 L638.0 103.0 L641.0 104.0 L644.0 105.0 L647.0 105.9 L650.0 106.6 L653.0 107.0 L656.0 107.3 L659.0 107.3 L662.0 107.1 L665.0 106.6 L668.0 106.0 L671.0 105.3 L674.0 104.5 L677.0 103.7 L680.0 103.0 L683.0 102.4 L686.0 101.9 L689.0 101.6 L692.0 101.5 L695.0 101.6 L698.0 101.8 L701.0 102.2" fill="none" stroke="url(#cvGold)" stroke-width="1.4" opacity="0.95"/>
+<path d="M431.0 104.0 L434.0 99.8 L437.0 96.2 L440.0 93.3 L443.0 91.3 L446.0 90.2 L449.0 90.2 L452.0 91.2 L455.0 93.1 L458.0 95.6 L461.0 98.6 L464.0 101.8 L467.0 105.1 L470.0 108.1 L473.0 110.6 L476.0 112.6 L479.0 113.9 L482.0 114.4 L485.0 114.1 L488.0 113.1 L491.0 111.6 L494.0 109.6 L497.0 107.2 L500.0 104.8 L503.0 102.4 L506.0 100.3 L509.0 98.5 L512.0 97.2 L515.0 96.4 L518.0 96.3 L521.0 96.6 L524.0 97.5 L527.0 98.8 L530.0 100.4 L533.0 102.2 L536.0 104.0 L539.0 105.7 L542.0 107.3 L545.0 108.5 L548.0 109.3 L551.0 109.7 L554.0 109.7 L557.0 109.3 L560.0 108.6 L563.0 107.5 L566.0 106.3 L569.0 104.9 L572.0 103.6 L575.0 102.3 L578.0 101.2 L581.0 100.4 L584.0 99.9 L587.0 99.7 L590.0 99.8 L593.0 100.2 L596.0 100.8 L599.0 101.7 L602.0 102.6 L605.0 103.7 L608.0 104.7 L611.0 105.5 L614.0 106.3 L617.0 106.8 L620.0 107.2 L623.0 107.2 L626.0 107.1 L629.0 106.7 L632.0 106.2 L635.0 105.5 L638.0 104.8 L641.0 104.0 L644.0 103.3 L647.0 102.6 L650.0 102.1 L653.0 101.8 L656.0 101.6 L659.0 101.6 L662.0 101.8 L665.0 102.1 L668.0 102.5 L671.0 103.1 L674.0 103.6 L677.0 104.2 L680.0 104.7 L683.0 105.2 L686.0 105.5 L689.0 105.7 L692.0 105.8 L695.0 105.8 L698.0 105.6 L701.0 105.3" fill="none" stroke="url(#cvGold)" stroke-width="1.1" opacity="0.7"/>
+<path d="M431.0 110.2 L434.0 112.7 L437.0 114.1 L440.0 114.2 L443.0 113.1 L446.0 110.9 L449.0 108.1 L452.0 104.9 L455.0 101.8 L458.0 99.0 L461.0 97.0 L464.0 96.0 L467.0 95.9 L470.0 96.8 L473.0 98.5 L476.0 100.7 L479.0 103.3 L482.0 105.8 L485.0 108.0 L488.0 109.6 L491.0 110.4 L494.0 110.5 L497.0 109.8 L500.0 108.4 L503.0 106.6 L506.0 104.6 L509.0 102.6 L512.0 100.8 L515.0 99.6 L518.0 98.9 L521.0 98.8 L524.0 99.4 L527.0 100.5 L530.0 101.9 L533.0 103.5 L536.0 105.1 L539.0 106.5 L542.0 107.5 L545.0 108.1 L548.0 108.1 L551.0 107.7 L554.0 106.8 L557.0 105.7 L560.0 104.4 L563.0 103.1 L566.0 102.0 L569.0 101.2 L572.0 100.7 L575.0 100.7 L578.0 101.1 L581.0 101.7 L584.0 102.7 L587.0 103.7 L590.0 104.7 L593.0 105.6 L596.0 106.3 L599.0 106.6 L602.0 106.6 L605.0 106.4 L608.0 105.8 L611.0 105.1 L614.0 104.2 L617.0 103.4 L620.0 102.7 L623.0 102.2 L626.0 101.9 L629.0 101.9 L632.0 102.1 L635.0 102.6 L638.0 103.2 L641.0 103.8 L644.0 104.5 L647.0 105.0 L650.0 105.4 L653.0 105.7 L656.0 105.7 L659.0 105.5 L662.0 105.1 L665.0 104.7 L668.0 104.1 L671.0 103.6 L674.0 103.2 L677.0 102.8 L680.0 102.7 L683.0 102.7 L686.0 102.8 L689.0 103.1 L692.0 103.5 L695.0 103.9 L698.0 104.3 L701.0 104.7" fill="none" stroke="url(#cvGold)" stroke-width="1" opacity="0.5"/>
+<path d="M431.0 109.7 L434.0 107.5 L437.0 104.8 L440.0 102.2 L443.0 99.9 L446.0 98.5 L449.0 98.0 L452.0 98.5 L455.0 99.9 L458.0 101.8 L461.0 104.1 L464.0 106.2 L467.0 107.8 L470.0 108.8 L473.0 108.9 L476.0 108.2 L479.0 106.9 L482.0 105.2 L485.0 103.3 L488.0 101.7 L491.0 100.5 L494.0 99.9 L497.0 100.1 L500.0 100.8 L503.0 102.1 L506.0 103.5 L509.0 105.0 L512.0 106.3 L515.0 107.1 L518.0 107.4 L521.0 107.1 L524.0 106.3 L527.0 105.2 L530.0 104.0 L533.0 102.8 L536.0 101.8 L539.0 101.3 L542.0 101.2 L545.0 101.6 L548.0 102.4 L551.0 103.3 L554.0 104.4 L557.0 105.3 L560.0 106.0 L563.0 106.3 L566.0 106.2 L569.0 105.8 L572.0 105.1 L575.0 104.3 L578.0 103.4 L581.0 102.7 L584.0 102.3 L587.0 102.1 L590.0 102.3 L593.0 102.7 L596.0 103.3 L599.0 104.0 L602.0 104.7 L605.0 105.2 L608.0 105.5 L611.0 105.6 L614.0 105.3 L617.0 104.9 L620.0 104.4 L623.0 103.8 L626.0 103.3 L629.0 102.9 L632.0 102.7 L635.0 102.8 L638.0 103.0 L641.0 103.4 L644.0 103.9 L647.0 104.3 L650.0 104.7 L653.0 105.0 L656.0 105.1 L659.0 105.0 L662.0 104.7 L665.0 104.4 L668.0 104.0 L671.0 103.6 L674.0 103.3 L677.0 103.1 L680.0 103.1 L683.0 103.2 L686.0 103.5 L689.0 103.8 L692.0 104.1 L695.0 104.4 L698.0 104.6 L701.0 104.7" fill="none" stroke="url(#cvGold)" stroke-width="0.9" opacity="0.4"/>
+<line x1="431" y1="104" x2="697" y2="104" stroke="#e7bd5e" stroke-width=".8" opacity=".55"/>
+<circle cx="699" cy="104" r="2.6" fill="#f1d48c"/>
+<circle cx="397" cy="104" r="44" fill="none" stroke="#e7bd5e" stroke-width=".8" stroke-dasharray="1.5 3" opacity=".7"/>
+<circle cx="397" cy="104" r="33" fill="#031c3f" stroke="url(#cvGold)" stroke-width="2.2"/>
+<line x1="397" y1="78" x2="408" y2="111" stroke="#f1d48c" stroke-width="1.6"/>
+<circle cx="409.5" cy="115" r="6" fill="url(#cvGold)"/>
+<path d="M380 113 A 36 36 0 0 0 414 113" fill="none" stroke="#f1d48c" stroke-width="1" stroke-dasharray="2 2.5" opacity=".8"/>
+<circle cx="397" cy="78" r="2" fill="#f1d48c"/>
+<path d="M397 156 l3 -6 l-3 -6 l-3 6 z" fill="#f1d48c"/>
+<line x1="397" y1="148" x2="397" y2="176" stroke="#e7bd5e" stroke-width=".9"/>
+<path d="M397 52 l3 6 l-3 6 l-3 -6 z" fill="#f1d48c"/>
+<line x1="397" y1="60" x2="397" y2="32" stroke="#e7bd5e" stroke-width=".9"/>
+<path d="M62 840 A 335 335 0 0 1 732 840" fill="none" stroke="#ff3b30" stroke-width="7.5" opacity=".22"/>
+<path d="M69 840 A 328 328 0 0 1 725 840" fill="none" stroke="#ff8a00" stroke-width="7.5" opacity=".22"/>
+<path d="M76 840 A 321 321 0 0 1 718 840" fill="none" stroke="#ffd60a" stroke-width="7.5" opacity=".22"/>
+<path d="M83 840 A 314 314 0 0 1 711 840" fill="none" stroke="#34c759" stroke-width="7.5" opacity=".22"/>
+<path d="M90 840 A 307 307 0 0 1 704 840" fill="none" stroke="#1e90ff" stroke-width="7.5" opacity=".22"/>
+<path d="M97 840 A 300 300 0 0 1 697 840" fill="none" stroke="#3f3fd4" stroke-width="7.5" opacity=".22"/>
+<path d="M104 840 A 293 293 0 0 1 690 840" fill="none" stroke="#8e44ff" stroke-width="7.5" opacity=".22"/>
+<path d="M77 840 A 320 320 0 0 1 717 840" fill="none" stroke="#ffffff" stroke-width="60" opacity=".035" filter="url(#cvBlur)"/>
+<path d="M147 840 A 250 250 0 0 1 647 840" fill="none" stroke="#e7bd5e" stroke-width="1.2" opacity=".55"/>
+<path d="M169 840 A 228 228 0 0 1 625 840" fill="none" stroke="#e7bd5e" stroke-width=".8" stroke-dasharray="1.5 4" opacity=".45"/>
+<line x1="647.0" y1="840.0" x2="631.0" y2="840.0" stroke="#e7bd5e" stroke-width="1.1" opacity=".6"/>
+<line x1="646.7" y1="826.9" x2="641.7" y2="827.2" stroke="#e7bd5e" stroke-width="0.8" opacity=".6"/>
+<line x1="645.6" y1="813.9" x2="640.7" y2="814.4" stroke="#e7bd5e" stroke-width="0.8" opacity=".6"/>
+<line x1="643.9" y1="800.9" x2="639.0" y2="801.7" stroke="#e7bd5e" stroke-width="0.8" opacity=".6"/>
+<line x1="641.5" y1="788.0" x2="636.6" y2="789.1" stroke="#e7bd5e" stroke-width="0.8" opacity=".6"/>
+<line x1="638.5" y1="775.3" x2="628.8" y2="777.9" stroke="#e7bd5e" stroke-width="1.1" opacity=".6"/>
+<line x1="634.8" y1="762.7" x2="630.0" y2="764.3" stroke="#e7bd5e" stroke-width="0.8" opacity=".6"/>
+<line x1="630.4" y1="750.4" x2="625.7" y2="752.2" stroke="#e7bd5e" stroke-width="0.8" opacity=".6"/>
+<line x1="625.4" y1="738.3" x2="620.8" y2="740.3" stroke="#e7bd5e" stroke-width="0.8" opacity=".6"/>
+<line x1="619.8" y1="726.5" x2="615.3" y2="728.8" stroke="#e7bd5e" stroke-width="0.8" opacity=".6"/>
+<line x1="613.5" y1="715.0" x2="599.6" y2="723.0" stroke="#e7bd5e" stroke-width="1.1" opacity=".6"/>
+<line x1="606.7" y1="703.8" x2="602.5" y2="706.6" stroke="#e7bd5e" stroke-width="0.8" opacity=".6"/>
+<line x1="599.3" y1="693.1" x2="595.2" y2="696.0" stroke="#e7bd5e" stroke-width="0.8" opacity=".6"/>
+<line x1="591.3" y1="682.7" x2="587.4" y2="685.8" stroke="#e7bd5e" stroke-width="0.8" opacity=".6"/>
+<line x1="582.8" y1="672.7" x2="579.1" y2="676.1" stroke="#e7bd5e" stroke-width="0.8" opacity=".6"/>
+<line x1="573.8" y1="663.2" x2="566.7" y2="670.3" stroke="#e7bd5e" stroke-width="1.1" opacity=".6"/>
+<line x1="564.3" y1="654.2" x2="560.9" y2="657.9" stroke="#e7bd5e" stroke-width="0.8" opacity=".6"/>
+<line x1="554.3" y1="645.7" x2="551.2" y2="649.6" stroke="#e7bd5e" stroke-width="0.8" opacity=".6"/>
+<line x1="543.9" y1="637.7" x2="541.0" y2="641.8" stroke="#e7bd5e" stroke-width="0.8" opacity=".6"/>
+<line x1="533.2" y1="630.3" x2="530.4" y2="634.5" stroke="#e7bd5e" stroke-width="0.8" opacity=".6"/>
+<line x1="522.0" y1="623.5" x2="514.0" y2="637.4" stroke="#e7bd5e" stroke-width="1.1" opacity=".6"/>
+<line x1="510.5" y1="617.2" x2="508.2" y2="621.7" stroke="#e7bd5e" stroke-width="0.8" opacity=".6"/>
+<line x1="498.7" y1="611.6" x2="496.7" y2="616.2" stroke="#e7bd5e" stroke-width="0.8" opacity=".6"/>
+<line x1="486.6" y1="606.6" x2="484.8" y2="611.3" stroke="#e7bd5e" stroke-width="0.8" opacity=".6"/>
+<line x1="474.3" y1="602.2" x2="472.7" y2="607.0" stroke="#e7bd5e" stroke-width="0.8" opacity=".6"/>
+<line x1="461.7" y1="598.5" x2="459.1" y2="608.2" stroke="#e7bd5e" stroke-width="1.1" opacity=".6"/>
+<line x1="449.0" y1="595.5" x2="447.9" y2="600.4" stroke="#e7bd5e" stroke-width="0.8" opacity=".6"/>
+<line x1="436.1" y1="593.1" x2="435.3" y2="598.0" stroke="#e7bd5e" stroke-width="0.8" opacity=".6"/>
+<line x1="423.1" y1="591.4" x2="422.6" y2="596.3" stroke="#e7bd5e" stroke-width="0.8" opacity=".6"/>
+<line x1="410.1" y1="590.3" x2="409.8" y2="595.3" stroke="#e7bd5e" stroke-width="0.8" opacity=".6"/>
+<line x1="397.0" y1="590.0" x2="397.0" y2="606.0" stroke="#e7bd5e" stroke-width="1.1" opacity=".6"/>
+<line x1="383.9" y1="590.3" x2="384.2" y2="595.3" stroke="#e7bd5e" stroke-width="0.8" opacity=".6"/>
+<line x1="370.9" y1="591.4" x2="371.4" y2="596.3" stroke="#e7bd5e" stroke-width="0.8" opacity=".6"/>
+<line x1="357.9" y1="593.1" x2="358.7" y2="598.0" stroke="#e7bd5e" stroke-width="0.8" opacity=".6"/>
+<line x1="345.0" y1="595.5" x2="346.1" y2="600.4" stroke="#e7bd5e" stroke-width="0.8" opacity=".6"/>
+<line x1="332.3" y1="598.5" x2="334.9" y2="608.2" stroke="#e7bd5e" stroke-width="1.1" opacity=".6"/>
+<line x1="319.7" y1="602.2" x2="321.3" y2="607.0" stroke="#e7bd5e" stroke-width="0.8" opacity=".6"/>
+<line x1="307.4" y1="606.6" x2="309.2" y2="611.3" stroke="#e7bd5e" stroke-width="0.8" opacity=".6"/>
+<line x1="295.3" y1="611.6" x2="297.3" y2="616.2" stroke="#e7bd5e" stroke-width="0.8" opacity=".6"/>
+<line x1="283.5" y1="617.2" x2="285.8" y2="621.7" stroke="#e7bd5e" stroke-width="0.8" opacity=".6"/>
+<line x1="272.0" y1="623.5" x2="280.0" y2="637.4" stroke="#e7bd5e" stroke-width="1.1" opacity=".6"/>
+<line x1="260.8" y1="630.3" x2="263.6" y2="634.5" stroke="#e7bd5e" stroke-width="0.8" opacity=".6"/>
+<line x1="250.1" y1="637.7" x2="253.0" y2="641.8" stroke="#e7bd5e" stroke-width="0.8" opacity=".6"/>
+<line x1="239.7" y1="645.7" x2="242.8" y2="649.6" stroke="#e7bd5e" stroke-width="0.8" opacity=".6"/>
+<line x1="229.7" y1="654.2" x2="233.1" y2="657.9" stroke="#e7bd5e" stroke-width="0.8" opacity=".6"/>
+<line x1="220.2" y1="663.2" x2="227.3" y2="670.3" stroke="#e7bd5e" stroke-width="1.1" opacity=".6"/>
+<line x1="211.2" y1="672.7" x2="214.9" y2="676.1" stroke="#e7bd5e" stroke-width="0.8" opacity=".6"/>
+<line x1="202.7" y1="682.7" x2="206.6" y2="685.8" stroke="#e7bd5e" stroke-width="0.8" opacity=".6"/>
+<line x1="194.7" y1="693.1" x2="198.8" y2="696.0" stroke="#e7bd5e" stroke-width="0.8" opacity=".6"/>
+<line x1="187.3" y1="703.8" x2="191.5" y2="706.6" stroke="#e7bd5e" stroke-width="0.8" opacity=".6"/>
+<line x1="180.5" y1="715.0" x2="194.4" y2="723.0" stroke="#e7bd5e" stroke-width="1.1" opacity=".6"/>
+<line x1="174.2" y1="726.5" x2="178.7" y2="728.8" stroke="#e7bd5e" stroke-width="0.8" opacity=".6"/>
+<line x1="168.6" y1="738.3" x2="173.2" y2="740.3" stroke="#e7bd5e" stroke-width="0.8" opacity=".6"/>
+<line x1="163.6" y1="750.4" x2="168.3" y2="752.2" stroke="#e7bd5e" stroke-width="0.8" opacity=".6"/>
+<line x1="159.2" y1="762.7" x2="164.0" y2="764.3" stroke="#e7bd5e" stroke-width="0.8" opacity=".6"/>
+<line x1="155.5" y1="775.3" x2="165.2" y2="777.9" stroke="#e7bd5e" stroke-width="1.1" opacity=".6"/>
+<line x1="152.5" y1="788.0" x2="157.4" y2="789.1" stroke="#e7bd5e" stroke-width="0.8" opacity=".6"/>
+<line x1="150.1" y1="800.9" x2="155.0" y2="801.7" stroke="#e7bd5e" stroke-width="0.8" opacity=".6"/>
+<line x1="148.4" y1="813.9" x2="153.3" y2="814.4" stroke="#e7bd5e" stroke-width="0.8" opacity=".6"/>
+<line x1="147.3" y1="826.9" x2="152.3" y2="827.2" stroke="#e7bd5e" stroke-width="0.8" opacity=".6"/>
+<line x1="147.0" y1="840.0" x2="163.0" y2="840.0" stroke="#e7bd5e" stroke-width="1.1" opacity=".6"/>
+<path d="M397 570 l4 6 l-4 6 l-4 -6 z" fill="#f1d48c" opacity=".9"/>
+<line x1="397" y1="625" x2="397" y2="990" stroke="#cfeafe" stroke-width="1.3" stroke-dasharray="6 6" opacity=".6"/>
+<line x1="196.3" y1="617.1" x2="397.0" y2="840.0" stroke="#bfe3ff" stroke-width="16.0" opacity="0.40" filter="url(#cvBlur)"/>
+<line x1="196.3" y1="617.1" x2="397.0" y2="840.0" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round" opacity="1"/>
+<line x1="397.0" y1="840.0" x2="597.7" y2="617.1" stroke="#bfe3ff" stroke-width="12.0" opacity="0.30" filter="url(#cvBlur)"/>
+<line x1="397.0" y1="840.0" x2="597.7" y2="617.1" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" opacity="0.75"/>
+<line x1="397.0" y1="840.0" x2="512.7" y2="1038.8" stroke="#bfe3ff" stroke-width="13.0" opacity="0.32" filter="url(#cvBlur)"/>
+<line x1="397.0" y1="840.0" x2="512.7" y2="1038.8" stroke="#e6f6ff" stroke-width="2.6" stroke-linecap="round" opacity="0.8"/>
+<path d="M7 0 L-6 -6 L-3 0 L-6 6 Z" fill="#ffffff" opacity="1" transform="translate(306.7,739.7) rotate(48.0)"/>
+<path d="M7 0 L-6 -6 L-3 0 L-6 6 Z" fill="#ffffff" opacity="0.8" transform="translate(497.4,728.5) rotate(-48.0)"/>
+<path d="M7 0 L-6 -6 L-3 0 L-6 6 Z" fill="#e6f6ff" opacity="0.85" transform="translate(449.1,929.4) rotate(59.8)"/>
+<path d="M350.2 788.0 A 70 70 0 0 1 397.0 770.0" fill="none" stroke="#f1d48c" stroke-width="2" opacity="0.95"/>
+<path d="M397.0 770.0 A 70 70 0 0 1 443.8 788.0" fill="none" stroke="#f1d48c" stroke-width="2" opacity="0.95"/>
+<circle cx="196.3" cy="617.1" r="46" fill="#ffe7a3" opacity=".22" filter="url(#cvBlur)"/>
+<circle cx="196.3" cy="617.1" r="22" fill="url(#cvGold)"/>
+<circle cx="196.3" cy="617.1" r="15" fill="#fff6d6" opacity=".85"/>
+<line x1="226.3" y1="617.1" x2="242.3" y2="617.1" stroke="#f1d48c" stroke-width="2" stroke-linecap="round" opacity=".85"/>
+<line x1="222.2" y1="632.1" x2="230.9" y2="637.1" stroke="#f1d48c" stroke-width="2" stroke-linecap="round" opacity=".85"/>
+<line x1="211.3" y1="643.0" x2="219.3" y2="656.9" stroke="#f1d48c" stroke-width="2" stroke-linecap="round" opacity=".85"/>
+<line x1="196.3" y1="647.1" x2="196.3" y2="657.1" stroke="#f1d48c" stroke-width="2" stroke-linecap="round" opacity=".85"/>
+<line x1="181.3" y1="643.0" x2="173.3" y2="656.9" stroke="#f1d48c" stroke-width="2" stroke-linecap="round" opacity=".85"/>
+<line x1="170.3" y1="632.1" x2="161.6" y2="637.1" stroke="#f1d48c" stroke-width="2" stroke-linecap="round" opacity=".85"/>
+<line x1="166.3" y1="617.1" x2="150.3" y2="617.1" stroke="#f1d48c" stroke-width="2" stroke-linecap="round" opacity=".85"/>
+<line x1="170.3" y1="602.1" x2="161.6" y2="597.1" stroke="#f1d48c" stroke-width="2" stroke-linecap="round" opacity=".85"/>
+<line x1="181.3" y1="591.1" x2="173.3" y2="577.2" stroke="#f1d48c" stroke-width="2" stroke-linecap="round" opacity=".85"/>
+<line x1="196.3" y1="587.1" x2="196.3" y2="577.1" stroke="#f1d48c" stroke-width="2" stroke-linecap="round" opacity=".85"/>
+<line x1="211.3" y1="591.1" x2="219.3" y2="577.2" stroke="#f1d48c" stroke-width="2" stroke-linecap="round" opacity=".85"/>
+<line x1="222.2" y1="602.1" x2="230.9" y2="597.1" stroke="#f1d48c" stroke-width="2" stroke-linecap="round" opacity=".85"/>
+<circle cx="397" cy="840" r="10" fill="#ffffff" opacity=".6" filter="url(#cvBlur2)"/>
+<circle cx="397" cy="840" r="3" fill="#ffffff"/>
+<rect x="0" y="840" width="794" height="283" fill="url(#cvSea)" opacity=".55"/>
+<path d="M0.0 840.0 L4.0 840.4 L8.0 840.9 L12.0 841.3 L16.0 841.6 L20.0 842.0 L24.0 842.2 L28.0 842.4 L32.0 842.5 L36.0 842.5 L40.0 842.4 L44.0 842.3 L48.0 842.1 L52.0 841.8 L56.0 841.5 L60.0 841.1 L64.0 840.7 L68.0 840.2 L72.0 839.8 L76.0 839.3 L80.0 838.9 L84.0 838.5 L88.0 838.2 L92.0 837.9 L96.0 837.7 L100.0 837.6 L104.0 837.5 L108.0 837.5 L112.0 837.6 L116.0 837.8 L120.0 838.0 L124.0 838.4 L128.0 838.7 L132.0 839.1 L136.0 839.6 L140.0 840.0 L144.0 840.4 L148.0 840.9 L152.0 841.3 L156.0 841.6 L160.0 842.0 L164.0 842.2 L168.0 842.4 L172.0 842.5 L176.0 842.5 L180.0 842.4 L184.0 842.3 L188.0 842.1 L192.0 841.8 L196.0 841.5 L200.0 841.1 L204.0 840.7 L208.0 840.2 L212.0 839.8 L216.0 839.3 L220.0 838.9 L224.0 838.5 L228.0 838.2 L232.0 837.9 L236.0 837.7 L240.0 837.6 L244.0 837.5 L248.0 837.5 L252.0 837.6 L256.0 837.8 L260.0 838.0 L264.0 838.4 L268.0 838.7 L272.0 839.1 L276.0 839.6 L280.0 840.0 L284.0 840.4 L288.0 840.9 L292.0 841.3 L296.0 841.6 L300.0 842.0 L304.0 842.2 L308.0 842.4 L312.0 842.5 L316.0 842.5 L320.0 842.4 L324.0 842.3 L328.0 842.1 L332.0 841.8 L336.0 841.5 L340.0 841.1 L344.0 840.7 L348.0 840.2 L352.0 839.8 L356.0 839.3 L360.0 838.9 L364.0 838.5 L368.0 838.2 L372.0 837.9 L376.0 837.7 L380.0 837.6 L384.0 837.5 L388.0 837.5 L392.0 837.6 L396.0 837.8 L400.0 838.0 L404.0 838.4 L408.0 838.7 L412.0 839.1 L416.0 839.6 L420.0 840.0 L424.0 840.4 L428.0 840.9 L432.0 841.3 L436.0 841.6 L440.0 842.0 L444.0 842.2 L448.0 842.4 L452.0 842.5 L456.0 842.5 L460.0 842.4 L464.0 842.3 L468.0 842.1 L472.0 841.8 L476.0 841.5 L480.0 841.1 L484.0 840.7 L488.0 840.2 L492.0 839.8 L496.0 839.3 L500.0 838.9 L504.0 838.5 L508.0 838.2 L512.0 837.9 L516.0 837.7 L520.0 837.6 L524.0 837.5 L528.0 837.5 L532.0 837.6 L536.0 837.8 L540.0 838.0 L544.0 838.4 L548.0 838.7 L552.0 839.1 L556.0 839.6 L560.0 840.0 L564.0 840.4 L568.0 840.9 L572.0 841.3 L576.0 841.6 L580.0 842.0 L584.0 842.2 L588.0 842.4 L592.0 842.5 L596.0 842.5 L600.0 842.4 L604.0 842.3 L608.0 842.1 L612.0 841.8 L616.0 841.5 L620.0 841.1 L624.0 840.7 L628.0 840.2 L632.0 839.8 L636.0 839.3 L640.0 838.9 L644.0 838.5 L648.0 838.2 L652.0 837.9 L656.0 837.7 L660.0 837.6 L664.0 837.5 L668.0 837.5 L672.0 837.6 L676.0 837.8 L680.0 838.0 L684.0 838.4 L688.0 838.7 L692.0 839.1 L696.0 839.6 L700.0 840.0 L704.0 840.4 L708.0 840.9 L712.0 841.3 L716.0 841.6 L720.0 842.0 L724.0 842.2 L728.0 842.4 L732.0 842.5 L736.0 842.5 L740.0 842.4 L744.0 842.3 L748.0 842.1 L752.0 841.8 L756.0 841.5 L760.0 841.1 L764.0 840.7 L768.0 840.2 L772.0 839.8 L776.0 839.3 L780.0 838.9 L784.0 838.5 L788.0 838.2 L792.0 837.9" fill="none" stroke="#bfe6ff" stroke-width="1.4" opacity=".55"/>
+<ellipse cx="150" cy="884" rx="16" ry="3.2" fill="none" stroke="#bfe6ff" stroke-width="1.60" opacity="0.70"/>
+<ellipse cx="150" cy="884" rx="34" ry="6.8" fill="none" stroke="#bfe6ff" stroke-width="1.42" opacity="0.60"/>
+<ellipse cx="150" cy="884" rx="56" ry="11.2" fill="none" stroke="#bfe6ff" stroke-width="1.24" opacity="0.50"/>
+<ellipse cx="150" cy="884" rx="82" ry="16.4" fill="none" stroke="#bfe6ff" stroke-width="1.06" opacity="0.40"/>
+<ellipse cx="150" cy="884" rx="112" ry="22.4" fill="none" stroke="#bfe6ff" stroke-width="0.88" opacity="0.30"/>
+<path d="M150 840 q-6 10 0 15 q6 -5 0 -15 z" fill="#d8f0ff" opacity=".9"/>
+<path d="M0 1123 L0.0 909.9 L8.0 912.0 L16.0 913.5 L24.0 914.2 L32.0 914.1 L40.0 913.4 L48.0 912.3 L56.0 911.1 L64.0 909.9 L72.0 908.9 L80.0 908.3 L88.0 907.9 L96.0 907.7 L104.0 907.5 L112.0 907.1 L120.0 906.3 L128.0 905.0 L136.0 903.4 L144.0 901.3 L152.0 899.1 L160.0 897.1 L168.0 895.5 L176.0 894.5 L184.0 894.3 L192.0 894.9 L200.0 896.4 L208.0 898.4 L216.0 900.8 L224.0 903.2 L232.0 905.4 L240.0 907.1 L248.0 908.4 L256.0 909.1 L264.0 909.3 L272.0 909.4 L280.0 909.4 L288.0 909.5 L296.0 909.8 L304.0 910.5 L312.0 911.3 L320.0 912.2 L328.0 912.9 L336.0 913.1 L344.0 912.8 L352.0 911.8 L360.0 910.0 L368.0 907.7 L376.0 905.0 L384.0 902.2 L392.0 899.7 L400.0 897.6 L408.0 896.3 L416.0 895.7 L424.0 895.8 L432.0 896.6 L440.0 897.8 L448.0 899.1 L456.0 900.3 L464.0 901.3 L472.0 901.9 L480.0 902.3 L488.0 902.6 L496.0 902.8 L504.0 903.2 L512.0 904.1 L520.0 905.3 L528.0 907.0 L536.0 909.1 L544.0 911.2 L552.0 913.2 L560.0 914.7 L568.0 915.6 L576.0 915.7 L584.0 914.9 L592.0 913.3 L600.0 911.2 L608.0 908.8 L616.0 906.4 L624.0 904.2 L632.0 902.5 L640.0 901.3 L648.0 900.7 L656.0 900.4 L664.0 900.4 L672.0 900.5 L680.0 900.4 L688.0 900.0 L696.0 899.4 L704.0 898.6 L712.0 897.8 L720.0 897.2 L728.0 897.0 L736.0 897.5 L744.0 898.6 L752.0 900.4 L760.0 902.8 L768.0 905.5 L776.0 908.2 L784.0 910.7 L792.0 912.7 L800.0 914.0 L794 1123 Z" fill="#063a73" opacity="0.75"/>
+<path d="M0 1123 L0.0 957.2 L8.0 955.3 L16.0 953.5 L24.0 952.0 L32.0 950.8 L40.0 949.9 L48.0 949.3 L56.0 948.9 L64.0 948.7 L72.0 948.4 L80.0 947.9 L88.0 947.3 L96.0 946.4 L104.0 945.3 L112.0 943.9 L120.0 942.3 L128.0 940.8 L136.0 939.4 L144.0 938.3 L152.0 937.7 L160.0 937.6 L168.0 938.2 L176.0 939.3 L184.0 941.1 L192.0 943.3 L200.0 945.8 L208.0 948.5 L216.0 951.2 L224.0 953.6 L232.0 955.7 L240.0 957.3 L248.0 958.3 L256.0 958.9 L264.0 959.0 L272.0 958.7 L280.0 958.2 L288.0 957.6 L296.0 957.0 L304.0 956.6 L312.0 956.3 L320.0 956.3 L328.0 956.4 L336.0 956.6 L344.0 956.8 L352.0 956.9 L360.0 956.7 L368.0 956.1 L376.0 955.1 L384.0 953.6 L392.0 951.7 L400.0 949.4 L408.0 946.9 L416.0 944.4 L424.0 942.0 L432.0 939.9 L440.0 938.3 L448.0 937.2 L456.0 936.8 L464.0 937.0 L472.0 937.9 L480.0 939.2 L488.0 940.9 L496.0 942.8 L504.0 944.8 L512.0 946.6 L520.0 948.1 L528.0 949.4 L536.0 950.3 L544.0 950.9 L552.0 951.3 L560.0 951.6 L568.0 951.9 L576.0 952.3 L584.0 952.9 L592.0 953.7 L600.0 954.8 L608.0 956.2 L616.0 957.6 L624.0 959.1 L632.0 960.5 L640.0 961.5 L648.0 962.2 L656.0 962.3 L664.0 961.7 L672.0 960.6 L680.0 958.8 L688.0 956.6 L696.0 954.1 L704.0 951.4 L712.0 948.7 L720.0 946.3 L728.0 944.2 L736.0 942.6 L744.0 941.5 L752.0 940.9 L760.0 940.8 L768.0 941.1 L776.0 941.6 L784.0 942.2 L792.0 942.9 L800.0 943.4 L794 1123 Z" fill="#042c5c" opacity="0.85"/>
+<path d="M0 1123 L0.0 994.7 L8.0 994.8 L16.0 994.6 L24.0 994.3 L32.0 993.7 L40.0 992.9 L48.0 992.1 L56.0 991.5 L64.0 991.2 L72.0 991.4 L80.0 992.2 L88.0 993.6 L96.0 995.7 L104.0 998.1 L112.0 1000.9 L120.0 1003.7 L128.0 1006.2 L136.0 1008.3 L144.0 1009.8 L152.0 1010.6 L160.0 1010.7 L168.0 1010.1 L176.0 1009.1 L184.0 1007.8 L192.0 1006.4 L200.0 1005.1 L208.0 1004.0 L216.0 1003.2 L224.0 1002.7 L232.0 1002.4 L240.0 1002.1 L248.0 1001.8 L256.0 1001.3 L264.0 1000.4 L272.0 999.1 L280.0 997.4 L288.0 995.4 L296.0 993.3 L304.0 991.3 L312.0 989.7 L320.0 988.5 L328.0 988.0 L336.0 988.3 L344.0 989.3 L352.0 991.0 L360.0 993.2 L368.0 995.6 L376.0 998.1 L384.0 1000.5 L392.0 1002.5 L400.0 1004.0 L408.0 1004.9 L416.0 1005.4 L424.0 1005.6 L432.0 1005.5 L440.0 1005.4 L448.0 1005.4 L456.0 1005.6 L464.0 1006.0 L472.0 1006.6 L480.0 1007.4 L488.0 1008.1 L496.0 1008.5 L504.0 1008.6 L512.0 1008.1 L520.0 1007.0 L528.0 1005.3 L536.0 1003.0 L544.0 1000.4 L552.0 997.6 L560.0 994.9 L568.0 992.5 L576.0 990.7 L584.0 989.6 L592.0 989.1 L600.0 989.4 L608.0 990.2 L616.0 991.5 L624.0 992.9 L632.0 994.3 L640.0 995.6 L648.0 996.6 L656.0 997.3 L664.0 997.7 L672.0 998.0 L680.0 998.3 L688.0 998.7 L696.0 999.4 L704.0 1000.4 L712.0 1001.9 L720.0 1003.7 L728.0 1005.7 L736.0 1007.7 L744.0 1009.5 L752.0 1011.0 L760.0 1011.8 L768.0 1011.9 L776.0 1011.3 L784.0 1009.9 L792.0 1007.9 L800.0 1005.6 L794 1123 Z" fill="#02204a" opacity="0.92"/>
+<path d="M0.0 909.9 L8.0 912.0 L16.0 913.5 L24.0 914.2 L32.0 914.1 L40.0 913.4 L48.0 912.3 L56.0 911.1 L64.0 909.9 L72.0 908.9 L80.0 908.3 L88.0 907.9 L96.0 907.7 L104.0 907.5 L112.0 907.1 L120.0 906.3 L128.0 905.0 L136.0 903.4 L144.0 901.3 L152.0 899.1 L160.0 897.1 L168.0 895.5 L176.0 894.5 L184.0 894.3 L192.0 894.9 L200.0 896.4 L208.0 898.4 L216.0 900.8 L224.0 903.2 L232.0 905.4 L240.0 907.1 L248.0 908.4 L256.0 909.1 L264.0 909.3 L272.0 909.4 L280.0 909.4 L288.0 909.5 L296.0 909.8 L304.0 910.5 L312.0 911.3 L320.0 912.2 L328.0 912.9 L336.0 913.1 L344.0 912.8 L352.0 911.8 L360.0 910.0 L368.0 907.7 L376.0 905.0 L384.0 902.2 L392.0 899.7 L400.0 897.6 L408.0 896.3 L416.0 895.7 L424.0 895.8 L432.0 896.6 L440.0 897.8 L448.0 899.1 L456.0 900.3 L464.0 901.3 L472.0 901.9 L480.0 902.3 L488.0 902.6 L496.0 902.8 L504.0 903.2 L512.0 904.1 L520.0 905.3 L528.0 907.0 L536.0 909.1 L544.0 911.2 L552.0 913.2 L560.0 914.7 L568.0 915.6 L576.0 915.7 L584.0 914.9 L592.0 913.3 L600.0 911.2 L608.0 908.8 L616.0 906.4 L624.0 904.2 L632.0 902.5 L640.0 901.3 L648.0 900.7 L656.0 900.4 L664.0 900.4 L672.0 900.5 L680.0 900.4 L688.0 900.0 L696.0 899.4 L704.0 898.6 L712.0 897.8 L720.0 897.2 L728.0 897.0 L736.0 897.5 L744.0 898.6 L752.0 900.4 L760.0 902.8 L768.0 905.5 L776.0 908.2 L784.0 910.7 L792.0 912.7 L800.0 914.0" fill="none" stroke="#e7bd5e" stroke-width="1" opacity="0.45"/>
+<path d="M0.0 957.2 L8.0 955.3 L16.0 953.5 L24.0 952.0 L32.0 950.8 L40.0 949.9 L48.0 949.3 L56.0 948.9 L64.0 948.7 L72.0 948.4 L80.0 947.9 L88.0 947.3 L96.0 946.4 L104.0 945.3 L112.0 943.9 L120.0 942.3 L128.0 940.8 L136.0 939.4 L144.0 938.3 L152.0 937.7 L160.0 937.6 L168.0 938.2 L176.0 939.3 L184.0 941.1 L192.0 943.3 L200.0 945.8 L208.0 948.5 L216.0 951.2 L224.0 953.6 L232.0 955.7 L240.0 957.3 L248.0 958.3 L256.0 958.9 L264.0 959.0 L272.0 958.7 L280.0 958.2 L288.0 957.6 L296.0 957.0 L304.0 956.6 L312.0 956.3 L320.0 956.3 L328.0 956.4 L336.0 956.6 L344.0 956.8 L352.0 956.9 L360.0 956.7 L368.0 956.1 L376.0 955.1 L384.0 953.6 L392.0 951.7 L400.0 949.4 L408.0 946.9 L416.0 944.4 L424.0 942.0 L432.0 939.9 L440.0 938.3 L448.0 937.2 L456.0 936.8 L464.0 937.0 L472.0 937.9 L480.0 939.2 L488.0 940.9 L496.0 942.8 L504.0 944.8 L512.0 946.6 L520.0 948.1 L528.0 949.4 L536.0 950.3 L544.0 950.9 L552.0 951.3 L560.0 951.6 L568.0 951.9 L576.0 952.3 L584.0 952.9 L592.0 953.7 L600.0 954.8 L608.0 956.2 L616.0 957.6 L624.0 959.1 L632.0 960.5 L640.0 961.5 L648.0 962.2 L656.0 962.3 L664.0 961.7 L672.0 960.6 L680.0 958.8 L688.0 956.6 L696.0 954.1 L704.0 951.4 L712.0 948.7 L720.0 946.3 L728.0 944.2 L736.0 942.6 L744.0 941.5 L752.0 940.9 L760.0 940.8 L768.0 941.1 L776.0 941.6 L784.0 942.2 L792.0 942.9 L800.0 943.4" fill="none" stroke="#e7bd5e" stroke-width="1" opacity="0.35"/>
+<line x1="397" y1="840" x2="512.7" y2="1038.8" stroke="#e6f6ff" stroke-width="2.2" stroke-linecap="round" opacity=".5"/>
+<path d="M7 0 L-6 -6 L-3 0 L-6 6 Z" fill="#e6f6ff" opacity="0.6" transform="translate(460.6,949.3) rotate(59.8)"/>
+</svg>
+<div class="cv-top">
+<div class="cv-ttl"><h1 class="cv-title">بحر الفيزياء</h1>
+<div class="cv-en" dir="ltr"><span>The Sea of Physics</span></div></div>
+<div class="cv-sub">ملزمة الفيزياء للصف الثاني المتوسط</div>
+<div class="cv-yr" dir="ltr">2026 – 2027</div>
+</div>
+<div class="cv-by">
+<div class="lbl">إعداد</div>
+<div class="cv-name">المهندس مسلم الدهر</div>
+</div>
+<div class="cv-foot">صُممت خصيصاً لـ <b>حسن مسلم</b></div>
+</section>
+
+<!-- ============ 2. TITLE PAGE ============ -->
+<section class="page tp" data-ch="0">
+<svg class="lg"><use href="#logo"/></svg>
+<h1>بحر الفيزياء</h1>
+<div class="en">The Sea of Physics</div>
+<div class="g">ملزمة الفيزياء للصف الثاني المتوسط</div>
+<svg class="wv" viewBox="0 0 300 30"><path d="M0 15 Q18.75 0 37.5 15 T75 15 T112.5 15 T150 15 T187.5 15 T225 15 T262.5 15 T300 15" fill="none" stroke="#d9a94e" stroke-width="3"/></svg>
+<div class="d">إعداد</div>
+<div class="n">المهندس مسلم الدهر</div>
+<div class="z">صُممت خصيصاً لـ <b>حسن مسلم</b></div>
+</section>
+
+<!-- ============ 3. IN THIS BOOKLET ============ -->
+<section class="page gd ct" data-ch="0">
+<div class="rh"><svg><use href="#logo"/></svg><b>بحر الفيزياء</b><span class="sp"></span><span>في هذه الملزمة</span></div>
+<div class="body">
+<h2 data-topic="في هذه الملزمة">في هذه الملزمة</h2>
+<p class="lead">فصول كتاب الفيزياء للصف الثاني المتوسط الستة، فصلاً بعد فصل وبترتيب الكتاب نفسه، وفي كل فصل:</p>
+<div class="feat">
+<div><span>💡</span>شرح مبسّط وملخصات</div>
+<div><span>📐</span>تعاريف وقوانين</div>
+<div><span>🧮</span>أمثلة ومسائل محلولة</div>
+<div><span>🔬</span>مختبرات تفاعلية</div>
+<div><span>📝</span>أسئلة الكتاب وأسئلة مكررة</div>
+</div>
+<h2 data-topic="فهرس الملزمة">فصول الملزمة</h2>
+<table class="toc-t">
+<tr class="u"><td colspan="3"><span>الوحدة الأولى · الحركة والقوة</span><em>Motion &amp; Force</em></td></tr>
+<tr class="soon"><td><i>1</i></td><td><b>الحركة</b><small>القياس · الحركة وأنواعها · وصف الحركة</small></td><td>صفحة الكتاب 6</td></tr>
+<tr><td><i>2</i></td><td><b>قوانين الحركة</b><span class="rdy">جاهز</span><small>قوانين الحركة لنيوتن · الجاذبية</small></td><td>صفحة الكتاب 23</td></tr>
+<tr class="u"><td colspan="3"><span>الوحدة الثانية · القوة والطاقة</span><em>Force &amp; Energy</em></td></tr>
+<tr class="soon"><td><i>3</i></td><td><b>الشغل والقدرة والطاقة</b><small>الشغل والقدرة · الطاقة</small></td><td>صفحة الكتاب 35</td></tr>
+<tr class="soon"><td><i>4</i></td><td><b>الآلات البسيطة</b><small>العتلات · السطح المائل والبرمية والإسفين والعجلة والمحور والبكرة</small></td><td>صفحة الكتاب 45</td></tr>
+<tr class="u"><td colspan="3"><span>الوحدة الثالثة · الصوت والضوء</span><em>Sound &amp; Light</em></td></tr>
+<tr class="soon"><td><i>5</i></td><td><b>الحركة الموجية والصوت</b><small>الحركة الموجية · الصوت</small></td><td>صفحة الكتاب 57</td></tr>
+<tr class="soon"><td><i>6</i></td><td><b>الضوء</b><small>الضوء وخصائصه · انعكاس الضوء · انكسار الضوء</small></td><td>صفحة الكتاب 70</td></tr>
+</table>
+</div>
+<div class="pf"><span></span></div>
+</section>
+
+<!-- ============ 4. HOW TO USE ============ -->
+<section class="page gd" data-ch="0">
+<div class="rh"><svg><use href="#logo"/></svg><b>بحر الفيزياء</b><span class="sp"></span><span>دليل الملزمة</span></div>
+<div class="body">
+<h2 data-topic="دليل الوسوم">كيف تقرأ هذه الملزمة؟</h2>
+<p class="lead">كل فقرة تبدأ بوسم ملوّن يخبرك بنوعها، فتعرف فوراً ما المطلوب منك: أن تحفظه، أو تفهمه، أو تحلّه.</p>
+<div class="tags">
+<div><span class="tg def">تعريف</span> نص علمي يُحفظ كما هو.</div>
+<div><span class="tg law">قانون</span> علاقة رياضية مع رموزها ووحداتها.</div>
+<div><span class="tg q">سؤال</span> سؤال مع جوابه.</div>
+<div><span class="tg why">علّل</span> سبب علمي لظاهرة أو قاعدة.</div>
+<div><span class="tg cmp">قارن</span> مقارنة بين مفهومين.</div>
+<div><span class="tg ex">مثال</span> مثال الكتاب محلولاً بالتفصيل.</div>
+<div><span class="tg tmr">تمرين</span> سؤال الكتاب الجانبي أو مسألة محلولة.</div>
+<div><span class="tg act">نشاط</span> نشاط الكتاب: خطواته وما نستنتجه منه.</div>
+<div><span class="tg lab">🔬 مختبر</span> المسه لتجرّب الفكرة بنفسك.</div>
+<div><span class="tg book">أسئلة الكتاب</span> مراجعة الدروس والفصول محلولة.</div>
+<div><span class="tg imp">أسئلة مكررة</span> نوع سؤال يتكرر كثيراً في الامتحانات.</div>
+<div><span class="tg gen">أسئلة عامة</span> أسئلة إضافية للتدريب.</div>
+</div>
+<div class="blk note"><p><b>نصيحة:</b> حاول حل المثال أو المسألة بنفسك أولاً، ثم قارن حلك بالحل المكتوب. وفي الأسئلة المكررة اضغط «إظهار الجواب» بعد أن تجيب.</p></div>
+<div class="blk"><p><b>خطوات حل أي مسألة فيزياء:</b></p><ol>
+<li>اكتب <b>المعطيات</b> برموزها ووحداتها، وحدّد <b>المطلوب</b>.</li>
+<li><b>وحّد الوحدات</b> قبل التعويض، فحوّل مثلاً الكيلومتر إلى متر والساعة إلى ثانية.</li>
+<li>اكتب <b>القانون</b> المناسب أولاً، ثم عوّض فيه.</li>
+<li>اكتب الناتج مع <b>وحدته</b>، ومع <b>اتجاهه</b> إذا كانت الكمية اتجاهية.</li>
+</ol></div>
+<div class="blk"><p><b>الطباعة والكتابة:</b> تُطبع الملزمة صفحةً على كل ورقة A4 من زر الطباعة. ومن الشريط السفلي تستطيع الكتابة بالقلم والتظليل على الصفحات، وتبقى كتابتك محفوظة على جهازك.</p></div>
+</div>
+<div class="pf"><span></span></div>
+</section>
+
+<!-- ============ 5. SYMBOLS & UNITS ============ -->
+<section class="page gd" data-ch="0">
+<div class="rh"><svg><use href="#logo"/></svg><b>بحر الفيزياء</b><span class="sp"></span><span>الرموز والوحدات</span></div>
+<div class="body">
+<h2 data-topic="الرموز والوحدات">الرموز التي تتكرر في الملزمة</h2>
+<p class="lead" style="margin-bottom:12px">بنفس رموز الكتاب ووحداته، لتقرأ الملزمة والكتاب بلغة واحدة.</p>
+<div class="sym">
+<div><span class="f">d</span>المسافة<small>m</small></div>
+<div><span class="f">x</span>الإزاحة<small>m</small></div>
+<div><span class="f">t</span>الزمن<small>s</small></div>
+<div><span class="f">S</span>الانطلاق<small>m/s</small></div>
+<div><span class="f">v</span>السرعة<small>m/s</small></div>
+<div><span class="f">a</span>التعجيل<small>m/s²</small></div>
+<div><span class="f">m</span>الكتلة<small>kg</small></div>
+<div><span class="f">F</span>القوة<small>N</small></div>
+<div><span class="f">w</span>الوزن<small>N</small></div>
+<div><span class="f">g</span>تعجيل الجاذبية الأرضية<small>9.8 N/kg</small></div>
+<div><span class="f">W</span>الشغل<small>J</small></div>
+<div><span class="f">P</span>القدرة<small>watt</small></div>
+<div><span class="f">K.E</span>الطاقة الحركية<small>J</small></div>
+<div><span class="f">P.E</span>الطاقة الكامنة<small>J</small></div>
+<div><span class="f">M.A</span>الفائدة الميكانيكية<small>بلا وحدة</small></div>
+<div><span class="f">λ</span>الطول الموجي<small>m</small></div>
+<div><span class="f">f</span>التردد<small>Hz</small></div>
+<div><span class="f">T</span>مدة الذبذبة<small>s</small></div>
+<div><span class="f">c</span>سرعة الضوء في الفراغ<small>3×10⁸ m/s</small></div>
+<div><span class="f">h</span>الارتفاع<small>m</small></div>
+</div>
+<div class="g2" style="margin-top:12px">
+<div>
+<h3 class="sh2" data-topic="الوحدات الأساسية">الوحدات الأساسية <span class="en2" style="font:italic 500 13px Inter,sans-serif;color:#6b8799">SI</span></h3>
+<table class="t sm ar"><tr><th>الكمية</th><th>الوحدة</th><th>الرمز</th></tr>
+<tr><td>الطول</td><td>متر</td><td class="lt">m</td></tr>
+<tr><td>الكتلة</td><td>كيلوغرام</td><td class="lt">kg</td></tr>
+<tr><td>الزمن</td><td>ثانية</td><td class="lt">s</td></tr>
+<tr><td>درجة الحرارة</td><td>كلفن</td><td class="lt">K</td></tr>
+<tr><td>التيار الكهربائي</td><td>أمبير</td><td class="lt">A</td></tr>
+<tr><td>قوة الإضاءة</td><td>شمعة قياسية</td><td class="lt">cd</td></tr>
+<tr><td>كمية المادة</td><td>مول</td><td class="lt">mol</td></tr></table>
+</div>
+<div>
+<h3 class="sh2" data-topic="البادئات">البادئات <span style="font:italic 500 13px Inter,sans-serif;color:#6b8799">Prefixes</span></h3>
+<table class="t sm ar"><tr><th>البادئة</th><th>الرمز</th><th>القيمة</th></tr>
+<tr><td>كيكا</td><td class="lt">G</td><td class="lt">10<sup>9</sup></td></tr>
+<tr><td>ميكا</td><td class="lt">M</td><td class="lt">10<sup>6</sup></td></tr>
+<tr><td>كيلو</td><td class="lt">k</td><td class="lt">10<sup>3</sup></td></tr>
+<tr><td>سنتي</td><td class="lt">c</td><td class="lt">10<sup>−2</sup></td></tr>
+<tr><td>ملي</td><td class="lt">m</td><td class="lt">10<sup>−3</sup></td></tr>
+<tr><td>مايكرو</td><td class="lt">µ</td><td class="lt">10<sup>−6</sup></td></tr>
+<tr><td>نانو</td><td class="lt">n</td><td class="lt">10<sup>−9</sup></td></tr></table>
+</div>
+</div>
+<div class="blk note" style="margin-top:2px"><p><b>تحويلات تحتاجها دائماً:</b></p>
+<div class="g2" style="gap:4px 16px;font-size:14.5px">
+<div>كيلومتر إلى متر: <span class="m">1 km = 1000 m</span></div>
+<div>ساعة إلى ثانية: <span class="m">1 h = 3600 s</span></div>
+<div>من <span class="m">km/h</span> إلى <span class="m">m/s</span>: نضرب في <span class="m">1000/3600</span></div>
+<div>القدرة الحصانية: <span class="m">1 hp = 746 watt</span></div>
+</div></div>
+</div>
+<div class="pf"><span></span></div>
+</section>
+
+<!-- ================= CHAPTER 2 · LESSON 2: GRAVITY ================= -->
+<section class="page chop" data-ch="2">
+<div class="bigno">2</div>
+<div class="lbl">الفصل الثاني</div>
+<h1 data-topic="بداية الفصل">قوانين الحركة</h1>
+<div class="en">Laws of Motion</div>
+<div class="inside">
+<h3>في هذا الفصل</h3>
+<div><i>2-1</i>قوانين الحركة لنيوتن الثلاثة · القصور الذاتي<small>Newton's Laws</small></div>
+<div><i>2-2</i>الجاذبية · قانون الجذب العام · الوزن<small>Gravity &amp; Weight</small></div>
+<div><i>2-2</i>السقوط الحر · مركز الثقل · انعدام الوزن<small>Free Fall &amp; CG</small></div>
+<div><i>🔬</i>6 مختبرات تفاعلية<small>Labs</small></div>
+<div><i>✓</i>أسئلة الكتاب · أسئلة مكررة · أسئلة عامة<small>Questions</small></div>
+</div>
+<div class="goal"><b>بعد هذا الفصل ستعرف:</b> قوانين نيوتن الثلاثة ومعنى القصور الذاتي، وكيف تحسب القوة من العلاقة F = m a، ونص قانون الجذب العام وعلى ماذا تعتمد قوة التجاذب، وكيف تحسب وزن الجسم من كتلته، والفرق بين الكتلة والوزن، ولماذا تسقط الأجسام في الفراغ معاً، وما مركز الثقل وكيف تعيّنه لأي جسم، وما معنى انعدام الوزن.</div>
+<svg class="wv" viewBox="0 0 794 60" preserveAspectRatio="none"><path d="M0 30 C100 5 200 55 300 30 S500 5 600 30 S760 50 794 30 V60 H0Z" fill="#d9a94e" opacity=".2"/><path d="M0 40 C120 20 220 60 340 40 S560 20 680 40 S770 50 794 40 V60 H0Z" fill="#38bdf8" opacity=".2"/></svg>
+</section>
+
+
+<!-- ===== 2-1 page: opener activity + law 1 ===== -->
+<section class="page" data-ch="2">
+<div class="rh"><svg><use href="#logo"/></svg><b>بحر الفيزياء</b><span class="sp"></span><span>الفصل الثاني · الدرس الأول: قوانين الحركة لنيوتن</span></div>
+<div class="body">
+<h2 class="sh" data-topic="2-1 قوانين الحركة لنيوتن"><span class="no">2-1</span>قوانين الحركة لنيوتن<em>Newton's laws of motion</em><span class="bk">📖 الكتاب ص 24</span></h2>
+<div class="blk"><p><b>الفكرة الرئيسة:</b> حركة الأجسام وسكونها تخضع لثلاثة قوانين تسمى <b>قوانين الحركة لنيوتن</b>.</p></div>
+<div class="qa"><p class="qq"><span class="tg act">نشاط استهلالي</span> القصور الذاتي والحركة <span class="bk">📖 الكتاب ص 23</span></p>
+<div class="row" style="align-items:center"><div>
+<p class="aa" style="margin-bottom:4px"><b>الأدوات:</b> قدح زجاجي، قطعة نقود معدنية، ورق مقوى. نضع الورقة على فتحة القدح، ونضع قطعة النقود فوقها، ثم نسحب الورقة.</p>
+<ol class="stp"><li><b>عند السحب ببطء:</b> تتحرك قطعة النقود مع الورقة ولا تسقط في القدح.</li>
+<li><b>عند السحب بسرعة:</b> تبقى قطعة النقود في مكانها تقريباً، ثم تسقط في القدح.</li>
+<li><b>لماذا تقع في القدح؟</b> لأنها تميل إلى البقاء على حالتها (ساكنة)، أي تقاوم تغيير حالتها الحركية، فلا تتحرك مع الورقة السريعة، وعندما تُسحب الورقة من تحتها تسقط بفعل وزنها.</li>
+<li><b>اسم هذه الخاصية:</b> القصور الذاتي (الاستمرارية).</li></ol>
+</div>
+<figure class="fig" style="flex:.45"><svg viewBox="0 0 160 150" width="150"><path d="M40 50 L50 140 H110 L120 50" fill="#e0f2fe" stroke="#38bdf8" stroke-width="2.5"/><rect x="22" y="42" width="118" height="6" fill="#d6b88a" stroke="#8a6a3a"/><ellipse cx="80" cy="37" rx="18" ry="5" fill="#e7bd5e" stroke="#8a6a1a" stroke-width="1.5"/><path d="M142 45 h14" stroke="#dc2626" stroke-width="3"/><path d="M152 39 l8 6 l-8 6z" fill="#dc2626"/></svg><figcaption>نسحب الورقة بسرعة</figcaption></figure>
+</div></div>
+<button class="labbtn" data-lab="inertia"><span class="ic">🔬</span><span><b>مختبر: القصور الذاتي</b><small>اسحب الورقة من تحت قطعة النقود ببطء ثم بسرعة، ولاحظ أين تسقط</small></span><span class="go">افتح المختبر</span><span class="qr"><svg viewBox="0 0 35 35" shape-rendering="crispEdges"><path d="M1 1h1v1h-1zM2 1h1v1h-1zM3 1h1v1h-1zM4 1h1v1h-1zM5 1h1v1h-1zM6 1h1v1h-1zM7 1h1v1h-1zM11 1h1v1h-1zM12 1h1v1h-1zM13 1h1v1h-1zM19 1h1v1h-1zM20 1h1v1h-1zM21 1h1v1h-1zM24 1h1v1h-1zM27 1h1v1h-1zM28 1h1v1h-1zM29 1h1v1h-1zM30 1h1v1h-1zM31 1h1v1h-1zM32 1h1v1h-1zM33 1h1v1h-1zM1 2h1v1h-1zM7 2h1v1h-1zM10 2h1v1h-1zM13 2h1v1h-1zM16 2h1v1h-1zM17 2h1v1h-1zM19 2h1v1h-1zM21 2h1v1h-1zM22 2h1v1h-1zM27 2h1v1h-1zM33 2h1v1h-1zM1 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM7 3h1v1h-1zM9 3h1v1h-1zM12 3h1v1h-1zM13 3h1v1h-1zM15 3h1v1h-1zM17 3h1v1h-1zM20 3h1v1h-1zM21 3h1v1h-1zM22 3h1v1h-1zM23 3h1v1h-1zM25 3h1v1h-1zM27 3h1v1h-1zM29 3h1v1h-1zM30 3h1v1h-1zM31 3h1v1h-1zM33 3h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1zM7 4h1v1h-1zM9 4h1v1h-1zM10 4h1v1h-1zM19 4h1v1h-1zM23 4h1v1h-1zM24 4h1v1h-1zM25 4h1v1h-1zM27 4h1v1h-1zM29 4h1v1h-1zM30 4h1v1h-1zM31 4h1v1h-1zM33 4h1v1h-1zM1 5h1v1h-1zM3 5h1v1h-1zM4 5h1v1h-1zM5 5h1v1h-1zM7 5h1v1h-1zM9 5h1v1h-1zM10 5h1v1h-1zM11 5h1v1h-1zM14 5h1v1h-1zM15 5h1v1h-1zM16 5h1v1h-1zM17 5h1v1h-1zM18 5h1v1h-1zM21 5h1v1h-1zM24 5h1v1h-1zM27 5h1v1h-1zM29 5h1v1h-1zM30 5h1v1h-1zM31 5h1v1h-1zM33 5h1v1h-1zM1 6h1v1h-1zM7 6h1v1h-1zM9 6h1v1h-1zM10 6h1v1h-1zM11 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM15 6h1v1h-1zM19 6h1v1h-1zM20 6h1v1h-1zM22 6h1v1h-1zM23 6h1v1h-1zM27 6h1v1h-1zM33 6h1v1h-1zM1 7h1v1h-1zM2 7h1v1h-1zM3 7h1v1h-1zM4 7h1v1h-1zM5 7h1v1h-1zM6 7h1v1h-1zM7 7h1v1h-1zM9 7h1v1h-1zM11 7h1v1h-1zM13 7h1v1h-1zM15 7h1v1h-1zM17 7h1v1h-1zM19 7h1v1h-1zM21 7h1v1h-1zM23 7h1v1h-1zM25 7h1v1h-1zM27 7h1v1h-1zM28 7h1v1h-1zM29 7h1v1h-1zM30 7h1v1h-1zM31 7h1v1h-1zM32 7h1v1h-1zM33 7h1v1h-1zM9 8h1v1h-1zM10 8h1v1h-1zM11 8h1v1h-1zM13 8h1v1h-1zM15 8h1v1h-1zM17 8h1v1h-1zM20 8h1v1h-1zM21 8h1v1h-1zM22 8h1v1h-1zM23 8h1v1h-1zM1 9h1v1h-1zM3 9h1v1h-1zM4 9h1v1h-1zM5 9h1v1h-1zM6 9h1v1h-1zM7 9h1v1h-1zM10 9h1v1h-1zM11 9h1v1h-1zM12 9h1v1h-1zM14 9h1v1h-1zM15 9h1v1h-1zM18 9h1v1h-1zM20 9h1v1h-1zM23 9h1v1h-1zM24 9h1v1h-1zM25 9h1v1h-1zM27 9h1v1h-1zM28 9h1v1h-1zM29 9h1v1h-1zM30 9h1v1h-1zM31 9h1v1h-1zM3 10h1v1h-1zM5 10h1v1h-1zM6 10h1v1h-1zM8 10h1v1h-1zM11 10h1v1h-1zM13 10h1v1h-1zM14 10h1v1h-1zM15 10h1v1h-1zM17 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM21 10h1v1h-1zM24 10h1v1h-1zM27 10h1v1h-1zM28 10h1v1h-1zM30 10h1v1h-1zM31 10h1v1h-1zM32 10h1v1h-1zM33 10h1v1h-1zM2 11h1v1h-1zM4 11h1v1h-1zM5 11h1v1h-1zM7 11h1v1h-1zM8 11h1v1h-1zM10 11h1v1h-1zM12 11h1v1h-1zM13 11h1v1h-1zM14 11h1v1h-1zM15 11h1v1h-1zM16 11h1v1h-1zM17 11h1v1h-1zM18 11h1v1h-1zM23 11h1v1h-1zM25 11h1v1h-1zM26 11h1v1h-1zM27 11h1v1h-1zM29 11h1v1h-1zM31 11h1v1h-1zM32 11h1v1h-1zM1 12h1v1h-1zM2 12h1v1h-1zM5 12h1v1h-1zM6 12h1v1h-1zM10 12h1v1h-1zM12 12h1v1h-1zM14 12h1v1h-1zM16 12h1v1h-1zM18 12h1v1h-1zM19 12h1v1h-1zM20 12h1v1h-1zM21 12h1v1h-1zM22 12h1v1h-1zM26 12h1v1h-1zM27 12h1v1h-1zM29 12h1v1h-1zM30 12h1v1h-1zM31 12h1v1h-1zM32 12h1v1h-1zM1 13h1v1h-1zM3 13h1v1h-1zM7 13h1v1h-1zM8 13h1v1h-1zM9 13h1v1h-1zM11 13h1v1h-1zM13 13h1v1h-1zM15 13h1v1h-1zM17 13h1v1h-1zM20 13h1v1h-1zM23 13h1v1h-1zM24 13h1v1h-1zM25 13h1v1h-1zM28 13h1v1h-1zM29 13h1v1h-1zM30 13h1v1h-1zM33 13h1v1h-1zM2 14h1v1h-1zM6 14h1v1h-1zM9 14h1v1h-1zM10 14h1v1h-1zM11 14h1v1h-1zM12 14h1v1h-1zM16 14h1v1h-1zM19 14h1v1h-1zM22 14h1v1h-1zM24 14h1v1h-1zM25 14h1v1h-1zM27 14h1v1h-1zM28 14h1v1h-1zM31 14h1v1h-1zM32 14h1v1h-1zM33 14h1v1h-1zM5 15h1v1h-1zM6 15h1v1h-1zM7 15h1v1h-1zM8 15h1v1h-1zM12 15h1v1h-1zM13 15h1v1h-1zM16 15h1v1h-1zM17 15h1v1h-1zM21 15h1v1h-1zM22 15h1v1h-1zM23 15h1v1h-1zM25 15h1v1h-1zM26 15h1v1h-1zM27 15h1v1h-1zM28 15h1v1h-1zM30 15h1v1h-1zM32 15h1v1h-1zM2 16h1v1h-1zM4 16h1v1h-1zM5 16h1v1h-1zM9 16h1v1h-1zM11 16h1v1h-1zM13 16h1v1h-1zM16 16h1v1h-1zM19 16h1v1h-1zM22 16h1v1h-1zM24 16h1v1h-1zM25 16h1v1h-1zM26 16h1v1h-1zM27 16h1v1h-1zM28 16h1v1h-1zM29 16h1v1h-1zM30 16h1v1h-1zM31 16h1v1h-1zM1 17h1v1h-1zM2 17h1v1h-1zM3 17h1v1h-1zM4 17h1v1h-1zM7 17h1v1h-1zM10 17h1v1h-1zM12 17h1v1h-1zM15 17h1v1h-1zM16 17h1v1h-1zM18 17h1v1h-1zM23 17h1v1h-1zM25 17h1v1h-1zM26 17h1v1h-1zM28 17h1v1h-1zM29 17h1v1h-1zM33 17h1v1h-1zM3 18h1v1h-1zM4 18h1v1h-1zM11 18h1v1h-1zM17 18h1v1h-1zM19 18h1v1h-1zM20 18h1v1h-1zM22 18h1v1h-1zM24 18h1v1h-1zM27 18h1v1h-1zM28 18h1v1h-1zM30 18h1v1h-1zM31 18h1v1h-1zM32 18h1v1h-1zM33 18h1v1h-1zM5 19h1v1h-1zM6 19h1v1h-1zM7 19h1v1h-1zM8 19h1v1h-1zM9 19h1v1h-1zM11 19h1v1h-1zM13 19h1v1h-1zM14 19h1v1h-1zM16 19h1v1h-1zM19 19h1v1h-1zM22 19h1v1h-1zM23 19h1v1h-1zM28 19h1v1h-1zM29 19h1v1h-1zM31 19h1v1h-1zM32 19h1v1h-1zM1 20h1v1h-1zM3 20h1v1h-1zM4 20h1v1h-1zM5 20h1v1h-1zM8 20h1v1h-1zM10 20h1v1h-1zM11 20h1v1h-1zM12 20h1v1h-1zM13 20h1v1h-1zM17 20h1v1h-1zM20 20h1v1h-1zM22 20h1v1h-1zM23 20h1v1h-1zM24 20h1v1h-1zM25 20h1v1h-1zM26 20h1v1h-1zM27 20h1v1h-1zM28 20h1v1h-1zM29 20h1v1h-1zM30 20h1v1h-1zM31 20h1v1h-1zM1 21h1v1h-1zM4 21h1v1h-1zM6 21h1v1h-1zM7 21h1v1h-1zM9 21h1v1h-1zM10 21h1v1h-1zM11 21h1v1h-1zM12 21h1v1h-1zM13 21h1v1h-1zM15 21h1v1h-1zM19 21h1v1h-1zM23 21h1v1h-1zM25 21h1v1h-1zM26 21h1v1h-1zM29 21h1v1h-1zM30 21h1v1h-1zM33 21h1v1h-1zM1 22h1v1h-1zM5 22h1v1h-1zM8 22h1v1h-1zM9 22h1v1h-1zM10 22h1v1h-1zM13 22h1v1h-1zM14 22h1v1h-1zM15 22h1v1h-1zM16 22h1v1h-1zM17 22h1v1h-1zM18 22h1v1h-1zM20 22h1v1h-1zM21 22h1v1h-1zM22 22h1v1h-1zM23 22h1v1h-1zM24 22h1v1h-1zM27 22h1v1h-1zM28 22h1v1h-1zM33 22h1v1h-1zM1 23h1v1h-1zM7 23h1v1h-1zM8 23h1v1h-1zM9 23h1v1h-1zM11 23h1v1h-1zM12 23h1v1h-1zM19 23h1v1h-1zM21 23h1v1h-1zM22 23h1v1h-1zM26 23h1v1h-1zM27 23h1v1h-1zM29 23h1v1h-1zM30 23h1v1h-1zM31 23h1v1h-1zM32 23h1v1h-1zM1 24h1v1h-1zM3 24h1v1h-1zM4 24h1v1h-1zM6 24h1v1h-1zM8 24h1v1h-1zM10 24h1v1h-1zM15 24h1v1h-1zM17 24h1v1h-1zM19 24h1v1h-1zM22 24h1v1h-1zM23 24h1v1h-1zM25 24h1v1h-1zM26 24h1v1h-1zM28 24h1v1h-1zM30 24h1v1h-1zM31 24h1v1h-1zM32 24h1v1h-1zM33 24h1v1h-1zM1 25h1v1h-1zM4 25h1v1h-1zM5 25h1v1h-1zM6 25h1v1h-1zM7 25h1v1h-1zM8 25h1v1h-1zM10 25h1v1h-1zM18 25h1v1h-1zM20 25h1v1h-1zM21 25h1v1h-1zM23 25h1v1h-1zM25 25h1v1h-1zM26 25h1v1h-1zM27 25h1v1h-1zM28 25h1v1h-1zM29 25h1v1h-1zM9 26h1v1h-1zM10 26h1v1h-1zM11 26h1v1h-1zM12 26h1v1h-1zM18 26h1v1h-1zM20 26h1v1h-1zM21 26h1v1h-1zM22 26h1v1h-1zM24 26h1v1h-1zM25 26h1v1h-1zM29 26h1v1h-1zM31 26h1v1h-1zM33 26h1v1h-1zM1 27h1v1h-1zM2 27h1v1h-1zM3 27h1v1h-1zM4 27h1v1h-1zM5 27h1v1h-1zM6 27h1v1h-1zM7 27h1v1h-1zM10 27h1v1h-1zM12 27h1v1h-1zM14 27h1v1h-1zM15 27h1v1h-1zM16 27h1v1h-1zM18 27h1v1h-1zM21 27h1v1h-1zM24 27h1v1h-1zM25 27h1v1h-1zM27 27h1v1h-1zM29 27h1v1h-1zM31 27h1v1h-1zM32 27h1v1h-1zM1 28h1v1h-1zM7 28h1v1h-1zM9 28h1v1h-1zM10 28h1v1h-1zM12 28h1v1h-1zM13 28h1v1h-1zM15 28h1v1h-1zM18 28h1v1h-1zM19 28h1v1h-1zM22 28h1v1h-1zM24 28h1v1h-1zM25 28h1v1h-1zM29 28h1v1h-1zM30 28h1v1h-1zM31 28h1v1h-1zM1 29h1v1h-1zM3 29h1v1h-1zM4 29h1v1h-1zM5 29h1v1h-1zM7 29h1v1h-1zM9 29h1v1h-1zM12 29h1v1h-1zM13 29h1v1h-1zM16 29h1v1h-1zM17 29h1v1h-1zM23 29h1v1h-1zM25 29h1v1h-1zM26 29h1v1h-1zM27 29h1v1h-1zM28 29h1v1h-1zM29 29h1v1h-1zM30 29h1v1h-1zM1 30h1v1h-1zM3 30h1v1h-1zM4 30h1v1h-1zM5 30h1v1h-1zM7 30h1v1h-1zM9 30h1v1h-1zM11 30h1v1h-1zM13 30h1v1h-1zM15 30h1v1h-1zM16 30h1v1h-1zM19 30h1v1h-1zM20 30h1v1h-1zM21 30h1v1h-1zM23 30h1v1h-1zM24 30h1v1h-1zM25 30h1v1h-1zM26 30h1v1h-1zM29 30h1v1h-1zM31 30h1v1h-1zM32 30h1v1h-1zM33 30h1v1h-1zM1 31h1v1h-1zM3 31h1v1h-1zM4 31h1v1h-1zM5 31h1v1h-1zM7 31h1v1h-1zM9 31h1v1h-1zM10 31h1v1h-1zM11 31h1v1h-1zM14 31h1v1h-1zM15 31h1v1h-1zM16 31h1v1h-1zM17 31h1v1h-1zM22 31h1v1h-1zM24 31h1v1h-1zM25 31h1v1h-1zM26 31h1v1h-1zM27 31h1v1h-1zM28 31h1v1h-1zM30 31h1v1h-1zM1 32h1v1h-1zM7 32h1v1h-1zM10 32h1v1h-1zM11 32h1v1h-1zM12 32h1v1h-1zM13 32h1v1h-1zM14 32h1v1h-1zM16 32h1v1h-1zM21 32h1v1h-1zM22 32h1v1h-1zM26 32h1v1h-1zM27 32h1v1h-1zM29 32h1v1h-1zM30 32h1v1h-1zM31 32h1v1h-1zM1 33h1v1h-1zM2 33h1v1h-1zM3 33h1v1h-1zM4 33h1v1h-1zM5 33h1v1h-1zM6 33h1v1h-1zM7 33h1v1h-1zM9 33h1v1h-1zM13 33h1v1h-1zM14 33h1v1h-1zM16 33h1v1h-1zM18 33h1v1h-1zM23 33h1v1h-1zM24 33h1v1h-1zM25 33h1v1h-1zM28 33h1v1h-1zM30 33h1v1h-1zM32 33h1v1h-1z" fill="#021430"/></svg><em>امسح الرمز لفتح المختبر</em></span></button>
+<h3 class="sh2" data-topic="القانون الأول لنيوتن">قانون الحركة الأول لنيوتن <span class="en2">Newton's first law</span><span class="bk">📖 الكتاب ص 24</span></h3>
+<p>يبقى الكتاب ساكناً عند وضعه على المنضدة، وإذا دفعته بقوة يعود إلى السكون بعد مدة. وتستمر الكرة في حركتها حتى تدخل المرمى إذا لم يصدّها الحارس. فالقوة والحركة مرتبطتان، وقد وضّح العالم <b>نيوتن</b> العلاقة بينهما بقوانين سُمّيت باسمه.</p>
+<div class="blk def"><p><span class="tg def">تعريف</span> <b>قانون الحركة الأول لنيوتن:</b> <span class="k">الجسم الساكن يبقى ساكناً، والمتحرك يبقى متحركاً بالسرعة والاتجاه نفسه، ما لم تؤثر فيه قوة تغيّر حالته الحركية</span>.</p></div>
+<div class="blk note"><p><b>تصحيح تاريخي:</b> ورد في الكتاب (ص 24) أن نيوتن وضع قوانينه <b>عام 1860</b>، والصحيح أنه نشرها <b>عام 1687م</b> في كتابه «المبادئ الرياضية للفلسفة الطبيعية»، وقد توفي نيوتن عام 1727م.</p></div>
+</div>
+<div class="pf"><span></span></div>
+</section>
+
+<!-- ===== 2-1 page: inertia ===== -->
+<section class="page" data-ch="2">
+<div class="rh"><svg><use href="#logo"/></svg><b>بحر الفيزياء</b><span class="sp"></span><span>الدرس 2-1 · القصور الذاتي</span></div>
+<div class="body">
+<h3 class="sh2" data-topic="القصور الذاتي">القصور الذاتي <span class="en2">Inertia</span><span class="bk">📖 الكتاب ص 24</span></h3>
+<p>الكتاب في المثال الأول يحاول الاحتفاظ بحالة <b>السكون</b>، والكرة في المثال الثاني تحاول الاحتفاظ بسرعتها ثابتةً في <b>المقدار والاتجاه</b>. ويعود ذلك إلى امتلاك الجسم خاصية <b>الاستمرارية</b> أو <b>القصور الذاتي</b>.</p>
+<div class="blk def"><p><span class="tg def">تعريف</span> <b>القصور الذاتي (الاستمرارية):</b> <span class="k">ميل الجسم إلى مقاومة أي تغيير في حالته الحركية</span>. ولذلك يسمى القانون الأول لنيوتن أيضاً <b>قانون القصور الذاتي</b>.</p></div>
+<div class="qa"><p class="qq"><span class="tg why">علّل</span> يندفع راكب الدراجة بقوة إلى الأمام عند توقف الدراجة بشكل مفاجئ.</p><p class="aa">بسبب <b>القصور الذاتي</b>؛ فالراكب يستمر في حركته بنفس اتجاه سرعة الدراجة، لأن جسمه يقاوم تغيير حالته الحركية.</p></div>
+<div class="qa"><p class="qq"><span class="tg q">سؤال</span> ما الفائدة العملية من استعمال حزام الأمان؟</p><p class="aa">يمنع اندفاع راكب السيارة إلى الأمام في أثناء الحوادث (عند التوقف المفاجئ) بسبب قصوره الذاتي، ويقيه من الضرر الذي قد يصيبه.</p></div>
+<figure class="fig"><svg viewBox="0 0 600 150" width="560">
+<g transform="translate(40,10)"><rect x="0" y="50" width="200" height="50" rx="14" fill="#1270b5"/><path d="M40 50 L70 15 H150 L180 50z" fill="#7cc4ff" stroke="#1270b5" stroke-width="3"/><circle cx="45" cy="104" r="15" fill="#1e293b"/><circle cx="160" cy="104" r="15" fill="#1e293b"/><circle cx="120" cy="34" r="10" fill="#fcd9b6"/><path d="M110 44 L135 70" stroke="#dc2626" stroke-width="5"/><text x="100" y="125" text-anchor="middle" font-size="12" font-family="IBM Plex Sans Arabic" fill="#4a6577">حزام الأمان يمنع الاندفاع</text></g>
+<g transform="translate(330,10)"><circle cx="40" cy="95" r="22" fill="none" stroke="#1e293b" stroke-width="5"/><circle cx="180" cy="95" r="22" fill="none" stroke="#1e293b" stroke-width="5"/><path d="M40 95 L90 55 L150 55 L180 95 M90 55 L110 95 L150 55" stroke="#475569" stroke-width="5" fill="none"/><circle cx="150" cy="18" r="10" fill="#fcd9b6"/><path d="M140 26 L110 52" stroke="#0d4f8f" stroke-width="7" stroke-linecap="round"/><path d="M175 18 h40" stroke="#f59e0b" stroke-width="4"/><path d="M212 10 l14 8 l-14 8z" fill="#f59e0b"/><text x="120" y="125" text-anchor="middle" font-size="12" font-family="IBM Plex Sans Arabic" fill="#4a6577">يندفع الراكب للأمام عند التوقف المفاجئ</text></g></svg></figure>
+<div class="blk"><p><b>الكتلة مقياس للقصور الذاتي:</b> كلما <b>كبرت كتلة</b> الجسم كبر قصوره الذاتي، فصعب تغيير حالته الحركية. فتحريك الكرسي أسهل بكثير من تحريك منضدة كبيرة، وإيقاف دراجة هوائية أسهل من إيقاف سيارة تسير بالسرعة نفسها.</p></div>
+<div class="qa"><p class="qq"><span class="tg q">سؤال</span> ماذا نقصد بالقصور الذاتي لجسم ما؟ وعلى ماذا يعتمد؟ <span class="bk">📖 ص 24</span></p><p class="aa">هو ميل الجسم إلى مقاومة أي تغيير في حالته الحركية، ويعتمد على <b>كتلة الجسم</b>: يزداد بزيادتها.</p></div>
+<div class="qa"><p class="qq"><span class="tg why">علّل</span> تحريك الكرسي أسهل من تحريك منضدة كبيرة، وإيقاف دراجة أسهل من إيقاف سيارة تسير بالسرعة نفسها.</p><p class="aa">لأن القصور الذاتي للمنضدة والسيارة <b>أكبر</b> بسبب كبر كتلتيهما، مقارنةً بكتلة الكرسي والدراجة.</p></div>
+</div>
+<div class="pf"><span></span></div>
+</section>
+
+<!-- ===== 2-1 page: second law ===== -->
+<section class="page" data-ch="2">
+<div class="rh"><svg><use href="#logo"/></svg><b>بحر الفيزياء</b><span class="sp"></span><span>الدرس 2-1 · القانون الثاني لنيوتن</span></div>
+<div class="body">
+<h3 class="sh2" data-topic="القانون الثاني لنيوتن">قانون الحركة الثاني لنيوتن <span class="en2">Newton's second law</span><span class="bk">📖 الكتاب ص 25</span></h3>
+<p>قد تتغلب القوة على القصور الذاتي لجسم ما وتعمل على <b>تغيير سرعته</b>، فيصبح في حالة حركية جديدة ويكتسب تعجيلاً يعتمد على:</p>
+<div class="g2">
+<div class="qa"><p class="qq">1- مقدار القوة المؤثرة في الجسم</p><p class="aa">عندما تدفع عربة بقوة كبيرة تتحرك بسرعة أكبر مما لو دفعتها بقوة صغيرة.</p></div>
+<div class="qa"><p class="qq">2- كتلة الجسم</p><p class="aa">تتحرك السيارة الصغيرة بسرعة أكبر من السيارة الكبيرة عندما تؤثر فيهما القوة نفسها.</p></div></div>
+<div class="blk def"><p><span class="tg def">تعريف</span> <b>قانون الحركة الثاني لنيوتن:</b> إذا أثّرت قوة محصلة في جسم ما أكسبته تعجيلاً <span class="k">يتناسب طردياً معها ويكون باتجاهها</span>، و<span class="k">عكسياً مع كتلة الجسم</span>.</p></div>
+<div class="law"><span class="tg law">قانون</span> القوة = الكتلة × التعجيل &nbsp; <span class="m" style="font-size:19px">F (N) = m (kg) × a (m/s²)</span></div>
+<div class="blk note"><p><b>وحدة القوة:</b> النيوتن <span class="m">N</span>، وهو القوة التي إذا أثرت في كتلة <span class="m">1 kg</span> أكسبتها تعجيلاً <span class="m">1 m/s²</span>، أي <span class="m">1 N = 1 kg·m/s²</span>.</p></div>
+<div class="g2">
+<div class="qa"><p class="qq"><span class="tg ex">مثال</span> ما القوة اللازمة لتحريك صندوق كتلته <span class="m">50 kg</span> بتعجيل خطي مقداره <span class="m">2 m/s²</span>؟ <span class="bk">📖 ص 25</span></p><div class="ceq"><span class="m">F = m a = 50 × 2</span></div><p class="aa r" style="text-align:center"><span class="m">F = 100 N</span></p></div>
+<div class="qa"><p class="qq"><span class="tg tmr">سؤال الكتاب</span> لاحظ الشكل واحسب القوة اللازمة لتحريك سيارة كتلتها <span class="m">1000 kg</span> بتعجيل <span class="m">0.5 m/s²</span>. <span class="bk">📖 ص 25</span></p><div class="ceq"><span class="m">F = m a = 1000 × 0.5</span></div><p class="aa r" style="text-align:center"><span class="m">F = 500 N</span></p></div></div>
+<div class="qa"><p class="qq"><span class="tg act">نشاط</span> القانون الثاني لنيوتن <span class="bk">📖 ص 25</span></p><p class="aa">نربط عربة صغيرة بخطّاف ميزان نابضي على سطح أملس، ونسحبها بقوة <span class="m">2 N</span>، ثم نكرر بزيادة القوة في كل مرة ونلاحظ تغيّر سرعتها.</p>
+<p class="aa"><b>ما الذي يزداد بزيادة القوة وبثبوت كتلة الجسم؟</b> يزداد <b>تعجيل</b> العربة، أي يزداد تغيّر سرعتها في كل ثانية.</p></div>
+<div class="qa"><p class="qq"><span class="tg q">سؤال</span> ما العلاقة بين تعجيل الجسم ومحصلة القوى المؤثرة فيه؟ وماذا نسمي هذه العلاقة؟</p><p class="aa">يتناسب التعجيل <b>طردياً</b> مع محصلة القوى (بثبوت الكتلة) ويكون باتجاهها، وتسمى هذه العلاقة <b>القانون الثاني لنيوتن</b>.</p></div>
+<button class="labbtn" data-lab="newton2"><span class="ic">🔬</span><span><b>مختبر: القانون الثاني لنيوتن</b><small>غيّر القوة وكتلة العربة، وشاهد كيف يتغير التعجيل</small></span><span class="go">افتح المختبر</span><span class="qr"><svg viewBox="0 0 35 35" shape-rendering="crispEdges"><path d="M1 1h1v1h-1zM2 1h1v1h-1zM3 1h1v1h-1zM4 1h1v1h-1zM5 1h1v1h-1zM6 1h1v1h-1zM7 1h1v1h-1zM10 1h1v1h-1zM11 1h1v1h-1zM12 1h1v1h-1zM13 1h1v1h-1zM19 1h1v1h-1zM20 1h1v1h-1zM21 1h1v1h-1zM24 1h1v1h-1zM27 1h1v1h-1zM28 1h1v1h-1zM29 1h1v1h-1zM30 1h1v1h-1zM31 1h1v1h-1zM32 1h1v1h-1zM33 1h1v1h-1zM1 2h1v1h-1zM7 2h1v1h-1zM11 2h1v1h-1zM13 2h1v1h-1zM16 2h1v1h-1zM17 2h1v1h-1zM19 2h1v1h-1zM21 2h1v1h-1zM23 2h1v1h-1zM27 2h1v1h-1zM33 2h1v1h-1zM1 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM7 3h1v1h-1zM9 3h1v1h-1zM12 3h1v1h-1zM13 3h1v1h-1zM15 3h1v1h-1zM17 3h1v1h-1zM20 3h1v1h-1zM21 3h1v1h-1zM22 3h1v1h-1zM25 3h1v1h-1zM27 3h1v1h-1zM29 3h1v1h-1zM30 3h1v1h-1zM31 3h1v1h-1zM33 3h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1zM7 4h1v1h-1zM9 4h1v1h-1zM11 4h1v1h-1zM13 4h1v1h-1zM19 4h1v1h-1zM23 4h1v1h-1zM24 4h1v1h-1zM25 4h1v1h-1zM27 4h1v1h-1zM29 4h1v1h-1zM30 4h1v1h-1zM31 4h1v1h-1zM33 4h1v1h-1zM1 5h1v1h-1zM3 5h1v1h-1zM4 5h1v1h-1zM5 5h1v1h-1zM7 5h1v1h-1zM9 5h1v1h-1zM10 5h1v1h-1zM12 5h1v1h-1zM14 5h1v1h-1zM15 5h1v1h-1zM16 5h1v1h-1zM17 5h1v1h-1zM18 5h1v1h-1zM21 5h1v1h-1zM24 5h1v1h-1zM27 5h1v1h-1zM29 5h1v1h-1zM30 5h1v1h-1zM31 5h1v1h-1zM33 5h1v1h-1zM1 6h1v1h-1zM7 6h1v1h-1zM9 6h1v1h-1zM10 6h1v1h-1zM11 6h1v1h-1zM14 6h1v1h-1zM15 6h1v1h-1zM19 6h1v1h-1zM20 6h1v1h-1zM22 6h1v1h-1zM23 6h1v1h-1zM27 6h1v1h-1zM33 6h1v1h-1zM1 7h1v1h-1zM2 7h1v1h-1zM3 7h1v1h-1zM4 7h1v1h-1zM5 7h1v1h-1zM6 7h1v1h-1zM7 7h1v1h-1zM9 7h1v1h-1zM11 7h1v1h-1zM13 7h1v1h-1zM15 7h1v1h-1zM17 7h1v1h-1zM19 7h1v1h-1zM21 7h1v1h-1zM23 7h1v1h-1zM25 7h1v1h-1zM27 7h1v1h-1zM28 7h1v1h-1zM29 7h1v1h-1zM30 7h1v1h-1zM31 7h1v1h-1zM32 7h1v1h-1zM33 7h1v1h-1zM9 8h1v1h-1zM10 8h1v1h-1zM11 8h1v1h-1zM12 8h1v1h-1zM13 8h1v1h-1zM15 8h1v1h-1zM17 8h1v1h-1zM20 8h1v1h-1zM21 8h1v1h-1zM22 8h1v1h-1zM23 8h1v1h-1zM1 9h1v1h-1zM3 9h1v1h-1zM4 9h1v1h-1zM5 9h1v1h-1zM6 9h1v1h-1zM7 9h1v1h-1zM10 9h1v1h-1zM11 9h1v1h-1zM14 9h1v1h-1zM15 9h1v1h-1zM18 9h1v1h-1zM20 9h1v1h-1zM23 9h1v1h-1zM24 9h1v1h-1zM25 9h1v1h-1zM27 9h1v1h-1zM28 9h1v1h-1zM29 9h1v1h-1zM30 9h1v1h-1zM31 9h1v1h-1zM1 10h1v1h-1zM3 10h1v1h-1zM6 10h1v1h-1zM8 10h1v1h-1zM11 10h1v1h-1zM13 10h1v1h-1zM14 10h1v1h-1zM15 10h1v1h-1zM17 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM21 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM27 10h1v1h-1zM28 10h1v1h-1zM30 10h1v1h-1zM31 10h1v1h-1zM32 10h1v1h-1zM33 10h1v1h-1zM2 11h1v1h-1zM4 11h1v1h-1zM7 11h1v1h-1zM8 11h1v1h-1zM10 11h1v1h-1zM12 11h1v1h-1zM13 11h1v1h-1zM14 11h1v1h-1zM15 11h1v1h-1zM16 11h1v1h-1zM17 11h1v1h-1zM18 11h1v1h-1zM22 11h1v1h-1zM23 11h1v1h-1zM25 11h1v1h-1zM26 11h1v1h-1zM27 11h1v1h-1zM29 11h1v1h-1zM31 11h1v1h-1zM32 11h1v1h-1zM2 12h1v1h-1zM5 12h1v1h-1zM6 12h1v1h-1zM10 12h1v1h-1zM11 12h1v1h-1zM12 12h1v1h-1zM14 12h1v1h-1zM16 12h1v1h-1zM18 12h1v1h-1zM19 12h1v1h-1zM20 12h1v1h-1zM21 12h1v1h-1zM22 12h1v1h-1zM23 12h1v1h-1zM26 12h1v1h-1zM27 12h1v1h-1zM29 12h1v1h-1zM30 12h1v1h-1zM31 12h1v1h-1zM32 12h1v1h-1zM1 13h1v1h-1zM3 13h1v1h-1zM7 13h1v1h-1zM8 13h1v1h-1zM9 13h1v1h-1zM10 13h1v1h-1zM15 13h1v1h-1zM17 13h1v1h-1zM20 13h1v1h-1zM23 13h1v1h-1zM24 13h1v1h-1zM25 13h1v1h-1zM28 13h1v1h-1zM29 13h1v1h-1zM30 13h1v1h-1zM33 13h1v1h-1zM3 14h1v1h-1zM8 14h1v1h-1zM9 14h1v1h-1zM10 14h1v1h-1zM11 14h1v1h-1zM12 14h1v1h-1zM13 14h1v1h-1zM16 14h1v1h-1zM19 14h1v1h-1zM22 14h1v1h-1zM23 14h1v1h-1zM24 14h1v1h-1zM25 14h1v1h-1zM27 14h1v1h-1zM28 14h1v1h-1zM31 14h1v1h-1zM32 14h1v1h-1zM33 14h1v1h-1zM3 15h1v1h-1zM4 15h1v1h-1zM5 15h1v1h-1zM6 15h1v1h-1zM7 15h1v1h-1zM12 15h1v1h-1zM16 15h1v1h-1zM17 15h1v1h-1zM22 15h1v1h-1zM23 15h1v1h-1zM25 15h1v1h-1zM26 15h1v1h-1zM27 15h1v1h-1zM28 15h1v1h-1zM30 15h1v1h-1zM32 15h1v1h-1zM2 16h1v1h-1zM5 16h1v1h-1zM11 16h1v1h-1zM13 16h1v1h-1zM16 16h1v1h-1zM19 16h1v1h-1zM20 16h1v1h-1zM22 16h1v1h-1zM24 16h1v1h-1zM25 16h1v1h-1zM26 16h1v1h-1zM27 16h1v1h-1zM28 16h1v1h-1zM29 16h1v1h-1zM30 16h1v1h-1zM31 16h1v1h-1zM1 17h1v1h-1zM2 17h1v1h-1zM4 17h1v1h-1zM7 17h1v1h-1zM8 17h1v1h-1zM10 17h1v1h-1zM12 17h1v1h-1zM15 17h1v1h-1zM16 17h1v1h-1zM18 17h1v1h-1zM23 17h1v1h-1zM25 17h1v1h-1zM26 17h1v1h-1zM28 17h1v1h-1zM29 17h1v1h-1zM33 17h1v1h-1zM3 18h1v1h-1zM4 18h1v1h-1zM5 18h1v1h-1zM11 18h1v1h-1zM14 18h1v1h-1zM17 18h1v1h-1zM19 18h1v1h-1zM20 18h1v1h-1zM22 18h1v1h-1zM24 18h1v1h-1zM27 18h1v1h-1zM28 18h1v1h-1zM30 18h1v1h-1zM31 18h1v1h-1zM32 18h1v1h-1zM33 18h1v1h-1zM6 19h1v1h-1zM7 19h1v1h-1zM8 19h1v1h-1zM9 19h1v1h-1zM11 19h1v1h-1zM13 19h1v1h-1zM15 19h1v1h-1zM16 19h1v1h-1zM19 19h1v1h-1zM23 19h1v1h-1zM28 19h1v1h-1zM29 19h1v1h-1zM31 19h1v1h-1zM32 19h1v1h-1zM3 20h1v1h-1zM4 20h1v1h-1zM6 20h1v1h-1zM8 20h1v1h-1zM10 20h1v1h-1zM11 20h1v1h-1zM12 20h1v1h-1zM13 20h1v1h-1zM14 20h1v1h-1zM17 20h1v1h-1zM20 20h1v1h-1zM22 20h1v1h-1zM23 20h1v1h-1zM24 20h1v1h-1zM25 20h1v1h-1zM26 20h1v1h-1zM27 20h1v1h-1zM28 20h1v1h-1zM29 20h1v1h-1zM30 20h1v1h-1zM31 20h1v1h-1zM1 21h1v1h-1zM2 21h1v1h-1zM5 21h1v1h-1zM6 21h1v1h-1zM7 21h1v1h-1zM9 21h1v1h-1zM11 21h1v1h-1zM12 21h1v1h-1zM19 21h1v1h-1zM21 21h1v1h-1zM23 21h1v1h-1zM25 21h1v1h-1zM26 21h1v1h-1zM29 21h1v1h-1zM30 21h1v1h-1zM33 21h1v1h-1zM1 22h1v1h-1zM3 22h1v1h-1zM4 22h1v1h-1zM5 22h1v1h-1zM8 22h1v1h-1zM9 22h1v1h-1zM10 22h1v1h-1zM11 22h1v1h-1zM14 22h1v1h-1zM15 22h1v1h-1zM16 22h1v1h-1zM17 22h1v1h-1zM18 22h1v1h-1zM20 22h1v1h-1zM22 22h1v1h-1zM23 22h1v1h-1zM24 22h1v1h-1zM27 22h1v1h-1zM28 22h1v1h-1zM33 22h1v1h-1zM1 23h1v1h-1zM4 23h1v1h-1zM7 23h1v1h-1zM8 23h1v1h-1zM9 23h1v1h-1zM11 23h1v1h-1zM19 23h1v1h-1zM22 23h1v1h-1zM26 23h1v1h-1zM27 23h1v1h-1zM29 23h1v1h-1zM30 23h1v1h-1zM31 23h1v1h-1zM32 23h1v1h-1zM1 24h1v1h-1zM6 24h1v1h-1zM9 24h1v1h-1zM10 24h1v1h-1zM12 24h1v1h-1zM13 24h1v1h-1zM15 24h1v1h-1zM17 24h1v1h-1zM19 24h1v1h-1zM20 24h1v1h-1zM21 24h1v1h-1zM22 24h1v1h-1zM23 24h1v1h-1zM25 24h1v1h-1zM26 24h1v1h-1zM28 24h1v1h-1zM30 24h1v1h-1zM31 24h1v1h-1zM32 24h1v1h-1zM33 24h1v1h-1zM1 25h1v1h-1zM4 25h1v1h-1zM5 25h1v1h-1zM6 25h1v1h-1zM7 25h1v1h-1zM10 25h1v1h-1zM18 25h1v1h-1zM20 25h1v1h-1zM21 25h1v1h-1zM23 25h1v1h-1zM25 25h1v1h-1zM26 25h1v1h-1zM27 25h1v1h-1zM28 25h1v1h-1zM29 25h1v1h-1zM9 26h1v1h-1zM10 26h1v1h-1zM11 26h1v1h-1zM12 26h1v1h-1zM14 26h1v1h-1zM18 26h1v1h-1zM20 26h1v1h-1zM21 26h1v1h-1zM22 26h1v1h-1zM24 26h1v1h-1zM25 26h1v1h-1zM29 26h1v1h-1zM31 26h1v1h-1zM33 26h1v1h-1zM1 27h1v1h-1zM2 27h1v1h-1zM3 27h1v1h-1zM4 27h1v1h-1zM5 27h1v1h-1zM6 27h1v1h-1zM7 27h1v1h-1zM10 27h1v1h-1zM11 27h1v1h-1zM12 27h1v1h-1zM14 27h1v1h-1zM15 27h1v1h-1zM16 27h1v1h-1zM18 27h1v1h-1zM21 27h1v1h-1zM22 27h1v1h-1zM23 27h1v1h-1zM24 27h1v1h-1zM25 27h1v1h-1zM27 27h1v1h-1zM29 27h1v1h-1zM31 27h1v1h-1zM32 27h1v1h-1zM1 28h1v1h-1zM7 28h1v1h-1zM9 28h1v1h-1zM11 28h1v1h-1zM12 28h1v1h-1zM13 28h1v1h-1zM14 28h1v1h-1zM15 28h1v1h-1zM18 28h1v1h-1zM19 28h1v1h-1zM22 28h1v1h-1zM24 28h1v1h-1zM25 28h1v1h-1zM29 28h1v1h-1zM30 28h1v1h-1zM31 28h1v1h-1zM1 29h1v1h-1zM3 29h1v1h-1zM4 29h1v1h-1zM5 29h1v1h-1zM7 29h1v1h-1zM9 29h1v1h-1zM11 29h1v1h-1zM12 29h1v1h-1zM13 29h1v1h-1zM15 29h1v1h-1zM16 29h1v1h-1zM17 29h1v1h-1zM23 29h1v1h-1zM25 29h1v1h-1zM26 29h1v1h-1zM27 29h1v1h-1zM28 29h1v1h-1zM29 29h1v1h-1zM30 29h1v1h-1zM1 30h1v1h-1zM3 30h1v1h-1zM4 30h1v1h-1zM5 30h1v1h-1zM7 30h1v1h-1zM9 30h1v1h-1zM13 30h1v1h-1zM15 30h1v1h-1zM16 30h1v1h-1zM19 30h1v1h-1zM20 30h1v1h-1zM21 30h1v1h-1zM24 30h1v1h-1zM25 30h1v1h-1zM26 30h1v1h-1zM29 30h1v1h-1zM31 30h1v1h-1zM32 30h1v1h-1zM33 30h1v1h-1zM1 31h1v1h-1zM3 31h1v1h-1zM4 31h1v1h-1zM5 31h1v1h-1zM7 31h1v1h-1zM9 31h1v1h-1zM10 31h1v1h-1zM11 31h1v1h-1zM13 31h1v1h-1zM14 31h1v1h-1zM15 31h1v1h-1zM16 31h1v1h-1zM17 31h1v1h-1zM21 31h1v1h-1zM22 31h1v1h-1zM24 31h1v1h-1zM25 31h1v1h-1zM26 31h1v1h-1zM27 31h1v1h-1zM28 31h1v1h-1zM30 31h1v1h-1zM1 32h1v1h-1zM7 32h1v1h-1zM10 32h1v1h-1zM11 32h1v1h-1zM14 32h1v1h-1zM16 32h1v1h-1zM20 32h1v1h-1zM21 32h1v1h-1zM22 32h1v1h-1zM26 32h1v1h-1zM27 32h1v1h-1zM29 32h1v1h-1zM30 32h1v1h-1zM31 32h1v1h-1zM1 33h1v1h-1zM2 33h1v1h-1zM3 33h1v1h-1zM4 33h1v1h-1zM5 33h1v1h-1zM6 33h1v1h-1zM7 33h1v1h-1zM9 33h1v1h-1zM13 33h1v1h-1zM14 33h1v1h-1zM16 33h1v1h-1zM18 33h1v1h-1zM20 33h1v1h-1zM23 33h1v1h-1zM24 33h1v1h-1zM25 33h1v1h-1zM28 33h1v1h-1zM30 33h1v1h-1zM32 33h1v1h-1z" fill="#021430"/></svg><em>امسح الرمز لفتح المختبر</em></span></button>
+</div>
+<div class="pf"><span></span></div>
+</section>
+
+<!-- ===== 2-1 page: third law ===== -->
+<section class="page" data-ch="2">
+<div class="rh"><svg><use href="#logo"/></svg><b>بحر الفيزياء</b><span class="sp"></span><span>الدرس 2-1 · القانون الثالث لنيوتن</span></div>
+<div class="body">
+<h3 class="sh2" data-topic="القانون الثالث لنيوتن">قانون الحركة الثالث لنيوتن <span class="en2">Newton's third law</span><span class="bk">📖 الكتاب ص 25–26</span></h3>
+<p>هل فكرت كيف تجري عملية السير على الأقدام؟ أنت تدفع الأرض بقدمك بقوة نحو <b>الخلف</b>، والأرض تؤثر فيك بمقدار القوة نفسها وتدفع قدميك نحو <b>الأمام</b>، فتندفع إلى الأمام. وعندما تدفع جداراً ثابتاً بقوة، يؤثر الجدار فيك بقوة رد فعل مساوية لقوتك ومعاكسة لها في الاتجاه.</p>
+<div class="blk def"><p><span class="tg def">تعريف</span> <b>قانون الحركة الثالث لنيوتن:</b> <span class="k">لكل قوة فعل قوة رد فعل مساوية لها في المقدار ومعاكسة لها في الاتجاه</span>.</p></div>
+<div class="blk"><p>يدرس هذا القانون <b>التأثير المتبادل للقوى المؤثرة بين جسمين</b>: قوة الفعل تؤثر في أحد الجسمين، وقوة رد الفعل تؤثر في الجسم الآخر، أي أن الفعل ورد الفعل <span class="k">يعملان على جسمين مختلفين</span>، ولذلك لا تلغي إحداهما الأخرى.</p></div>
+<figure class="fig"><svg viewBox="0 0 640 160" width="600">
+<g transform="translate(40,6)"><path d="M60 20 q20 -18 40 0 v80 h-40z" fill="#e2e8f0" stroke="#475569" stroke-width="2"/><path d="M60 100 l-12 20 h64 l-12 -20z" fill="#94a3b8"/><path d="M68 120 q12 30 24 0" fill="#f59e0b"/><path d="M80 120 v24" stroke="#f87171" stroke-width="4"/><path d="M73 140 l7 10 l7 -10z" fill="#f87171"/><path d="M80 14 v-10" stroke="#16a34a" stroke-width="4"/><path d="M73 8 l7 -10 l7 10z" fill="#16a34a"/><text x="80" y="140" font-size="11" font-family="IBM Plex Sans Arabic" fill="#4a6577" text-anchor="middle" dx="60">الغازات للأسفل</text><text x="80" y="10" font-size="11" font-family="IBM Plex Sans Arabic" fill="#4a6577" dx="55">الصاروخ للأعلى</text></g>
+<g transform="translate(330,20)"><path d="M0 60 q80 30 160 0 l-14 24 h-132z" fill="#b45309"/><circle cx="80" cy="36" r="10" fill="#fcd9b6"/><path d="M80 46 v20 M80 52 L40 70 L-10 100" stroke="#334155" stroke-width="4" fill="none"/><path d="M-20 105 h-40" stroke="#f87171" stroke-width="4"/><path d="M-56 98 l-10 7 l10 7z" fill="#f87171"/><path d="M170 50 h40" stroke="#16a34a" stroke-width="4"/><path d="M206 43 l10 7 l-10 7z" fill="#16a34a"/><path d="M-80 112 q20 -6 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0" stroke="#38bdf8" fill="none" stroke-width="2"/><text x="-40" y="130" font-size="11" font-family="IBM Plex Sans Arabic" fill="#4a6577">المجذاف يدفع الماء للخلف</text><text x="160" y="40" font-size="11" font-family="IBM Plex Sans Arabic" fill="#4a6577">الزورق للأمام</text></g>
+</svg><figcaption>السهم الأحمر قوة الفعل، والأخضر قوة رد الفعل على الجسم الآخر</figcaption></figure>
+<div class="qa"><p class="qq"><span class="tg q">سؤال</span> اذكر أمثلة على القانون الثالث لنيوتن. <span class="bk">📖 ص 26</span></p><ol class="stp">
+<li><b>اندفاع الصاروخ إلى الأعلى</b> نتيجة انبعاث الغازات المتدفقة نحو الأسفل.</li>
+<li><b>التجذيف:</b> يدفع الشخص الماء بقوة إلى الخلف بالمجذاف، فيؤثر الماء في المجذاف والزورق بقوة رد فعل تدفعه إلى الأمام.</li>
+<li><b>السير على الأقدام:</b> تدفع الأرض بقدمك إلى الخلف، فتدفعك الأرض إلى الأمام.</li>
+<li><b>دفع جدار ثابت:</b> يؤثر فيك الجدار بقوة مساوية ومعاكسة.</li></ol></div>
+<div class="qa"><p class="qq"><span class="tg q">سؤال الكتاب</span> اذكر أمثلة أخرى لقوة الفعل وقوة رد الفعل. <span class="bk">📖 ص 26</span></p><p class="aa">اندفاع البالون إلى الأمام عند خروج الهواء منه إلى الخلف، ودفع السبّاح جدار المسبح بقدميه فيندفع إلى الأمام، وارتداد البندقية إلى الخلف عند انطلاق الرصاصة إلى الأمام، وقفز شخص من قارب إلى الشاطئ فيندفع القارب إلى الخلف.</p></div>
+<button class="labbtn" data-lab="newton3"><span class="ic">🔬</span><span><b>مختبر: القانون الثالث لنيوتن</b><small>متزلجان يدفع أحدهما الآخر: غيّر كتلتيهما وقارن القوتين والتعجيلين</small></span><span class="go">افتح المختبر</span><span class="qr"><svg viewBox="0 0 35 35" shape-rendering="crispEdges"><path d="M1 1h1v1h-1zM2 1h1v1h-1zM3 1h1v1h-1zM4 1h1v1h-1zM5 1h1v1h-1zM6 1h1v1h-1zM7 1h1v1h-1zM10 1h1v1h-1zM11 1h1v1h-1zM12 1h1v1h-1zM13 1h1v1h-1zM19 1h1v1h-1zM20 1h1v1h-1zM21 1h1v1h-1zM24 1h1v1h-1zM27 1h1v1h-1zM28 1h1v1h-1zM29 1h1v1h-1zM30 1h1v1h-1zM31 1h1v1h-1zM32 1h1v1h-1zM33 1h1v1h-1zM1 2h1v1h-1zM7 2h1v1h-1zM11 2h1v1h-1zM13 2h1v1h-1zM16 2h1v1h-1zM17 2h1v1h-1zM19 2h1v1h-1zM21 2h1v1h-1zM23 2h1v1h-1zM27 2h1v1h-1zM33 2h1v1h-1zM1 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM7 3h1v1h-1zM9 3h1v1h-1zM10 3h1v1h-1zM12 3h1v1h-1zM13 3h1v1h-1zM15 3h1v1h-1zM17 3h1v1h-1zM20 3h1v1h-1zM21 3h1v1h-1zM22 3h1v1h-1zM25 3h1v1h-1zM27 3h1v1h-1zM29 3h1v1h-1zM30 3h1v1h-1zM31 3h1v1h-1zM33 3h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1zM7 4h1v1h-1zM9 4h1v1h-1zM10 4h1v1h-1zM19 4h1v1h-1zM23 4h1v1h-1zM24 4h1v1h-1zM25 4h1v1h-1zM27 4h1v1h-1zM29 4h1v1h-1zM30 4h1v1h-1zM31 4h1v1h-1zM33 4h1v1h-1zM1 5h1v1h-1zM3 5h1v1h-1zM4 5h1v1h-1zM5 5h1v1h-1zM7 5h1v1h-1zM9 5h1v1h-1zM10 5h1v1h-1zM11 5h1v1h-1zM12 5h1v1h-1zM13 5h1v1h-1zM14 5h1v1h-1zM15 5h1v1h-1zM16 5h1v1h-1zM17 5h1v1h-1zM18 5h1v1h-1zM21 5h1v1h-1zM24 5h1v1h-1zM27 5h1v1h-1zM29 5h1v1h-1zM30 5h1v1h-1zM31 5h1v1h-1zM33 5h1v1h-1zM1 6h1v1h-1zM7 6h1v1h-1zM9 6h1v1h-1zM10 6h1v1h-1zM11 6h1v1h-1zM14 6h1v1h-1zM15 6h1v1h-1zM19 6h1v1h-1zM20 6h1v1h-1zM22 6h1v1h-1zM23 6h1v1h-1zM27 6h1v1h-1zM33 6h1v1h-1zM1 7h1v1h-1zM2 7h1v1h-1zM3 7h1v1h-1zM4 7h1v1h-1zM5 7h1v1h-1zM6 7h1v1h-1zM7 7h1v1h-1zM9 7h1v1h-1zM11 7h1v1h-1zM13 7h1v1h-1zM15 7h1v1h-1zM17 7h1v1h-1zM19 7h1v1h-1zM21 7h1v1h-1zM23 7h1v1h-1zM25 7h1v1h-1zM27 7h1v1h-1zM28 7h1v1h-1zM29 7h1v1h-1zM30 7h1v1h-1zM31 7h1v1h-1zM32 7h1v1h-1zM33 7h1v1h-1zM9 8h1v1h-1zM10 8h1v1h-1zM11 8h1v1h-1zM12 8h1v1h-1zM13 8h1v1h-1zM15 8h1v1h-1zM17 8h1v1h-1zM20 8h1v1h-1zM21 8h1v1h-1zM22 8h1v1h-1zM23 8h1v1h-1zM1 9h1v1h-1zM3 9h1v1h-1zM4 9h1v1h-1zM5 9h1v1h-1zM6 9h1v1h-1zM7 9h1v1h-1zM10 9h1v1h-1zM11 9h1v1h-1zM14 9h1v1h-1zM15 9h1v1h-1zM18 9h1v1h-1zM20 9h1v1h-1zM23 9h1v1h-1zM24 9h1v1h-1zM25 9h1v1h-1zM27 9h1v1h-1zM28 9h1v1h-1zM29 9h1v1h-1zM30 9h1v1h-1zM31 9h1v1h-1zM1 10h1v1h-1zM3 10h1v1h-1zM6 10h1v1h-1zM8 10h1v1h-1zM10 10h1v1h-1zM11 10h1v1h-1zM13 10h1v1h-1zM14 10h1v1h-1zM15 10h1v1h-1zM17 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM21 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM27 10h1v1h-1zM28 10h1v1h-1zM30 10h1v1h-1zM31 10h1v1h-1zM32 10h1v1h-1zM33 10h1v1h-1zM4 11h1v1h-1zM5 11h1v1h-1zM6 11h1v1h-1zM7 11h1v1h-1zM8 11h1v1h-1zM10 11h1v1h-1zM11 11h1v1h-1zM12 11h1v1h-1zM13 11h1v1h-1zM14 11h1v1h-1zM15 11h1v1h-1zM16 11h1v1h-1zM17 11h1v1h-1zM18 11h1v1h-1zM22 11h1v1h-1zM23 11h1v1h-1zM25 11h1v1h-1zM26 11h1v1h-1zM27 11h1v1h-1zM29 11h1v1h-1zM31 11h1v1h-1zM32 11h1v1h-1zM1 12h1v1h-1zM5 12h1v1h-1zM6 12h1v1h-1zM10 12h1v1h-1zM12 12h1v1h-1zM14 12h1v1h-1zM16 12h1v1h-1zM18 12h1v1h-1zM19 12h1v1h-1zM20 12h1v1h-1zM21 12h1v1h-1zM22 12h1v1h-1zM23 12h1v1h-1zM26 12h1v1h-1zM27 12h1v1h-1zM29 12h1v1h-1zM30 12h1v1h-1zM31 12h1v1h-1zM32 12h1v1h-1zM1 13h1v1h-1zM2 13h1v1h-1zM3 13h1v1h-1zM5 13h1v1h-1zM7 13h1v1h-1zM8 13h1v1h-1zM9 13h1v1h-1zM10 13h1v1h-1zM15 13h1v1h-1zM17 13h1v1h-1zM20 13h1v1h-1zM23 13h1v1h-1zM24 13h1v1h-1zM25 13h1v1h-1zM28 13h1v1h-1zM29 13h1v1h-1zM30 13h1v1h-1zM33 13h1v1h-1zM2 14h1v1h-1zM10 14h1v1h-1zM11 14h1v1h-1zM12 14h1v1h-1zM13 14h1v1h-1zM16 14h1v1h-1zM19 14h1v1h-1zM22 14h1v1h-1zM23 14h1v1h-1zM24 14h1v1h-1zM25 14h1v1h-1zM27 14h1v1h-1zM28 14h1v1h-1zM31 14h1v1h-1zM32 14h1v1h-1zM33 14h1v1h-1zM3 15h1v1h-1zM5 15h1v1h-1zM6 15h1v1h-1zM7 15h1v1h-1zM12 15h1v1h-1zM16 15h1v1h-1zM17 15h1v1h-1zM21 15h1v1h-1zM22 15h1v1h-1zM23 15h1v1h-1zM25 15h1v1h-1zM26 15h1v1h-1zM27 15h1v1h-1zM28 15h1v1h-1zM30 15h1v1h-1zM32 15h1v1h-1zM2 16h1v1h-1zM5 16h1v1h-1zM9 16h1v1h-1zM11 16h1v1h-1zM13 16h1v1h-1zM16 16h1v1h-1zM19 16h1v1h-1zM20 16h1v1h-1zM22 16h1v1h-1zM24 16h1v1h-1zM25 16h1v1h-1zM26 16h1v1h-1zM27 16h1v1h-1zM28 16h1v1h-1zM29 16h1v1h-1zM30 16h1v1h-1zM31 16h1v1h-1zM1 17h1v1h-1zM2 17h1v1h-1zM4 17h1v1h-1zM7 17h1v1h-1zM10 17h1v1h-1zM15 17h1v1h-1zM16 17h1v1h-1zM18 17h1v1h-1zM23 17h1v1h-1zM25 17h1v1h-1zM26 17h1v1h-1zM28 17h1v1h-1zM29 17h1v1h-1zM33 17h1v1h-1zM1 18h1v1h-1zM3 18h1v1h-1zM4 18h1v1h-1zM10 18h1v1h-1zM11 18h1v1h-1zM14 18h1v1h-1zM17 18h1v1h-1zM19 18h1v1h-1zM20 18h1v1h-1zM22 18h1v1h-1zM24 18h1v1h-1zM27 18h1v1h-1zM28 18h1v1h-1zM30 18h1v1h-1zM31 18h1v1h-1zM32 18h1v1h-1zM33 18h1v1h-1zM1 19h1v1h-1zM5 19h1v1h-1zM7 19h1v1h-1zM8 19h1v1h-1zM9 19h1v1h-1zM10 19h1v1h-1zM11 19h1v1h-1zM13 19h1v1h-1zM15 19h1v1h-1zM16 19h1v1h-1zM19 19h1v1h-1zM23 19h1v1h-1zM28 19h1v1h-1zM29 19h1v1h-1zM31 19h1v1h-1zM32 19h1v1h-1zM2 20h1v1h-1zM3 20h1v1h-1zM4 20h1v1h-1zM8 20h1v1h-1zM10 20h1v1h-1zM12 20h1v1h-1zM13 20h1v1h-1zM14 20h1v1h-1zM17 20h1v1h-1zM20 20h1v1h-1zM22 20h1v1h-1zM23 20h1v1h-1zM24 20h1v1h-1zM25 20h1v1h-1zM26 20h1v1h-1zM27 20h1v1h-1zM28 20h1v1h-1zM29 20h1v1h-1zM30 20h1v1h-1zM31 20h1v1h-1zM1 21h1v1h-1zM7 21h1v1h-1zM11 21h1v1h-1zM12 21h1v1h-1zM13 21h1v1h-1zM14 21h1v1h-1zM15 21h1v1h-1zM19 21h1v1h-1zM21 21h1v1h-1zM23 21h1v1h-1zM25 21h1v1h-1zM26 21h1v1h-1zM29 21h1v1h-1zM30 21h1v1h-1zM33 21h1v1h-1zM1 22h1v1h-1zM2 22h1v1h-1zM5 22h1v1h-1zM6 22h1v1h-1zM9 22h1v1h-1zM10 22h1v1h-1zM11 22h1v1h-1zM12 22h1v1h-1zM13 22h1v1h-1zM14 22h1v1h-1zM16 22h1v1h-1zM17 22h1v1h-1zM18 22h1v1h-1zM20 22h1v1h-1zM22 22h1v1h-1zM23 22h1v1h-1zM24 22h1v1h-1zM27 22h1v1h-1zM28 22h1v1h-1zM33 22h1v1h-1zM1 23h1v1h-1zM7 23h1v1h-1zM8 23h1v1h-1zM9 23h1v1h-1zM11 23h1v1h-1zM12 23h1v1h-1zM19 23h1v1h-1zM22 23h1v1h-1zM26 23h1v1h-1zM27 23h1v1h-1zM29 23h1v1h-1zM30 23h1v1h-1zM31 23h1v1h-1zM32 23h1v1h-1zM1 24h1v1h-1zM6 24h1v1h-1zM9 24h1v1h-1zM10 24h1v1h-1zM12 24h1v1h-1zM15 24h1v1h-1zM17 24h1v1h-1zM19 24h1v1h-1zM20 24h1v1h-1zM21 24h1v1h-1zM22 24h1v1h-1zM23 24h1v1h-1zM25 24h1v1h-1zM26 24h1v1h-1zM28 24h1v1h-1zM30 24h1v1h-1zM31 24h1v1h-1zM32 24h1v1h-1zM33 24h1v1h-1zM1 25h1v1h-1zM3 25h1v1h-1zM4 25h1v1h-1zM5 25h1v1h-1zM6 25h1v1h-1zM7 25h1v1h-1zM8 25h1v1h-1zM10 25h1v1h-1zM12 25h1v1h-1zM18 25h1v1h-1zM20 25h1v1h-1zM21 25h1v1h-1zM23 25h1v1h-1zM25 25h1v1h-1zM26 25h1v1h-1zM27 25h1v1h-1zM28 25h1v1h-1zM29 25h1v1h-1zM9 26h1v1h-1zM10 26h1v1h-1zM11 26h1v1h-1zM12 26h1v1h-1zM14 26h1v1h-1zM18 26h1v1h-1zM20 26h1v1h-1zM21 26h1v1h-1zM22 26h1v1h-1zM24 26h1v1h-1zM25 26h1v1h-1zM29 26h1v1h-1zM31 26h1v1h-1zM33 26h1v1h-1zM1 27h1v1h-1zM2 27h1v1h-1zM3 27h1v1h-1zM4 27h1v1h-1zM5 27h1v1h-1zM6 27h1v1h-1zM7 27h1v1h-1zM10 27h1v1h-1zM11 27h1v1h-1zM12 27h1v1h-1zM15 27h1v1h-1zM16 27h1v1h-1zM18 27h1v1h-1zM21 27h1v1h-1zM22 27h1v1h-1zM23 27h1v1h-1zM24 27h1v1h-1zM25 27h1v1h-1zM27 27h1v1h-1zM29 27h1v1h-1zM31 27h1v1h-1zM32 27h1v1h-1zM1 28h1v1h-1zM7 28h1v1h-1zM9 28h1v1h-1zM10 28h1v1h-1zM12 28h1v1h-1zM13 28h1v1h-1zM14 28h1v1h-1zM15 28h1v1h-1zM18 28h1v1h-1zM19 28h1v1h-1zM22 28h1v1h-1zM24 28h1v1h-1zM25 28h1v1h-1zM29 28h1v1h-1zM30 28h1v1h-1zM31 28h1v1h-1zM1 29h1v1h-1zM3 29h1v1h-1zM4 29h1v1h-1zM5 29h1v1h-1zM7 29h1v1h-1zM9 29h1v1h-1zM11 29h1v1h-1zM12 29h1v1h-1zM13 29h1v1h-1zM14 29h1v1h-1zM16 29h1v1h-1zM17 29h1v1h-1zM23 29h1v1h-1zM25 29h1v1h-1zM26 29h1v1h-1zM27 29h1v1h-1zM28 29h1v1h-1zM29 29h1v1h-1zM30 29h1v1h-1zM1 30h1v1h-1zM3 30h1v1h-1zM4 30h1v1h-1zM5 30h1v1h-1zM7 30h1v1h-1zM9 30h1v1h-1zM13 30h1v1h-1zM15 30h1v1h-1zM16 30h1v1h-1zM19 30h1v1h-1zM20 30h1v1h-1zM21 30h1v1h-1zM24 30h1v1h-1zM25 30h1v1h-1zM26 30h1v1h-1zM29 30h1v1h-1zM31 30h1v1h-1zM32 30h1v1h-1zM33 30h1v1h-1zM1 31h1v1h-1zM3 31h1v1h-1zM4 31h1v1h-1zM5 31h1v1h-1zM7 31h1v1h-1zM9 31h1v1h-1zM10 31h1v1h-1zM11 31h1v1h-1zM14 31h1v1h-1zM15 31h1v1h-1zM16 31h1v1h-1zM17 31h1v1h-1zM21 31h1v1h-1zM22 31h1v1h-1zM24 31h1v1h-1zM25 31h1v1h-1zM26 31h1v1h-1zM27 31h1v1h-1zM28 31h1v1h-1zM30 31h1v1h-1zM1 32h1v1h-1zM7 32h1v1h-1zM10 32h1v1h-1zM11 32h1v1h-1zM12 32h1v1h-1zM14 32h1v1h-1zM16 32h1v1h-1zM20 32h1v1h-1zM21 32h1v1h-1zM22 32h1v1h-1zM26 32h1v1h-1zM27 32h1v1h-1zM29 32h1v1h-1zM30 32h1v1h-1zM31 32h1v1h-1zM1 33h1v1h-1zM2 33h1v1h-1zM3 33h1v1h-1zM4 33h1v1h-1zM5 33h1v1h-1zM6 33h1v1h-1zM7 33h1v1h-1zM9 33h1v1h-1zM12 33h1v1h-1zM13 33h1v1h-1zM14 33h1v1h-1zM16 33h1v1h-1zM18 33h1v1h-1zM20 33h1v1h-1zM23 33h1v1h-1zM24 33h1v1h-1zM25 33h1v1h-1zM28 33h1v1h-1zM30 33h1v1h-1zM32 33h1v1h-1z" fill="#021430"/></svg><em>امسح الرمز لفتح المختبر</em></span></button>
+</div>
+<div class="pf"><span></span></div>
+</section>
+
+<!-- ===== 2-1 page: lesson review ===== -->
+<section class="page" data-ch="2">
+<div class="rh"><svg><use href="#logo"/></svg><b>بحر الفيزياء</b><span class="sp"></span><span>الدرس 2-1 · أسئلة الكتاب</span></div>
+<div class="body">
+<h2 class="sh" data-topic="مراجعة الدرس الأول"><span class="no">✓</span>مراجعة الدرس الأول محلولة<em>Lesson review</em><span class="bk">📖 الكتاب ص 26</span></h2>
+<p><span class="tg book">أسئلة الكتاب</span> <b>أختبر معلوماتي</b></p>
+<div class="sl"><p class="qq"><i>1</i>ما القصور الذاتي؟ وعلى ماذا يعتمد؟</p><div class="aa"><p>ميل الجسم إلى مقاومة أي تغيير في حالته الحركية، ويعتمد على <b>كتلة الجسم</b>، فيزداد بزيادتها.</p></div></div>
+<div class="sl"><p class="qq"><i>2</i>ما الفائدة العملية من استعمال السائق لحزام الأمان؟</p><div class="aa"><p>يمنع اندفاع السائق إلى الأمام بسبب قصوره الذاتي عند التوقف المفاجئ في أثناء الحوادث، ويقيه من الضرر.</p></div></div>
+<div class="sl"><p class="qq"><i>3</i>اذكر نصاً لقانون الحركة لنيوتن الذي يدرس التأثير المتبادل للقوى المؤثرة بين جسمين.</p><div class="aa"><p>القانون الثالث: لكل قوة فعل قوة رد فعل مساوية لها في المقدار ومعاكسة لها في الاتجاه.</p></div></div>
+<div class="sl"><p class="qq"><i>4</i>ما العلاقة بين تعجيل الجسم ومحصلة القوى المؤثرة فيه؟ وماذا نسمي هذه العلاقة؟</p><div class="aa"><p>يتناسب التعجيل طردياً مع محصلة القوى ويكون باتجاهها (وعكسياً مع الكتلة): <span class="m">F = m a</span>، وتسمى <b>القانون الثاني لنيوتن</b>.</p></div></div>
+<p style="margin-top:10px"><span class="tg book">أسئلة الكتاب</span> <b>التفكير الناقد</b></p>
+<div class="sl"><p class="qq"><i>1</i>هل تمتلك السوائل قصوراً ذاتياً؟ وضّح ذلك بنشاط عملي من بيئتك.</p><div class="aa"><p><b>نعم</b>، تمتلك السوائل قصوراً ذاتياً لأن لها كتلة. <b>نشاط:</b> ضع قدحاً فيه ماء على صينية وحرّكها ثم أوقفها فجأة، فيندفع الماء إلى الأمام وقد ينسكب؛ لأنه يستمر في حركته. ويحدث الشيء نفسه للشاي في القدح داخل السيارة عند توقفها المفاجئ.</p><p class="src">تنبيه: بعض الملازم تجيب بأن السوائل «لا تمتلك قصوراً ذاتياً»، وهذا خطأ علمي.</p></div></div>
+<div class="sl"><p class="qq"><i>2</i>لو فرضت أن رائد الفضاء رمى جسماً في الفضاء بعيداً عن تأثير الأجسام القريبة منه، ماذا تتوقع أن يحصل لهذا الجسم؟</p><div class="aa"><p>يستمر الجسم في الحركة <b>بخط مستقيم وبسرعة ثابتة</b> في المقدار والاتجاه، لعدم وجود قوة تغيّر حالته الحركية (القانون الأول لنيوتن).</p></div></div>
+<div class="sl"><p class="qq"><i>3</i>لماذا تُزوَّد سيارات السباق بمحركات ذات قدرة عالية؟</p><div class="aa"><p>لتؤثر فيها <b>قوة دفع كبيرة</b> فتكتسب <b>تعجيلاً كبيراً</b> (لأن التعجيل يتناسب طردياً مع القوة <span class="m">a = F / m</span>)، فتصل إلى سرعة عالية في زمن قصير.</p></div></div>
+<div class="sl"><p class="qq"><i>4</i>ماذا يحصل عندما تدفع باباً مقفلاً؟</p><div class="aa"><p>تؤثر في الباب بقوة فعل، والباب يؤثر فيك بقوة رد فعل مساوية لها في المقدار ومعاكسة لها في الاتجاه، فتشعر بأنه يدفعك. ولا يتحرك الباب لأنه مقفل ومثبت، فالقفل والمفصلات تمنع حركته.</p></div></div>
+</div>
+<div class="pf"><span></span></div>
+</section>
+
+<!-- ===== 2-1 page: chapter review items on Newton + repeated questions ===== -->
+<section class="page" data-ch="2">
+<div class="rh"><svg><use href="#logo"/></svg><b>بحر الفيزياء</b><span class="sp"></span><span>الدرس 2-1 · أسئلة الفصل وأسئلة مكررة</span></div>
+<div class="body">
+<h2 class="sh" data-topic="أسئلة الفصل عن قوانين نيوتن"><span class="no">✓</span>من مراجعة الفصل الثاني<em>Chapter review</em><span class="bk">📖 الكتاب ص 32–33</span></h2>
+<div class="sl"><p class="qq"><i>س1</i>أكمل العبارات:</p><div class="aa"><p>1- من الصعوبة تحريك سيارة واقفة وذلك بسبب <span class="r">القصور الذاتي</span>.</p><p>3- لكل قوة فعل قوة <span class="r">رد فعل</span> مساوية لها بالمقدار ومعاكسة لها بالاتجاه.</p></div></div>
+<div class="sl"><p class="qq"><i>س2</i>اختر الإجابة الصحيحة:</p><div class="aa">
+<p>1- عندما تتغلب قوة على استمرارية جسم متحرك فإنها تعمل على: <span class="r">ب- تزيد سرعته</span> (أي تغيّر سرعته؛ أما الكتلة فلا تتغير).</p>
+<p>2- سيارة على سطح أفقي تزداد سرعتها بانتظام وتعجيلها باتجاه واحد، فإنها تمتلك تعجيلاً: <span class="r">أ- تسارعياً</span>.</p>
+<p>3- واحد مما يلي لا يصح أن توصف به قوتا الفعل ورد الفعل: <span class="r">ج- يؤثران على جسم واحد</span>.</p></div></div>
+<div class="sl"><p class="qq"><i>س3</i>أجب بإجابات قصيرة:</p><div class="aa">
+<p><b>1- فسّر اندفاع راكب الدراجة نحو الأمام عند توقفها المفاجئ:</b> بسبب القصور الذاتي، فهو يستمر في حركته باتجاه سرعة الدراجة.</p>
+<p><b>2- ما تأثير تغيّر الكتلة في القوة المؤثرة في الجسم المتحرك بتعجيل خطي؟</b> حسب <span class="m">F = m a</span>: لإكساب الجسم <b>التعجيل نفسه</b> تزداد القوة اللازمة بزيادة الكتلة (تتناسب معها طردياً).</p>
+<p><b>3- ناقش: «قوة الفعل وقوة رد الفعل تؤثران على جسمين مختلفين»:</b> عبارة صحيحة، فحسب القانون الثالث تؤثر قوة الفعل في أحد الجسمين وقوة رد الفعل في الجسم الآخر، ولهذا لا تلغي إحداهما الأخرى.</p></div></div>
+<div class="sl"><p class="qq"><i>س5</i>ما مقدار القوة التي تجعل سيارة كتلتها <span class="m">1000 kg</span> تتحرك بتعجيل منتظم مقداره <span class="m">4 m/s²</span>؟</p><div class="aa"><p><span class="m">F = m a = 1000 × 4 = <b class="r">4000 N</b></span></p></div></div>
+<h2 class="sh" style="margin-top:10px!important" data-topic="أسئلة مكررة 2-1"><span class="no">★</span>أسئلة مكررة<em>Frequent questions</em></h2>
+<details class="rv"><summary><span class="tg imp">أسئلة مكررة</span> علّل: يسمى القانون الأول لنيوتن بقانون القصور الذاتي.</summary><p class="aa">لأنه يصف ميل الجسم إلى البقاء على حالته الحركية (السكون أو الحركة المنتظمة) ومقاومة أي تغيير فيها، وهذا هو القصور الذاتي.</p></details>
+<details class="rv"><summary><span class="tg imp">أسئلة مكررة</span> قوة مقدارها <span class="m">60 N</span> أثرت في جسم كتلته <span class="m">12 kg</span>. ما تعجيله؟</summary><p class="aa"><span class="m">a = F / m = 60 ÷ 12 = 5 m/s²</span></p></details>
+<details class="rv"><summary><span class="tg imp">أسئلة مكررة</span> قوة مقدارها <span class="m">30 N</span> أكسبت جسماً تعجيلاً <span class="m">3 m/s²</span>. ما كتلته؟</summary><p class="aa"><span class="m">m = F / a = 30 ÷ 3 = 10 kg</span></p></details>
+<details class="rv"><summary><span class="tg imp">أسئلة مكررة</span> ماذا يحدث لتعجيل جسم إذا تضاعفت القوة المؤثرة فيه مع بقاء كتلته ثابتة؟</summary><p class="aa">يتضاعف التعجيل؛ لأن التعجيل يتناسب طردياً مع القوة بثبوت الكتلة.</p></details>
+</div>
+<div class="pf"><span></span></div>
+</section>
+
+<!-- ===== page: universal gravitation ===== -->
+<section class="page" data-ch="2">
+<div class="rh"><svg><use href="#logo"/></svg><b>بحر الفيزياء</b><span class="sp"></span><span>الفصل الثاني · الدرس الثاني: الجاذبية</span></div>
+<div class="body">
+<h2 class="sh" data-topic="2-2 الجاذبية"><span class="no">2-2</span>الجاذبية<em>Gravity</em><span class="bk">📖 الكتاب ص 27</span></h2>
+<div class="blk"><p><b>الفكرة الرئيسة:</b> الجاذبية من أهم القوى في حياتنا، وقد وضع العالم <b>نيوتن</b> قانون الجذب العام لوصفها.</p></div>
+<h3 class="sh2" data-topic="قانون الجذب العام">قانون الجذب العام <span class="en2">Law of universal gravitation</span></h3>
+<p>عرف العديد من العلماء العرب الجاذبية، وبحثوا في سقوط الأجسام وانجذابها بعضها لبعض. وأول من صاغ قانون الجذب العام هو العالم <b>إسحاق نيوتن</b>.</p>
+<div class="blk def"><p><span class="tg def">تعريف</span> <b>قانون الجذب العام لنيوتن:</b> أي جسمين في الكون يجذب أحدهما الآخر بقوة متبادلة <span class="k">تتناسب طردياً مع حاصل ضرب كتلتيهما</span>، و<span class="k">عكسياً مع مربع البعد بين مركزيهما</span>.</p></div>
+<figure class="fig"><svg viewBox="0 0 620 150" width="560">
+<defs><radialGradient id="gA" cx=".35" cy=".35"><stop offset="0" stop-color="#7cc4ff"/><stop offset="1" stop-color="#0d4f8f"/></radialGradient><radialGradient id="gB" cx=".35" cy=".35"><stop offset="0" stop-color="#fde68a"/><stop offset="1" stop-color="#b45309"/></radialGradient>
+<marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#dc2626"/></marker></defs>
+<circle cx="120" cy="70" r="52" fill="url(#gA)"/><circle cx="500" cy="70" r="34" fill="url(#gB)"/>
+<text x="120" y="76" text-anchor="middle" fill="#fff" font-size="20" font-family="Crimson Text" font-style="italic">m₁</text>
+<text x="500" y="76" text-anchor="middle" fill="#fff" font-size="18" font-family="Crimson Text" font-style="italic">m₂</text>
+<line x1="176" y1="70" x2="250" y2="70" stroke="#dc2626" stroke-width="4" marker-end="url(#ah)"/><line x1="462" y1="70" x2="388" y2="70" stroke="#dc2626" stroke-width="4" marker-end="url(#ah)"/>
+<text x="214" y="58" text-anchor="middle" fill="#dc2626" font-size="18" font-family="Crimson Text" font-style="italic">F</text><text x="424" y="58" text-anchor="middle" fill="#dc2626" font-size="18" font-family="Crimson Text" font-style="italic">F</text>
+<line x1="120" y1="132" x2="500" y2="132" stroke="#0a2c5e" stroke-width="1.5" marker-start="url(#ah2)" marker-end="url(#ah2)"/>
+<defs><marker id="ah2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0a2c5e"/></marker></defs>
+<line x1="120" y1="122" x2="120" y2="142" stroke="#0a2c5e"/><line x1="500" y1="122" x2="500" y2="142" stroke="#0a2c5e"/>
+<rect x="290" y="120" width="40" height="22" fill="#fff"/><text x="310" y="138" text-anchor="middle" fill="#0a2c5e" font-size="20" font-family="Crimson Text" font-style="italic">d</text>
+</svg><figcaption>قوتا التجاذب متساويتان في المقدار ومتعاكستان في الاتجاه، و d البعد بين المركزين</figcaption></figure>
+<div class="qa"><p class="qq"><span class="tg q">سؤال</span> على ماذا تعتمد قوة الجذب المتبادلة بين جسمين؟ <span class="bk">📖 ص 27</span></p><ol class="stp"><li><b>كتلتي الجسمين:</b> تتناسب طردياً مع حاصل ضرب الكتلتين، فتزداد بزيادتهما.</li><li><b>البعد بين مركزيهما:</b> تتناسب عكسياً مع مربع البعد، فتقل كلما ازداد البعد.</li></ol></div>
+<div class="blk note"><p><b>إثراء (ليس في الكتاب، وتذكره بعض الملازم):</b> يُكتب القانون رياضياً:</p><div class="ceq"><span class="m" style="font-size:18px">F = G m₁ m₂ / d²</span></div><p>حيث <span class="m">G</span> ثابت الجذب العام، ويساوي <span class="m">6.67 × 10⁻¹¹ N·m²/kg²</span>. انتبه: <span class="m">G</span> الكبيرة غير <span class="m">g</span> الصغيرة التي هي تعجيل الجاذبية الأرضية.</p></div>
+<div class="qa"><p class="qq"><span class="tg why">علّل</span> لا يظهر أثر قوة التجاذب بين أجسامنا والأجسام المحيطة بنا (كالطالب والكرسي).</p><p class="aa">لأن كتلها صغيرة، فتكون قوة التجاذب بينها <b>صغيرة جداً</b> لا يظهر أثرها. أما بين الكتل الكبيرة فيكون أثرها ظاهراً، كجذب الأرض للأجسام، ودوران الكواكب حول الشمس، ودوران الأقمار حول الكواكب.</p></div>
+<div class="blk note"><p><b>حقيقة علمية</b> (كما وردت في الكتاب): قوة الجاذبية الأرضية هي أحد أكبر أربع قوى في الكون. <span style="color:#6b5a2e">والمقصود أنها إحدى <b>القوى الأساسية الأربع</b> في الطبيعة. وهي في الحقيقة أضعفها، لكن أثرها يظهر بوضوح بين الكتل الهائلة كالأرض والشمس.</span></p></div>
+</div>
+<div class="pf"><span></span></div>
+</section>
+
+<!-- ===== page: weight ===== -->
+<section class="page" data-ch="2">
+<div class="rh"><svg><use href="#logo"/></svg><b>بحر الفيزياء</b><span class="sp"></span><span>الدرس 2-2 · الوزن</span></div>
+<div class="body">
+
+<h3 class="sh2" data-topic="الوزن">الوزن <span class="en2">Weight</span><span class="bk">📖 الكتاب ص 27</span></h3>
+<div class="blk def"><p><span class="tg def">تعريف</span> <b>وزن الجسم:</b> قوة جاذبية الأرض للجسم، وهو <span class="k">مقدار اتجاهي</span> اتجاهه نحو مركز الأرض، ويُقدّر بوحدة <b>النيوتن (N)</b>، ويُقاس بـ<b>الميزان النابضي</b>.</p></div>
+<div class="row"><div>
+<div class="law"><span class="tg law">قانون</span> الوزن = الكتلة × تعجيل الجاذبية الأرضية &nbsp; <span class="f" style="font-size:22px">w = m g</span></div>
+<table class="t sm ar"><tr><th>الرمز</th><th>المعنى</th><th>الوحدة</th></tr>
+<tr><td class="lt">w</td><td>وزن الجسم</td><td class="lt">N</td></tr>
+<tr><td class="lt">m</td><td>كتلة الجسم</td><td class="lt">kg</td></tr>
+<tr><td class="lt">g</td><td>تعجيل الجاذبية الأرضية، ومعدل مقداره <span class="m">9.8</span></td><td class="lt">N/kg</td></tr></table>
+</div>
+<figure class="fig" style="flex:.55"><svg viewBox="0 0 150 230" width="140"><rect x="40" y="6" width="70" height="10" rx="3" fill="#475569"/><line x1="75" y1="16" x2="75" y2="30" stroke="#334155" stroke-width="3"/>
+<path d="M75 30 l-16 6 l32 8 l-32 8 l32 8 l-32 8 l32 8 l-32 8 l32 8 l-16 6" fill="none" stroke="#64748b" stroke-width="3" stroke-linejoin="round"/>
+<line x1="75" y1="104" x2="75" y2="122" stroke="#334155" stroke-width="3"/><rect x="50" y="122" width="50" height="40" rx="7" fill="#1270b5"/><text x="75" y="148" text-anchor="middle" fill="#fff" font-size="14" font-family="Inter" font-weight="700">m</text>
+<line x1="75" y1="166" x2="75" y2="214" stroke="#dc2626" stroke-width="4"/><path d="M66 206 l9 18 l9 -18z" fill="#dc2626"/><text x="88" y="200" fill="#dc2626" font-size="18" font-family="Crimson Text" font-style="italic">w</text></svg><figcaption>الوزن نحو مركز الأرض</figcaption></figure>
+</div>
+<div class="qa"><p class="qq"><span class="tg q">سؤال</span> من أين جاءت العلاقة <span class="f">w = m g</span>؟</p><p class="aa">من <b>القانون الثاني لنيوتن</b> <span class="f">F = m a</span>: القوة هنا هي الوزن <span class="f">w</span>، والتعجيل هو تعجيل الجاذبية الأرضية <span class="f">g</span>.</p></div>
+<div class="qa"><p class="qq"><span class="tg cmp">قارن</span> بين كتلة الجسم ووزنه.</p>
+<table class="t sm ar" style="margin:4px 0 0"><tr><th style="width:26%"></th><th>الكتلة</th><th>الوزن</th></tr>
+<tr><td><b>التعريف</b></td><td>مقدار المادة التي يحتويها الجسم</td><td>قوة جذب الأرض للجسم</td></tr>
+<tr><td><b>تغيّرها</b></td><td>ثابتة لا تتغير بتغير المكان</td><td>يتغير بتغير المكان والارتفاع عن سطح الأرض</td></tr>
+<tr><td><b>نوع الكمية</b></td><td>كمية مقدارية</td><td>كمية اتجاهية نحو مركز الأرض</td></tr>
+<tr><td><b>الوحدة</b></td><td class="lt">kg</td><td class="lt">N</td></tr>
+<tr><td><b>أداة القياس</b></td><td>الميزان ذو الكفتين</td><td>الميزان النابضي</td></tr></table></div>
+<div class="g2">
+<div class="qa"><p class="qq"><span class="tg ex">مثال</span> ما مقدار وزن سيارة كتلتها <span class="m">1500 kg</span>؟ <span class="bk">📖 مراجعة الفصل 2 · س6</span></p><div class="ceq"><span class="m">w = m g = 1500 × 9.8</span></div><p class="aa r" style="text-align:center"><span class="m">w = 14700 N</span></p></div>
+<div class="qa"><p class="qq"><span class="tg tmr">تمرين</span> ما وزن السيارة نفسها على سطح القمر؟ (الوزن على القمر نحو سدس الوزن على الأرض)</p><div class="ceq"><span class="m">w = 14700 ÷ 6</span></div><p class="aa r" style="text-align:center"><span class="m">w = 2450 N</span> · وكتلتها تبقى <span class="m">1500 kg</span></p></div>
+</div>
+<button class="labbtn" data-lab="weight"><span class="ic">🔬</span><span><b>مختبر: الكتلة والوزن</b><small>غيّر الكتلة وانتقل بين الأرض والقمر والمشتري، وقارن الميزانين</small></span><span class="go">افتح المختبر</span><span class="qr"><svg viewBox="0 0 35 35" shape-rendering="crispEdges"><path d="M1 1h1v1h-1zM2 1h1v1h-1zM3 1h1v1h-1zM4 1h1v1h-1zM5 1h1v1h-1zM6 1h1v1h-1zM7 1h1v1h-1zM13 1h1v1h-1zM14 1h1v1h-1zM18 1h1v1h-1zM19 1h1v1h-1zM20 1h1v1h-1zM21 1h1v1h-1zM22 1h1v1h-1zM24 1h1v1h-1zM27 1h1v1h-1zM28 1h1v1h-1zM29 1h1v1h-1zM30 1h1v1h-1zM31 1h1v1h-1zM32 1h1v1h-1zM33 1h1v1h-1zM1 2h1v1h-1zM7 2h1v1h-1zM11 2h1v1h-1zM13 2h1v1h-1zM14 2h1v1h-1zM15 2h1v1h-1zM16 2h1v1h-1zM17 2h1v1h-1zM18 2h1v1h-1zM21 2h1v1h-1zM23 2h1v1h-1zM27 2h1v1h-1zM33 2h1v1h-1zM1 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM7 3h1v1h-1zM9 3h1v1h-1zM11 3h1v1h-1zM12 3h1v1h-1zM13 3h1v1h-1zM14 3h1v1h-1zM17 3h1v1h-1zM18 3h1v1h-1zM19 3h1v1h-1zM20 3h1v1h-1zM21 3h1v1h-1zM22 3h1v1h-1zM23 3h1v1h-1zM25 3h1v1h-1zM27 3h1v1h-1zM29 3h1v1h-1zM30 3h1v1h-1zM31 3h1v1h-1zM33 3h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1zM7 4h1v1h-1zM9 4h1v1h-1zM10 4h1v1h-1zM13 4h1v1h-1zM15 4h1v1h-1zM17 4h1v1h-1zM21 4h1v1h-1zM23 4h1v1h-1zM24 4h1v1h-1zM27 4h1v1h-1zM29 4h1v1h-1zM30 4h1v1h-1zM31 4h1v1h-1zM33 4h1v1h-1zM1 5h1v1h-1zM3 5h1v1h-1zM4 5h1v1h-1zM5 5h1v1h-1zM7 5h1v1h-1zM9 5h1v1h-1zM11 5h1v1h-1zM12 5h1v1h-1zM13 5h1v1h-1zM14 5h1v1h-1zM16 5h1v1h-1zM18 5h1v1h-1zM19 5h1v1h-1zM24 5h1v1h-1zM27 5h1v1h-1zM29 5h1v1h-1zM30 5h1v1h-1zM31 5h1v1h-1zM33 5h1v1h-1zM1 6h1v1h-1zM7 6h1v1h-1zM9 6h1v1h-1zM13 6h1v1h-1zM14 6h1v1h-1zM15 6h1v1h-1zM16 6h1v1h-1zM17 6h1v1h-1zM19 6h1v1h-1zM21 6h1v1h-1zM22 6h1v1h-1zM23 6h1v1h-1zM27 6h1v1h-1zM33 6h1v1h-1zM1 7h1v1h-1zM2 7h1v1h-1zM3 7h1v1h-1zM4 7h1v1h-1zM5 7h1v1h-1zM6 7h1v1h-1zM7 7h1v1h-1zM9 7h1v1h-1zM11 7h1v1h-1zM13 7h1v1h-1zM15 7h1v1h-1zM17 7h1v1h-1zM19 7h1v1h-1zM21 7h1v1h-1zM23 7h1v1h-1zM25 7h1v1h-1zM27 7h1v1h-1zM28 7h1v1h-1zM29 7h1v1h-1zM30 7h1v1h-1zM31 7h1v1h-1zM32 7h1v1h-1zM33 7h1v1h-1zM9 8h1v1h-1zM10 8h1v1h-1zM11 8h1v1h-1zM12 8h1v1h-1zM13 8h1v1h-1zM15 8h1v1h-1zM16 8h1v1h-1zM22 8h1v1h-1zM23 8h1v1h-1zM1 9h1v1h-1zM3 9h1v1h-1zM4 9h1v1h-1zM5 9h1v1h-1zM6 9h1v1h-1zM7 9h1v1h-1zM12 9h1v1h-1zM14 9h1v1h-1zM15 9h1v1h-1zM16 9h1v1h-1zM18 9h1v1h-1zM23 9h1v1h-1zM24 9h1v1h-1zM25 9h1v1h-1zM27 9h1v1h-1zM28 9h1v1h-1zM29 9h1v1h-1zM30 9h1v1h-1zM31 9h1v1h-1zM1 10h1v1h-1zM8 10h1v1h-1zM9 10h1v1h-1zM10 10h1v1h-1zM11 10h1v1h-1zM12 10h1v1h-1zM13 10h1v1h-1zM15 10h1v1h-1zM17 10h1v1h-1zM20 10h1v1h-1zM21 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM27 10h1v1h-1zM28 10h1v1h-1zM30 10h1v1h-1zM31 10h1v1h-1zM32 10h1v1h-1zM33 10h1v1h-1zM1 11h1v1h-1zM2 11h1v1h-1zM3 11h1v1h-1zM4 11h1v1h-1zM7 11h1v1h-1zM9 11h1v1h-1zM10 11h1v1h-1zM13 11h1v1h-1zM16 11h1v1h-1zM17 11h1v1h-1zM19 11h1v1h-1zM22 11h1v1h-1zM23 11h1v1h-1zM25 11h1v1h-1zM26 11h1v1h-1zM27 11h1v1h-1zM29 11h1v1h-1zM31 11h1v1h-1zM32 11h1v1h-1zM2 12h1v1h-1zM4 12h1v1h-1zM9 12h1v1h-1zM10 12h1v1h-1zM12 12h1v1h-1zM13 12h1v1h-1zM15 12h1v1h-1zM16 12h1v1h-1zM20 12h1v1h-1zM21 12h1v1h-1zM22 12h1v1h-1zM23 12h1v1h-1zM26 12h1v1h-1zM27 12h1v1h-1zM29 12h1v1h-1zM30 12h1v1h-1zM31 12h1v1h-1zM32 12h1v1h-1zM2 13h1v1h-1zM3 13h1v1h-1zM7 13h1v1h-1zM9 13h1v1h-1zM10 13h1v1h-1zM11 13h1v1h-1zM19 13h1v1h-1zM20 13h1v1h-1zM23 13h1v1h-1zM24 13h1v1h-1zM25 13h1v1h-1zM28 13h1v1h-1zM29 13h1v1h-1zM30 13h1v1h-1zM33 13h1v1h-1zM2 14h1v1h-1zM4 14h1v1h-1zM5 14h1v1h-1zM6 14h1v1h-1zM11 14h1v1h-1zM12 14h1v1h-1zM13 14h1v1h-1zM14 14h1v1h-1zM15 14h1v1h-1zM16 14h1v1h-1zM17 14h1v1h-1zM21 14h1v1h-1zM22 14h1v1h-1zM24 14h1v1h-1zM25 14h1v1h-1zM27 14h1v1h-1zM28 14h1v1h-1zM31 14h1v1h-1zM32 14h1v1h-1zM33 14h1v1h-1zM1 15h1v1h-1zM3 15h1v1h-1zM6 15h1v1h-1zM7 15h1v1h-1zM11 15h1v1h-1zM13 15h1v1h-1zM14 15h1v1h-1zM15 15h1v1h-1zM20 15h1v1h-1zM22 15h1v1h-1zM23 15h1v1h-1zM25 15h1v1h-1zM26 15h1v1h-1zM27 15h1v1h-1zM28 15h1v1h-1zM30 15h1v1h-1zM32 15h1v1h-1zM1 16h1v1h-1zM6 16h1v1h-1zM9 16h1v1h-1zM11 16h1v1h-1zM12 16h1v1h-1zM13 16h1v1h-1zM17 16h1v1h-1zM19 16h1v1h-1zM20 16h1v1h-1zM21 16h1v1h-1zM22 16h1v1h-1zM24 16h1v1h-1zM25 16h1v1h-1zM26 16h1v1h-1zM27 16h1v1h-1zM28 16h1v1h-1zM29 16h1v1h-1zM30 16h1v1h-1zM31 16h1v1h-1zM3 17h1v1h-1zM5 17h1v1h-1zM6 17h1v1h-1zM7 17h1v1h-1zM18 17h1v1h-1zM20 17h1v1h-1zM23 17h1v1h-1zM25 17h1v1h-1zM26 17h1v1h-1zM28 17h1v1h-1zM29 17h1v1h-1zM33 17h1v1h-1zM1 18h1v1h-1zM3 18h1v1h-1zM6 18h1v1h-1zM8 18h1v1h-1zM10 18h1v1h-1zM11 18h1v1h-1zM12 18h1v1h-1zM15 18h1v1h-1zM17 18h1v1h-1zM18 18h1v1h-1zM19 18h1v1h-1zM20 18h1v1h-1zM24 18h1v1h-1zM27 18h1v1h-1zM28 18h1v1h-1zM30 18h1v1h-1zM31 18h1v1h-1zM32 18h1v1h-1zM33 18h1v1h-1zM2 19h1v1h-1zM3 19h1v1h-1zM4 19h1v1h-1zM6 19h1v1h-1zM7 19h1v1h-1zM12 19h1v1h-1zM14 19h1v1h-1zM15 19h1v1h-1zM16 19h1v1h-1zM18 19h1v1h-1zM22 19h1v1h-1zM28 19h1v1h-1zM29 19h1v1h-1zM31 19h1v1h-1zM32 19h1v1h-1zM1 20h1v1h-1zM5 20h1v1h-1zM9 20h1v1h-1zM10 20h1v1h-1zM11 20h1v1h-1zM13 20h1v1h-1zM17 20h1v1h-1zM18 20h1v1h-1zM19 20h1v1h-1zM20 20h1v1h-1zM22 20h1v1h-1zM23 20h1v1h-1zM24 20h1v1h-1zM25 20h1v1h-1zM26 20h1v1h-1zM27 20h1v1h-1zM28 20h1v1h-1zM29 20h1v1h-1zM30 20h1v1h-1zM31 20h1v1h-1zM1 21h1v1h-1zM3 21h1v1h-1zM5 21h1v1h-1zM6 21h1v1h-1zM7 21h1v1h-1zM12 21h1v1h-1zM14 21h1v1h-1zM17 21h1v1h-1zM23 21h1v1h-1zM25 21h1v1h-1zM26 21h1v1h-1zM29 21h1v1h-1zM30 21h1v1h-1zM33 21h1v1h-1zM1 22h1v1h-1zM4 22h1v1h-1zM8 22h1v1h-1zM9 22h1v1h-1zM10 22h1v1h-1zM12 22h1v1h-1zM13 22h1v1h-1zM14 22h1v1h-1zM16 22h1v1h-1zM18 22h1v1h-1zM19 22h1v1h-1zM22 22h1v1h-1zM24 22h1v1h-1zM27 22h1v1h-1zM28 22h1v1h-1zM33 22h1v1h-1zM1 23h1v1h-1zM3 23h1v1h-1zM4 23h1v1h-1zM6 23h1v1h-1zM7 23h1v1h-1zM8 23h1v1h-1zM9 23h1v1h-1zM12 23h1v1h-1zM16 23h1v1h-1zM17 23h1v1h-1zM19 23h1v1h-1zM22 23h1v1h-1zM26 23h1v1h-1zM27 23h1v1h-1zM29 23h1v1h-1zM30 23h1v1h-1zM31 23h1v1h-1zM32 23h1v1h-1zM1 24h1v1h-1zM5 24h1v1h-1zM6 24h1v1h-1zM8 24h1v1h-1zM10 24h1v1h-1zM14 24h1v1h-1zM15 24h1v1h-1zM16 24h1v1h-1zM19 24h1v1h-1zM21 24h1v1h-1zM22 24h1v1h-1zM23 24h1v1h-1zM25 24h1v1h-1zM26 24h1v1h-1zM28 24h1v1h-1zM30 24h1v1h-1zM31 24h1v1h-1zM33 24h1v1h-1zM1 25h1v1h-1zM3 25h1v1h-1zM6 25h1v1h-1zM7 25h1v1h-1zM9 25h1v1h-1zM13 25h1v1h-1zM16 25h1v1h-1zM18 25h1v1h-1zM21 25h1v1h-1zM23 25h1v1h-1zM25 25h1v1h-1zM26 25h1v1h-1zM27 25h1v1h-1zM28 25h1v1h-1zM29 25h1v1h-1zM9 26h1v1h-1zM10 26h1v1h-1zM12 26h1v1h-1zM13 26h1v1h-1zM14 26h1v1h-1zM15 26h1v1h-1zM20 26h1v1h-1zM21 26h1v1h-1zM22 26h1v1h-1zM24 26h1v1h-1zM25 26h1v1h-1zM29 26h1v1h-1zM31 26h1v1h-1zM33 26h1v1h-1zM1 27h1v1h-1zM2 27h1v1h-1zM3 27h1v1h-1zM4 27h1v1h-1zM5 27h1v1h-1zM6 27h1v1h-1zM7 27h1v1h-1zM10 27h1v1h-1zM11 27h1v1h-1zM13 27h1v1h-1zM16 27h1v1h-1zM19 27h1v1h-1zM21 27h1v1h-1zM23 27h1v1h-1zM24 27h1v1h-1zM25 27h1v1h-1zM27 27h1v1h-1zM29 27h1v1h-1zM31 27h1v1h-1zM32 27h1v1h-1zM1 28h1v1h-1zM7 28h1v1h-1zM9 28h1v1h-1zM11 28h1v1h-1zM12 28h1v1h-1zM13 28h1v1h-1zM15 28h1v1h-1zM22 28h1v1h-1zM23 28h1v1h-1zM24 28h1v1h-1zM25 28h1v1h-1zM29 28h1v1h-1zM30 28h1v1h-1zM31 28h1v1h-1zM1 29h1v1h-1zM3 29h1v1h-1zM4 29h1v1h-1zM5 29h1v1h-1zM7 29h1v1h-1zM9 29h1v1h-1zM10 29h1v1h-1zM11 29h1v1h-1zM13 29h1v1h-1zM14 29h1v1h-1zM16 29h1v1h-1zM19 29h1v1h-1zM21 29h1v1h-1zM23 29h1v1h-1zM25 29h1v1h-1zM26 29h1v1h-1zM27 29h1v1h-1zM28 29h1v1h-1zM29 29h1v1h-1zM30 29h1v1h-1zM1 30h1v1h-1zM3 30h1v1h-1zM4 30h1v1h-1zM5 30h1v1h-1zM7 30h1v1h-1zM9 30h1v1h-1zM10 30h1v1h-1zM13 30h1v1h-1zM14 30h1v1h-1zM15 30h1v1h-1zM16 30h1v1h-1zM17 30h1v1h-1zM20 30h1v1h-1zM21 30h1v1h-1zM24 30h1v1h-1zM25 30h1v1h-1zM26 30h1v1h-1zM29 30h1v1h-1zM31 30h1v1h-1zM32 30h1v1h-1zM33 30h1v1h-1zM1 31h1v1h-1zM3 31h1v1h-1zM4 31h1v1h-1zM5 31h1v1h-1zM7 31h1v1h-1zM9 31h1v1h-1zM14 31h1v1h-1zM22 31h1v1h-1zM24 31h1v1h-1zM25 31h1v1h-1zM26 31h1v1h-1zM27 31h1v1h-1zM28 31h1v1h-1zM30 31h1v1h-1zM1 32h1v1h-1zM7 32h1v1h-1zM12 32h1v1h-1zM14 32h1v1h-1zM15 32h1v1h-1zM17 32h1v1h-1zM22 32h1v1h-1zM26 32h1v1h-1zM27 32h1v1h-1zM29 32h1v1h-1zM30 32h1v1h-1zM31 32h1v1h-1zM1 33h1v1h-1zM2 33h1v1h-1zM3 33h1v1h-1zM4 33h1v1h-1zM5 33h1v1h-1zM6 33h1v1h-1zM7 33h1v1h-1zM9 33h1v1h-1zM13 33h1v1h-1zM15 33h1v1h-1zM18 33h1v1h-1zM20 33h1v1h-1zM23 33h1v1h-1zM24 33h1v1h-1zM25 33h1v1h-1zM28 33h1v1h-1zM30 33h1v1h-1zM32 33h1v1h-1z" fill="#021430"/></svg><em>امسح الرمز لفتح المختبر</em></span></button>
+</div>
+<div class="pf"><span></span></div>
+</section>
+
+<!-- ===== page: free fall ===== -->
+<section class="page" data-ch="2">
+<div class="rh"><svg><use href="#logo"/></svg><b>بحر الفيزياء</b><span class="sp"></span><span>الدرس 2-2 · السقوط الحر والجاذبية الأرضية</span></div>
+<div class="body">
+<h3 class="sh2" data-topic="السقوط الحر">السقوط الحر والجاذبية الأرضية <span class="en2">Free fall</span><span class="bk">📖 الكتاب ص 28</span></h3>
+<p>نلاحظ في حياتنا اليومية أن الأجسام الثقيلة كالحجر وقطعة الحديد تسقط <b>أسرع</b> من الريشة أو قطعة الورق عند إسقاطها من الارتفاع نفسه وفي اللحظة نفسها. فما تفسير ذلك؟</p>
+<div class="qa"><p class="qq"><span class="tg why">علّل</span> تسقط الأجسام الثقيلة في الهواء أسرع من الأجسام الخفيفة.</p><p class="aa">لأن الجسم الساقط يتأثر بـ<b>مقاومة الهواء</b>؛ إذ يصطدم بجزيئات الهواء، وتؤثر هذه التصادمات في سرعة هبوط الأجسام <b>الخفيفة</b> بشكل أكبر من تأثيرها في الأجسام <b>الثقيلة</b>.</p></div>
+<div class="row" style="align-items:center"><div>
+<p>ولفهم سلوك الأجسام الساقطة <b>نهمل مقاومة الهواء</b> ونعتمد على تأثير وزنها فقط، فنجد أن <span class="k">جميع الأجسام تسقط على سطح الأرض بالسرعة نفسها</span>، وتسمى هذه الحركة <b>السقوط الحر</b>.</p>
+<div class="blk def"><p><span class="tg def">تعريف</span> <b>السقوط الحر:</b> حركة الأجسام بمسار خطي نحو مركز الأرض بتأثير <b>الجاذبية الأرضية فقط</b>، وبتعجيل منتظم هو التعجيل الأرضي. ولا يحدث إلا في المكان الخالي من الهواء، أي في الفضاء أو الفراغ.</p>
+<p><span class="tg def">تعريف</span> <b>الفراغ:</b> المكان الذي لا وجود للمادة فيه.</p></div>
+</div>
+<figure class="fig" style="flex:.62"><svg viewBox="0 0 230 250" width="210">
+<text x="58" y="16" text-anchor="middle" font-size="13" font-family="IBM Plex Sans Arabic" fill="#0a2c5e">في الهواء</text><text x="172" y="16" text-anchor="middle" font-size="13" font-family="IBM Plex Sans Arabic" fill="#0a2c5e">في الفراغ</text>
+<rect x="10" y="24" width="96" height="214" rx="12" fill="#e6f3fd" stroke="#7cc4ff"/><rect x="124" y="24" width="96" height="214" rx="12" fill="#f1f5f9" stroke="#94a3b8"/>
+<g opacity=".45" fill="#38bdf8"><circle cx="24" cy="60" r="2"/><circle cx="90" cy="90" r="2"/><circle cx="40" cy="140" r="2"/><circle cx="80" cy="190" r="2"/><circle cx="60" cy="110" r="2"/><circle cx="30" cy="210" r="2"/></g>
+<g fill="#cbd5e1" stroke="#94a3b8"><path d="M38 60 c6 6 5 18 0 26 c-5 -8 -6 -20 0 -26z"/><path d="M150 190 c6 6 5 18 0 26 c-5 -8 -6 -20 0 -26z"/></g>
+<circle cx="80" cy="200" r="11" fill="#64748b"/><circle cx="194" cy="203" r="11" fill="#64748b"/>
+<path d="M58 238 v0" /><text x="58" y="232" text-anchor="middle" font-size="11" font-family="IBM Plex Sans Arabic" fill="#64748b">الكرة أولاً</text><text x="172" y="232" text-anchor="middle" font-size="11" font-family="IBM Plex Sans Arabic" fill="#64748b">تصلان معاً</text></svg>
+<figcaption>الريشة والكرة في الهواء وفي الفراغ</figcaption></figure>
+</div>
+<div class="blk def"><p><span class="tg def">تعريف</span> <b>تعجيل الجاذبية الأرضية <span class="f">g</span>:</b> التعجيل المنتظم الذي تتحرك به الأجسام في أثناء سقوطها سقوطاً حراً نحو سطح الأرض، ومعدل مقداره <span class="m">9.8 N/kg</span>. وتختلف قيمته اختلافاً طفيفاً من مكان إلى آخر على الأرض حسب البعد عن مركزها.</p></div>
+<div class="qa"><p class="qq"><span class="tg q">سؤال</span> هل لاختلاف الكتلة أو الحجم تأثير في سرعة الأجسام التي تسقط بها نحو الأرض؟</p><p class="aa">في <b>الفراغ</b>: لا، فكل الأجسام تسقط بالسرعة نفسها وتصل معاً مهما اختلفت كتلها وأشكالها. وفي <b>الهواء</b> يظهر اختلاف سببه مقاومة الهواء وقوة الاحتكاك، لا اختلاف الكتلة.</p></div>
+<button class="labbtn" data-lab="freefall"><span class="ic">🔬</span><span><b>مختبر: السقوط الحر ومقاومة الهواء</b><small>أسقط ريشة وكرة في الهواء، ثم في أنبوب مفرغ، ثم على سطح القمر</small></span><span class="go">افتح المختبر</span><span class="qr"><svg viewBox="0 0 35 35" shape-rendering="crispEdges"><path d="M1 1h1v1h-1zM2 1h1v1h-1zM3 1h1v1h-1zM4 1h1v1h-1zM5 1h1v1h-1zM6 1h1v1h-1zM7 1h1v1h-1zM10 1h1v1h-1zM12 1h1v1h-1zM13 1h1v1h-1zM14 1h1v1h-1zM18 1h1v1h-1zM19 1h1v1h-1zM20 1h1v1h-1zM21 1h1v1h-1zM22 1h1v1h-1zM24 1h1v1h-1zM27 1h1v1h-1zM28 1h1v1h-1zM29 1h1v1h-1zM30 1h1v1h-1zM31 1h1v1h-1zM32 1h1v1h-1zM33 1h1v1h-1zM1 2h1v1h-1zM7 2h1v1h-1zM10 2h1v1h-1zM11 2h1v1h-1zM12 2h1v1h-1zM13 2h1v1h-1zM14 2h1v1h-1zM15 2h1v1h-1zM16 2h1v1h-1zM17 2h1v1h-1zM18 2h1v1h-1zM21 2h1v1h-1zM23 2h1v1h-1zM27 2h1v1h-1zM33 2h1v1h-1zM1 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM7 3h1v1h-1zM9 3h1v1h-1zM11 3h1v1h-1zM12 3h1v1h-1zM13 3h1v1h-1zM14 3h1v1h-1zM17 3h1v1h-1zM18 3h1v1h-1zM19 3h1v1h-1zM20 3h1v1h-1zM21 3h1v1h-1zM22 3h1v1h-1zM25 3h1v1h-1zM27 3h1v1h-1zM29 3h1v1h-1zM30 3h1v1h-1zM31 3h1v1h-1zM33 3h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1zM7 4h1v1h-1zM9 4h1v1h-1zM15 4h1v1h-1zM17 4h1v1h-1zM23 4h1v1h-1zM24 4h1v1h-1zM25 4h1v1h-1zM27 4h1v1h-1zM29 4h1v1h-1zM30 4h1v1h-1zM31 4h1v1h-1zM33 4h1v1h-1zM1 5h1v1h-1zM3 5h1v1h-1zM4 5h1v1h-1zM5 5h1v1h-1zM7 5h1v1h-1zM9 5h1v1h-1zM11 5h1v1h-1zM14 5h1v1h-1zM16 5h1v1h-1zM18 5h1v1h-1zM19 5h1v1h-1zM23 5h1v1h-1zM24 5h1v1h-1zM27 5h1v1h-1zM29 5h1v1h-1zM30 5h1v1h-1zM31 5h1v1h-1zM33 5h1v1h-1zM1 6h1v1h-1zM7 6h1v1h-1zM9 6h1v1h-1zM10 6h1v1h-1zM11 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM15 6h1v1h-1zM16 6h1v1h-1zM17 6h1v1h-1zM19 6h1v1h-1zM22 6h1v1h-1zM23 6h1v1h-1zM27 6h1v1h-1zM33 6h1v1h-1zM1 7h1v1h-1zM2 7h1v1h-1zM3 7h1v1h-1zM4 7h1v1h-1zM5 7h1v1h-1zM6 7h1v1h-1zM7 7h1v1h-1zM9 7h1v1h-1zM11 7h1v1h-1zM13 7h1v1h-1zM15 7h1v1h-1zM17 7h1v1h-1zM19 7h1v1h-1zM21 7h1v1h-1zM23 7h1v1h-1zM25 7h1v1h-1zM27 7h1v1h-1zM28 7h1v1h-1zM29 7h1v1h-1zM30 7h1v1h-1zM31 7h1v1h-1zM32 7h1v1h-1zM33 7h1v1h-1zM9 8h1v1h-1zM11 8h1v1h-1zM12 8h1v1h-1zM15 8h1v1h-1zM16 8h1v1h-1zM21 8h1v1h-1zM22 8h1v1h-1zM23 8h1v1h-1zM1 9h1v1h-1zM3 9h1v1h-1zM4 9h1v1h-1zM5 9h1v1h-1zM6 9h1v1h-1zM7 9h1v1h-1zM10 9h1v1h-1zM11 9h1v1h-1zM13 9h1v1h-1zM14 9h1v1h-1zM15 9h1v1h-1zM16 9h1v1h-1zM18 9h1v1h-1zM20 9h1v1h-1zM23 9h1v1h-1zM24 9h1v1h-1zM25 9h1v1h-1zM27 9h1v1h-1zM28 9h1v1h-1zM29 9h1v1h-1zM30 9h1v1h-1zM31 9h1v1h-1zM2 10h1v1h-1zM5 10h1v1h-1zM8 10h1v1h-1zM11 10h1v1h-1zM12 10h1v1h-1zM13 10h1v1h-1zM15 10h1v1h-1zM17 10h1v1h-1zM20 10h1v1h-1zM21 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM27 10h1v1h-1zM28 10h1v1h-1zM30 10h1v1h-1zM31 10h1v1h-1zM32 10h1v1h-1zM33 10h1v1h-1zM1 11h1v1h-1zM3 11h1v1h-1zM4 11h1v1h-1zM6 11h1v1h-1zM7 11h1v1h-1zM13 11h1v1h-1zM16 11h1v1h-1zM17 11h1v1h-1zM19 11h1v1h-1zM25 11h1v1h-1zM26 11h1v1h-1zM27 11h1v1h-1zM29 11h1v1h-1zM31 11h1v1h-1zM32 11h1v1h-1zM1 12h1v1h-1zM2 12h1v1h-1zM3 12h1v1h-1zM4 12h1v1h-1zM6 12h1v1h-1zM8 12h1v1h-1zM10 12h1v1h-1zM11 12h1v1h-1zM13 12h1v1h-1zM15 12h1v1h-1zM16 12h1v1h-1zM20 12h1v1h-1zM21 12h1v1h-1zM22 12h1v1h-1zM26 12h1v1h-1zM27 12h1v1h-1zM29 12h1v1h-1zM30 12h1v1h-1zM31 12h1v1h-1zM32 12h1v1h-1zM5 13h1v1h-1zM6 13h1v1h-1zM7 13h1v1h-1zM8 13h1v1h-1zM9 13h1v1h-1zM10 13h1v1h-1zM12 13h1v1h-1zM19 13h1v1h-1zM20 13h1v1h-1zM23 13h1v1h-1zM24 13h1v1h-1zM25 13h1v1h-1zM28 13h1v1h-1zM29 13h1v1h-1zM30 13h1v1h-1zM33 13h1v1h-1zM1 14h1v1h-1zM3 14h1v1h-1zM4 14h1v1h-1zM6 14h1v1h-1zM8 14h1v1h-1zM10 14h1v1h-1zM11 14h1v1h-1zM14 14h1v1h-1zM15 14h1v1h-1zM16 14h1v1h-1zM17 14h1v1h-1zM20 14h1v1h-1zM21 14h1v1h-1zM22 14h1v1h-1zM24 14h1v1h-1zM25 14h1v1h-1zM27 14h1v1h-1zM28 14h1v1h-1zM31 14h1v1h-1zM32 14h1v1h-1zM33 14h1v1h-1zM1 15h1v1h-1zM5 15h1v1h-1zM6 15h1v1h-1zM7 15h1v1h-1zM8 15h1v1h-1zM9 15h1v1h-1zM10 15h1v1h-1zM11 15h1v1h-1zM12 15h1v1h-1zM22 15h1v1h-1zM23 15h1v1h-1zM25 15h1v1h-1zM26 15h1v1h-1zM27 15h1v1h-1zM28 15h1v1h-1zM30 15h1v1h-1zM32 15h1v1h-1zM1 16h1v1h-1zM3 16h1v1h-1zM6 16h1v1h-1zM9 16h1v1h-1zM13 16h1v1h-1zM17 16h1v1h-1zM19 16h1v1h-1zM21 16h1v1h-1zM22 16h1v1h-1zM24 16h1v1h-1zM25 16h1v1h-1zM26 16h1v1h-1zM27 16h1v1h-1zM28 16h1v1h-1zM29 16h1v1h-1zM30 16h1v1h-1zM31 16h1v1h-1zM2 17h1v1h-1zM5 17h1v1h-1zM7 17h1v1h-1zM8 17h1v1h-1zM9 17h1v1h-1zM10 17h1v1h-1zM11 17h1v1h-1zM12 17h1v1h-1zM15 17h1v1h-1zM18 17h1v1h-1zM20 17h1v1h-1zM23 17h1v1h-1zM25 17h1v1h-1zM26 17h1v1h-1zM28 17h1v1h-1zM29 17h1v1h-1zM33 17h1v1h-1zM3 18h1v1h-1zM4 18h1v1h-1zM8 18h1v1h-1zM10 18h1v1h-1zM11 18h1v1h-1zM12 18h1v1h-1zM13 18h1v1h-1zM15 18h1v1h-1zM17 18h1v1h-1zM18 18h1v1h-1zM19 18h1v1h-1zM20 18h1v1h-1zM22 18h1v1h-1zM24 18h1v1h-1zM27 18h1v1h-1zM28 18h1v1h-1zM30 18h1v1h-1zM31 18h1v1h-1zM32 18h1v1h-1zM33 18h1v1h-1zM2 19h1v1h-1zM3 19h1v1h-1zM6 19h1v1h-1zM7 19h1v1h-1zM10 19h1v1h-1zM13 19h1v1h-1zM16 19h1v1h-1zM18 19h1v1h-1zM22 19h1v1h-1zM23 19h1v1h-1zM28 19h1v1h-1zM29 19h1v1h-1zM31 19h1v1h-1zM32 19h1v1h-1zM3 20h1v1h-1zM9 20h1v1h-1zM11 20h1v1h-1zM13 20h1v1h-1zM15 20h1v1h-1zM17 20h1v1h-1zM18 20h1v1h-1zM19 20h1v1h-1zM20 20h1v1h-1zM22 20h1v1h-1zM23 20h1v1h-1zM24 20h1v1h-1zM25 20h1v1h-1zM26 20h1v1h-1zM27 20h1v1h-1zM28 20h1v1h-1zM29 20h1v1h-1zM30 20h1v1h-1zM31 20h1v1h-1zM1 21h1v1h-1zM3 21h1v1h-1zM4 21h1v1h-1zM5 21h1v1h-1zM6 21h1v1h-1zM7 21h1v1h-1zM11 21h1v1h-1zM14 21h1v1h-1zM15 21h1v1h-1zM17 21h1v1h-1zM23 21h1v1h-1zM25 21h1v1h-1zM26 21h1v1h-1zM29 21h1v1h-1zM30 21h1v1h-1zM33 21h1v1h-1zM1 22h1v1h-1zM4 22h1v1h-1zM5 22h1v1h-1zM8 22h1v1h-1zM9 22h1v1h-1zM12 22h1v1h-1zM14 22h1v1h-1zM15 22h1v1h-1zM16 22h1v1h-1zM18 22h1v1h-1zM19 22h1v1h-1zM20 22h1v1h-1zM21 22h1v1h-1zM22 22h1v1h-1zM24 22h1v1h-1zM27 22h1v1h-1zM28 22h1v1h-1zM33 22h1v1h-1zM1 23h1v1h-1zM4 23h1v1h-1zM6 23h1v1h-1zM7 23h1v1h-1zM12 23h1v1h-1zM14 23h1v1h-1zM16 23h1v1h-1zM17 23h1v1h-1zM19 23h1v1h-1zM21 23h1v1h-1zM22 23h1v1h-1zM26 23h1v1h-1zM27 23h1v1h-1zM29 23h1v1h-1zM30 23h1v1h-1zM31 23h1v1h-1zM32 23h1v1h-1zM1 24h1v1h-1zM3 24h1v1h-1zM4 24h1v1h-1zM5 24h1v1h-1zM6 24h1v1h-1zM8 24h1v1h-1zM10 24h1v1h-1zM11 24h1v1h-1zM12 24h1v1h-1zM14 24h1v1h-1zM16 24h1v1h-1zM19 24h1v1h-1zM22 24h1v1h-1zM23 24h1v1h-1zM25 24h1v1h-1zM26 24h1v1h-1zM28 24h1v1h-1zM30 24h1v1h-1zM31 24h1v1h-1zM1 25h1v1h-1zM3 25h1v1h-1zM6 25h1v1h-1zM7 25h1v1h-1zM8 25h1v1h-1zM9 25h1v1h-1zM10 25h1v1h-1zM11 25h1v1h-1zM14 25h1v1h-1zM15 25h1v1h-1zM16 25h1v1h-1zM18 25h1v1h-1zM21 25h1v1h-1zM23 25h1v1h-1zM25 25h1v1h-1zM26 25h1v1h-1zM27 25h1v1h-1zM28 25h1v1h-1zM29 25h1v1h-1zM32 25h1v1h-1zM9 26h1v1h-1zM10 26h1v1h-1zM11 26h1v1h-1zM12 26h1v1h-1zM13 26h1v1h-1zM15 26h1v1h-1zM20 26h1v1h-1zM21 26h1v1h-1zM22 26h1v1h-1zM24 26h1v1h-1zM25 26h1v1h-1zM29 26h1v1h-1zM31 26h1v1h-1zM33 26h1v1h-1zM1 27h1v1h-1zM2 27h1v1h-1zM3 27h1v1h-1zM4 27h1v1h-1zM5 27h1v1h-1zM6 27h1v1h-1zM7 27h1v1h-1zM10 27h1v1h-1zM11 27h1v1h-1zM12 27h1v1h-1zM13 27h1v1h-1zM15 27h1v1h-1zM16 27h1v1h-1zM19 27h1v1h-1zM21 27h1v1h-1zM22 27h1v1h-1zM23 27h1v1h-1zM24 27h1v1h-1zM25 27h1v1h-1zM27 27h1v1h-1zM29 27h1v1h-1zM31 27h1v1h-1zM32 27h1v1h-1zM1 28h1v1h-1zM7 28h1v1h-1zM9 28h1v1h-1zM11 28h1v1h-1zM22 28h1v1h-1zM23 28h1v1h-1zM24 28h1v1h-1zM25 28h1v1h-1zM29 28h1v1h-1zM30 28h1v1h-1zM31 28h1v1h-1zM1 29h1v1h-1zM3 29h1v1h-1zM4 29h1v1h-1zM5 29h1v1h-1zM7 29h1v1h-1zM9 29h1v1h-1zM11 29h1v1h-1zM13 29h1v1h-1zM14 29h1v1h-1zM15 29h1v1h-1zM16 29h1v1h-1zM19 29h1v1h-1zM23 29h1v1h-1zM25 29h1v1h-1zM26 29h1v1h-1zM27 29h1v1h-1zM28 29h1v1h-1zM29 29h1v1h-1zM30 29h1v1h-1zM1 30h1v1h-1zM3 30h1v1h-1zM4 30h1v1h-1zM5 30h1v1h-1zM7 30h1v1h-1zM9 30h1v1h-1zM10 30h1v1h-1zM12 30h1v1h-1zM13 30h1v1h-1zM15 30h1v1h-1zM16 30h1v1h-1zM17 30h1v1h-1zM20 30h1v1h-1zM21 30h1v1h-1zM24 30h1v1h-1zM25 30h1v1h-1zM26 30h1v1h-1zM29 30h1v1h-1zM31 30h1v1h-1zM32 30h1v1h-1zM33 30h1v1h-1zM1 31h1v1h-1zM3 31h1v1h-1zM4 31h1v1h-1zM5 31h1v1h-1zM7 31h1v1h-1zM9 31h1v1h-1zM10 31h1v1h-1zM12 31h1v1h-1zM14 31h1v1h-1zM15 31h1v1h-1zM22 31h1v1h-1zM24 31h1v1h-1zM25 31h1v1h-1zM26 31h1v1h-1zM27 31h1v1h-1zM28 31h1v1h-1zM30 31h1v1h-1zM1 32h1v1h-1zM7 32h1v1h-1zM10 32h1v1h-1zM12 32h1v1h-1zM13 32h1v1h-1zM15 32h1v1h-1zM17 32h1v1h-1zM20 32h1v1h-1zM21 32h1v1h-1zM22 32h1v1h-1zM26 32h1v1h-1zM27 32h1v1h-1zM29 32h1v1h-1zM30 32h1v1h-1zM31 32h1v1h-1zM1 33h1v1h-1zM2 33h1v1h-1zM3 33h1v1h-1zM4 33h1v1h-1zM5 33h1v1h-1zM6 33h1v1h-1zM7 33h1v1h-1zM9 33h1v1h-1zM11 33h1v1h-1zM13 33h1v1h-1zM14 33h1v1h-1zM18 33h1v1h-1zM23 33h1v1h-1zM24 33h1v1h-1zM25 33h1v1h-1zM28 33h1v1h-1zM30 33h1v1h-1zM32 33h1v1h-1z" fill="#021430"/></svg><em>امسح الرمز لفتح المختبر</em></span></button>
+</div>
+<div class="pf"><span></span></div>
+</section>
+
+<!-- ===== page: activity + centre of gravity ===== -->
+<section class="page" data-ch="2">
+<div class="rh"><svg><use href="#logo"/></svg><b>بحر الفيزياء</b><span class="sp"></span><span>الدرس 2-2 · نشاط السقوط الحر ومركز الثقل</span></div>
+<div class="body">
+<div class="qa"><p class="qq"><span class="tg act">نشاط</span> السقوط الحر <span class="bk">📖 الكتاب ص 29</span></p>
+<p class="aa" style="margin-bottom:4px"><b>الخطوات:</b> نُحضر كرتين متساويتين تماماً في الحجم، إحداهما من الخشب والأخرى من الرصاص، ونسقطهما معاً من الارتفاع نفسه <span class="m">(1.5 m)</span>، ونسجل زمن وصول كل منهما.</p>
+<ol class="stp"><li><b>ماذا نلاحظ؟</b> تصل الكرتان إلى الأرض في الوقت نفسه تقريباً، فالزمن متساوٍ تقريباً (نحو نصف ثانية).</li><li><b>القوة التي تجعلهما تسقطان معاً:</b> قوة الجاذبية الأرضية (وزن كل منهما).</li><li><b>نوع هذا السقوط:</b> السقوط الحر.</li></ol></div>
+<h3 class="sh2" data-topic="مركز الثقل">مركز الثقل <span class="en2">Centre of gravity</span><span class="bk">📖 الكتاب ص 29</span></h3>
+<div class="row" style="align-items:center"><div>
+<p>إذا حاولت أن تجعل مسطرة تتزن أفقياً على رأس إصبعك، تجد <b>نقطة واحدة فقط</b> تتزن عندها، وتقع في منتصف المسطرة، وتسمى <b>مركز ثقل المسطرة</b>.</p>
+<p>يتألف كل جسم من عدد كبير جداً من الأجزاء الصغيرة، لكل جزء وزن يتجه شاقولياً نحو مركز الأرض، و<b>محصلة هذه الأوزان هي وزن الجسم</b> <span class="f">W</span>، ونقطة تأثيرها <span class="f">C</span> هي مركز الثقل.</p>
+</div>
+<figure class="fig" style="flex:.6"><svg viewBox="0 0 220 120" width="200"><rect x="20" y="30" width="180" height="12" rx="3" fill="#f1d48a" stroke="#b45309"/><g stroke="#b45309" stroke-width="1"><line x1="40" y1="30" x2="40" y2="36"/><line x1="60" y1="30" x2="60" y2="36"/><line x1="80" y1="30" x2="80" y2="36"/><line x1="100" y1="30" x2="100" y2="36"/><line x1="120" y1="30" x2="120" y2="36"/><line x1="140" y1="30" x2="140" y2="36"/><line x1="160" y1="30" x2="160" y2="36"/><line x1="180" y1="30" x2="180" y2="36"/></g>
+<path d="M100 44 q10 -2 20 0 v60 q-10 6 -20 0z" fill="#fcd9b6" stroke="#c2410c"/><circle cx="110" cy="36" r="4" fill="#dc2626"/><text x="110" y="22" text-anchor="middle" fill="#dc2626" font-size="15" font-family="Crimson Text" font-style="italic">C</text></svg>
+<figcaption>المسطرة تتزن عند مركز ثقلها</figcaption></figure>
+</div>
+<div class="blk def"><p><span class="tg def">تعريف</span> <b>مركز ثقل الجسم:</b> النقطة التي تمر بها محصلة قوى جذب الأرض لجميع أجزاء الجسم مهما تغيّر وضعه، أو هي <span class="k">النقطة التي يبدو كأن وزن الجسم متمركز فيها</span>.</p></div>
+<div class="qa"><p class="qq"><span class="tg q">سؤال</span> على ماذا يعتمد موقع مركز الثقل؟</p><p class="aa">على <b>شكل الجسم</b>: إذا كان منتظماً نأخذ نقطة في منتصف أبعاده، وإذا كان غير منتظم نعيّنه عملياً بالتعليق. وقد يقع مركز الثقل <b>خارج مادة الجسم</b> كما في الحلقة.</p></div>
+<figure class="fig"><svg viewBox="0 0 640 132" width="600">
+<g fill="#d6e9fa" stroke="#0d4f8f" stroke-width="2"><rect x="20" y="30" width="120" height="60" rx="3"/><circle cx="230" cy="60" r="42"/><rect x="310" y="20" width="80" height="80"/><circle cx="530" cy="60" r="46"/></g>
+<circle cx="530" cy="60" r="28" fill="#fff" stroke="#0d4f8f" stroke-width="2"/>
+<g fill="#dc2626"><circle cx="80" cy="60" r="4.5"/><circle cx="230" cy="60" r="4.5"/><circle cx="350" cy="60" r="4.5"/><circle cx="530" cy="60" r="4.5"/></g>
+<g font-family="Crimson Text" font-style="italic" font-size="15" fill="#dc2626"><text x="88" y="56">C</text><text x="238" y="56">C</text><text x="358" y="56">C</text><text x="538" y="56">C</text></g>
+<g font-family="IBM Plex Sans Arabic" font-size="12" fill="#4a6577" text-anchor="middle"><text x="80" y="112">مستطيل</text><text x="230" y="117">قرص</text><text x="350" y="117">مربع</text><text x="530" y="120">حلقة: C خارج مادتها</text></g></svg>
+<figcaption>مراكز أثقال أجسام منتظمة الشكل</figcaption></figure>
+<div class="qa"><p class="qq"><span class="tg why">علّل</span> يقع مركز ثقل الحلقة خارج مادتها.</p><p class="aa">لأن مركز ثقل الجسم المنتظم يقع في منتصف أبعاده، ومنتصف الحلقة (مركزها) نقطة <b>فارغة</b> ليست من مادة الحلقة.</p></div>
+</div>
+<div class="pf"><span></span></div>
+</section>
+
+<!-- ===== page: irregular bodies + physics & technology ===== -->
+<section class="page" data-ch="2">
+<div class="rh"><svg><use href="#logo"/></svg><b>بحر الفيزياء</b><span class="sp"></span><span>الدرس 2-2 · مركز ثقل الأجسام غير المنتظمة وانعدام الوزن</span></div>
+<div class="body">
+<h3 class="sh2" data-topic="مركز ثقل جسم غير منتظم">تعيين مركز ثقل جسم غير منتظم الشكل عملياً <span class="bk">📖 الكتاب ص 30</span></h3>
+<div class="row" style="align-items:center"><div>
+<div class="qa"><p class="qq"><span class="tg der">خطوات</span> كيف تعيّن مركز ثقل جسم غير منتظم الشكل عملياً؟</p><ol class="stp">
+<li>نعلّق الجسم <b>تعليقاً حراً</b> من إحدى نقاطه.</li>
+<li>نستعمل خيطاً يتدلى من أسفله ثقل (شاقولاً)، ونرسم على الجسم <b>الخط الرأسي</b> المار بنقطة التعليق.</li>
+<li>نكرر التعليق من نقطة أخرى (أو أكثر) ونرسم الخط الرأسي في كل مرة.</li>
+<li>نقطة <b>تلاقي هذه الخطوط</b> هي مركز ثقل الجسم.</li></ol></div>
+</div>
+<figure class="fig" style="flex:.7"><svg viewBox="0 0 250 220" width="230">
+<rect x="20" y="6" width="210" height="8" rx="3" fill="#475569"/>
+<g transform="translate(125,16)"><line x1="0" y1="0" x2="0" y2="14" stroke="#334155" stroke-width="2"/>
+<g transform="translate(0,14) rotate(-12)"><path d="M0 0 L70 40 L85 110 L20 160 L-60 130 L-80 50 Z" fill="#d6e9fa" stroke="#0d4f8f" stroke-width="2"/>
+<circle cx="0" cy="8" r="4" fill="#fff" stroke="#0d4f8f"/><circle cx="-62" cy="60" r="4" fill="#fff" stroke="#0d4f8f"/>
+<line x1="-75" y1="61" x2="75" y2="104" stroke="#2563eb" stroke-width="2" stroke-dasharray="6 4" transform="rotate(0)"/></g>
+<line x1="0" y1="14" x2="0" y2="190" stroke="#dc2626" stroke-width="2" stroke-dasharray="6 4"/><path d="M-6 186 h12 l-6 14z" fill="#334155"/>
+<circle cx="0" cy="93.5" r="5.5" fill="#facc15" stroke="#111827" stroke-width="1.5"/><text x="10" y="89.5" font-size="16" font-family="Crimson Text" font-style="italic" fill="#111827">C</text></g>
+</svg><figcaption>الخط الأحمر من التعليق الثاني والأزرق من الأول</figcaption></figure>
+</div>
+<button class="labbtn" data-lab="cog"><span class="ic">🔬</span><span><b>مختبر: مركز الثقل</b><small>علّق صفيحة غير منتظمة من ثقوب مختلفة، وارسم الخطوط الشاقولية حتى تلتقي</small></span><span class="go">افتح المختبر</span><span class="qr"><svg viewBox="0 0 35 35" shape-rendering="crispEdges"><path d="M1 1h1v1h-1zM2 1h1v1h-1zM3 1h1v1h-1zM4 1h1v1h-1zM5 1h1v1h-1zM6 1h1v1h-1zM7 1h1v1h-1zM10 1h1v1h-1zM11 1h1v1h-1zM12 1h1v1h-1zM13 1h1v1h-1zM19 1h1v1h-1zM20 1h1v1h-1zM21 1h1v1h-1zM22 1h1v1h-1zM24 1h1v1h-1zM27 1h1v1h-1zM28 1h1v1h-1zM29 1h1v1h-1zM30 1h1v1h-1zM31 1h1v1h-1zM32 1h1v1h-1zM33 1h1v1h-1zM1 2h1v1h-1zM7 2h1v1h-1zM10 2h1v1h-1zM11 2h1v1h-1zM12 2h1v1h-1zM13 2h1v1h-1zM16 2h1v1h-1zM17 2h1v1h-1zM19 2h1v1h-1zM21 2h1v1h-1zM27 2h1v1h-1zM33 2h1v1h-1zM1 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM7 3h1v1h-1zM9 3h1v1h-1zM10 3h1v1h-1zM15 3h1v1h-1zM17 3h1v1h-1zM20 3h1v1h-1zM21 3h1v1h-1zM22 3h1v1h-1zM23 3h1v1h-1zM25 3h1v1h-1zM27 3h1v1h-1zM29 3h1v1h-1zM30 3h1v1h-1zM31 3h1v1h-1zM33 3h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1zM7 4h1v1h-1zM9 4h1v1h-1zM12 4h1v1h-1zM13 4h1v1h-1zM19 4h1v1h-1zM23 4h1v1h-1zM24 4h1v1h-1zM25 4h1v1h-1zM27 4h1v1h-1zM29 4h1v1h-1zM30 4h1v1h-1zM31 4h1v1h-1zM33 4h1v1h-1zM1 5h1v1h-1zM3 5h1v1h-1zM4 5h1v1h-1zM5 5h1v1h-1zM7 5h1v1h-1zM9 5h1v1h-1zM11 5h1v1h-1zM12 5h1v1h-1zM14 5h1v1h-1zM15 5h1v1h-1zM16 5h1v1h-1zM17 5h1v1h-1zM18 5h1v1h-1zM21 5h1v1h-1zM24 5h1v1h-1zM27 5h1v1h-1zM29 5h1v1h-1zM30 5h1v1h-1zM31 5h1v1h-1zM33 5h1v1h-1zM1 6h1v1h-1zM7 6h1v1h-1zM9 6h1v1h-1zM10 6h1v1h-1zM11 6h1v1h-1zM13 6h1v1h-1zM14 6h1v1h-1zM15 6h1v1h-1zM19 6h1v1h-1zM20 6h1v1h-1zM22 6h1v1h-1zM23 6h1v1h-1zM27 6h1v1h-1zM33 6h1v1h-1zM1 7h1v1h-1zM2 7h1v1h-1zM3 7h1v1h-1zM4 7h1v1h-1zM5 7h1v1h-1zM6 7h1v1h-1zM7 7h1v1h-1zM9 7h1v1h-1zM11 7h1v1h-1zM13 7h1v1h-1zM15 7h1v1h-1zM17 7h1v1h-1zM19 7h1v1h-1zM21 7h1v1h-1zM23 7h1v1h-1zM25 7h1v1h-1zM27 7h1v1h-1zM28 7h1v1h-1zM29 7h1v1h-1zM30 7h1v1h-1zM31 7h1v1h-1zM32 7h1v1h-1zM33 7h1v1h-1zM9 8h1v1h-1zM10 8h1v1h-1zM11 8h1v1h-1zM13 8h1v1h-1zM15 8h1v1h-1zM17 8h1v1h-1zM20 8h1v1h-1zM21 8h1v1h-1zM22 8h1v1h-1zM23 8h1v1h-1zM1 9h1v1h-1zM3 9h1v1h-1zM4 9h1v1h-1zM5 9h1v1h-1zM6 9h1v1h-1zM7 9h1v1h-1zM10 9h1v1h-1zM11 9h1v1h-1zM14 9h1v1h-1zM15 9h1v1h-1zM18 9h1v1h-1zM20 9h1v1h-1zM23 9h1v1h-1zM24 9h1v1h-1zM25 9h1v1h-1zM27 9h1v1h-1zM28 9h1v1h-1zM29 9h1v1h-1zM30 9h1v1h-1zM31 9h1v1h-1zM3 10h1v1h-1zM8 10h1v1h-1zM9 10h1v1h-1zM10 10h1v1h-1zM11 10h1v1h-1zM12 10h1v1h-1zM13 10h1v1h-1zM14 10h1v1h-1zM15 10h1v1h-1zM17 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM21 10h1v1h-1zM24 10h1v1h-1zM27 10h1v1h-1zM28 10h1v1h-1zM30 10h1v1h-1zM31 10h1v1h-1zM32 10h1v1h-1zM33 10h1v1h-1zM3 11h1v1h-1zM6 11h1v1h-1zM7 11h1v1h-1zM9 11h1v1h-1zM11 11h1v1h-1zM13 11h1v1h-1zM14 11h1v1h-1zM15 11h1v1h-1zM16 11h1v1h-1zM17 11h1v1h-1zM18 11h1v1h-1zM23 11h1v1h-1zM25 11h1v1h-1zM26 11h1v1h-1zM27 11h1v1h-1zM29 11h1v1h-1zM31 11h1v1h-1zM32 11h1v1h-1zM3 12h1v1h-1zM4 12h1v1h-1zM8 12h1v1h-1zM9 12h1v1h-1zM14 12h1v1h-1zM16 12h1v1h-1zM18 12h1v1h-1zM19 12h1v1h-1zM20 12h1v1h-1zM21 12h1v1h-1zM22 12h1v1h-1zM23 12h1v1h-1zM26 12h1v1h-1zM27 12h1v1h-1zM29 12h1v1h-1zM30 12h1v1h-1zM31 12h1v1h-1zM32 12h1v1h-1zM1 13h1v1h-1zM2 13h1v1h-1zM3 13h1v1h-1zM5 13h1v1h-1zM6 13h1v1h-1zM7 13h1v1h-1zM10 13h1v1h-1zM11 13h1v1h-1zM12 13h1v1h-1zM15 13h1v1h-1zM17 13h1v1h-1zM20 13h1v1h-1zM21 13h1v1h-1zM23 13h1v1h-1zM24 13h1v1h-1zM25 13h1v1h-1zM28 13h1v1h-1zM29 13h1v1h-1zM30 13h1v1h-1zM33 13h1v1h-1zM1 14h1v1h-1zM2 14h1v1h-1zM6 14h1v1h-1zM9 14h1v1h-1zM11 14h1v1h-1zM13 14h1v1h-1zM14 14h1v1h-1zM16 14h1v1h-1zM19 14h1v1h-1zM22 14h1v1h-1zM24 14h1v1h-1zM25 14h1v1h-1zM27 14h1v1h-1zM28 14h1v1h-1zM31 14h1v1h-1zM32 14h1v1h-1zM33 14h1v1h-1zM1 15h1v1h-1zM3 15h1v1h-1zM5 15h1v1h-1zM7 15h1v1h-1zM8 15h1v1h-1zM10 15h1v1h-1zM11 15h1v1h-1zM13 15h1v1h-1zM14 15h1v1h-1zM16 15h1v1h-1zM17 15h1v1h-1zM21 15h1v1h-1zM22 15h1v1h-1zM23 15h1v1h-1zM25 15h1v1h-1zM26 15h1v1h-1zM27 15h1v1h-1zM28 15h1v1h-1zM30 15h1v1h-1zM32 15h1v1h-1zM3 16h1v1h-1zM4 16h1v1h-1zM5 16h1v1h-1zM8 16h1v1h-1zM9 16h1v1h-1zM10 16h1v1h-1zM12 16h1v1h-1zM13 16h1v1h-1zM14 16h1v1h-1zM16 16h1v1h-1zM19 16h1v1h-1zM22 16h1v1h-1zM24 16h1v1h-1zM25 16h1v1h-1zM26 16h1v1h-1zM27 16h1v1h-1zM28 16h1v1h-1zM29 16h1v1h-1zM30 16h1v1h-1zM31 16h1v1h-1zM1 17h1v1h-1zM4 17h1v1h-1zM7 17h1v1h-1zM8 17h1v1h-1zM9 17h1v1h-1zM12 17h1v1h-1zM13 17h1v1h-1zM16 17h1v1h-1zM18 17h1v1h-1zM23 17h1v1h-1zM25 17h1v1h-1zM26 17h1v1h-1zM28 17h1v1h-1zM29 17h1v1h-1zM33 17h1v1h-1zM4 18h1v1h-1zM6 18h1v1h-1zM8 18h1v1h-1zM9 18h1v1h-1zM11 18h1v1h-1zM12 18h1v1h-1zM15 18h1v1h-1zM17 18h1v1h-1zM19 18h1v1h-1zM20 18h1v1h-1zM22 18h1v1h-1zM24 18h1v1h-1zM27 18h1v1h-1zM28 18h1v1h-1zM30 18h1v1h-1zM31 18h1v1h-1zM32 18h1v1h-1zM33 18h1v1h-1zM4 19h1v1h-1zM5 19h1v1h-1zM7 19h1v1h-1zM8 19h1v1h-1zM10 19h1v1h-1zM11 19h1v1h-1zM14 19h1v1h-1zM16 19h1v1h-1zM19 19h1v1h-1zM23 19h1v1h-1zM28 19h1v1h-1zM29 19h1v1h-1zM31 19h1v1h-1zM32 19h1v1h-1zM1 20h1v1h-1zM3 20h1v1h-1zM9 20h1v1h-1zM10 20h1v1h-1zM15 20h1v1h-1zM17 20h1v1h-1zM20 20h1v1h-1zM22 20h1v1h-1zM23 20h1v1h-1zM24 20h1v1h-1zM25 20h1v1h-1zM26 20h1v1h-1zM27 20h1v1h-1zM28 20h1v1h-1zM29 20h1v1h-1zM30 20h1v1h-1zM31 20h1v1h-1zM2 21h1v1h-1zM6 21h1v1h-1zM7 21h1v1h-1zM9 21h1v1h-1zM12 21h1v1h-1zM15 21h1v1h-1zM19 21h1v1h-1zM22 21h1v1h-1zM25 21h1v1h-1zM26 21h1v1h-1zM29 21h1v1h-1zM30 21h1v1h-1zM33 21h1v1h-1zM1 22h1v1h-1zM2 22h1v1h-1zM3 22h1v1h-1zM4 22h1v1h-1zM12 22h1v1h-1zM14 22h1v1h-1zM15 22h1v1h-1zM16 22h1v1h-1zM17 22h1v1h-1zM18 22h1v1h-1zM21 22h1v1h-1zM22 22h1v1h-1zM24 22h1v1h-1zM27 22h1v1h-1zM28 22h1v1h-1zM33 22h1v1h-1zM1 23h1v1h-1zM6 23h1v1h-1zM7 23h1v1h-1zM8 23h1v1h-1zM9 23h1v1h-1zM14 23h1v1h-1zM19 23h1v1h-1zM20 23h1v1h-1zM22 23h1v1h-1zM26 23h1v1h-1zM27 23h1v1h-1zM29 23h1v1h-1zM30 23h1v1h-1zM31 23h1v1h-1zM32 23h1v1h-1zM1 24h1v1h-1zM3 24h1v1h-1zM8 24h1v1h-1zM10 24h1v1h-1zM12 24h1v1h-1zM13 24h1v1h-1zM15 24h1v1h-1zM17 24h1v1h-1zM19 24h1v1h-1zM20 24h1v1h-1zM21 24h1v1h-1zM22 24h1v1h-1zM23 24h1v1h-1zM25 24h1v1h-1zM26 24h1v1h-1zM28 24h1v1h-1zM30 24h1v1h-1zM31 24h1v1h-1zM32 24h1v1h-1zM33 24h1v1h-1zM1 25h1v1h-1zM4 25h1v1h-1zM5 25h1v1h-1zM7 25h1v1h-1zM10 25h1v1h-1zM11 25h1v1h-1zM14 25h1v1h-1zM18 25h1v1h-1zM20 25h1v1h-1zM21 25h1v1h-1zM23 25h1v1h-1zM25 25h1v1h-1zM26 25h1v1h-1zM27 25h1v1h-1zM28 25h1v1h-1zM29 25h1v1h-1zM32 25h1v1h-1zM33 25h1v1h-1zM9 26h1v1h-1zM14 26h1v1h-1zM15 26h1v1h-1zM18 26h1v1h-1zM20 26h1v1h-1zM21 26h1v1h-1zM24 26h1v1h-1zM25 26h1v1h-1zM29 26h1v1h-1zM31 26h1v1h-1zM33 26h1v1h-1zM1 27h1v1h-1zM2 27h1v1h-1zM3 27h1v1h-1zM4 27h1v1h-1zM5 27h1v1h-1zM6 27h1v1h-1zM7 27h1v1h-1zM12 27h1v1h-1zM15 27h1v1h-1zM16 27h1v1h-1zM18 27h1v1h-1zM21 27h1v1h-1zM23 27h1v1h-1zM24 27h1v1h-1zM25 27h1v1h-1zM27 27h1v1h-1zM29 27h1v1h-1zM31 27h1v1h-1zM32 27h1v1h-1zM1 28h1v1h-1zM7 28h1v1h-1zM9 28h1v1h-1zM10 28h1v1h-1zM14 28h1v1h-1zM15 28h1v1h-1zM18 28h1v1h-1zM19 28h1v1h-1zM24 28h1v1h-1zM25 28h1v1h-1zM29 28h1v1h-1zM30 28h1v1h-1zM31 28h1v1h-1zM1 29h1v1h-1zM3 29h1v1h-1zM4 29h1v1h-1zM5 29h1v1h-1zM7 29h1v1h-1zM9 29h1v1h-1zM15 29h1v1h-1zM16 29h1v1h-1zM17 29h1v1h-1zM21 29h1v1h-1zM22 29h1v1h-1zM23 29h1v1h-1zM25 29h1v1h-1zM26 29h1v1h-1zM27 29h1v1h-1zM28 29h1v1h-1zM29 29h1v1h-1zM30 29h1v1h-1zM1 30h1v1h-1zM3 30h1v1h-1zM4 30h1v1h-1zM5 30h1v1h-1zM7 30h1v1h-1zM9 30h1v1h-1zM10 30h1v1h-1zM11 30h1v1h-1zM16 30h1v1h-1zM19 30h1v1h-1zM24 30h1v1h-1zM25 30h1v1h-1zM26 30h1v1h-1zM29 30h1v1h-1zM31 30h1v1h-1zM33 30h1v1h-1zM1 31h1v1h-1zM3 31h1v1h-1zM4 31h1v1h-1zM5 31h1v1h-1zM7 31h1v1h-1zM9 31h1v1h-1zM11 31h1v1h-1zM14 31h1v1h-1zM15 31h1v1h-1zM16 31h1v1h-1zM17 31h1v1h-1zM21 31h1v1h-1zM22 31h1v1h-1zM24 31h1v1h-1zM25 31h1v1h-1zM26 31h1v1h-1zM27 31h1v1h-1zM28 31h1v1h-1zM30 31h1v1h-1zM1 32h1v1h-1zM7 32h1v1h-1zM10 32h1v1h-1zM11 32h1v1h-1zM12 32h1v1h-1zM13 32h1v1h-1zM14 32h1v1h-1zM16 32h1v1h-1zM22 32h1v1h-1zM26 32h1v1h-1zM27 32h1v1h-1zM29 32h1v1h-1zM30 32h1v1h-1zM31 32h1v1h-1zM1 33h1v1h-1zM2 33h1v1h-1zM3 33h1v1h-1zM4 33h1v1h-1zM5 33h1v1h-1zM6 33h1v1h-1zM7 33h1v1h-1zM9 33h1v1h-1zM10 33h1v1h-1zM12 33h1v1h-1zM13 33h1v1h-1zM14 33h1v1h-1zM16 33h1v1h-1zM18 33h1v1h-1zM23 33h1v1h-1zM24 33h1v1h-1zM25 33h1v1h-1zM28 33h1v1h-1zM30 33h1v1h-1zM32 33h1v1h-1z" fill="#021430"/></svg><em>امسح الرمز لفتح المختبر</em></span></button>
+<h3 class="sh2" data-topic="الفيزياء والتكنولوجيا">الفيزياء والتكنولوجيا: غاليليو وانعدام الوزن <span class="bk">📖 الكتاب ص 31</span></h3>
+<div class="bio">في عامَي <b>1589 و1592</b> أسقط العالم الإيطالي <b>غاليليو</b> جسمين متساويين في الحجم ومختلفين في الكتلة من قمة <b>برج بيزا</b>، ليثبت أن السقوط الحر لا يعتمد على الكتلة، فاستنتج أن الأجسام تسقط بالسرعة نفسها. وبعد اكتشاف مفرغة الهواء أثبتت التجارب أن جميع الأجسام تسقط في الفراغ بسرعة واحدة، وفي عام <b>2014</b> أُسقطت كرة وريشة في غرفة مفرغة من الهواء فوصلتا إلى أرضيتها معاً.</div>
+<div class="blk def"><p><span class="tg def">تعريف</span> <b>انعدام الوزن:</b> مرور الجسم بحالة سقوط حر مستمر نحو الأرض مع انعدام القوى المعيقة له مثل قوة مقاومة الهواء.</p></div>
+<div class="qa"><p class="qq"><span class="tg why">علّل</span> انعدام الوزن في المركبات الفضائية التي تدور حول الأرض ليس ناتجاً عن انعدام الجاذبية.</p><p class="aa">لأنه ناتج عن مرور الجسم بحالة <b>سقوط حر مستمر</b> نحو الأرض مع انعدام القوى المعيقة كمقاومة الهواء، والجاذبية ما زالت تؤثر فيه.</p></div>
+<div class="qa"><p class="qq"><span class="tg q">سؤال</span> كيف استُثمرت هذه الحقيقة على الأرض؟ وما عيب الطائرات المستعملة لذلك؟</p><p class="aa">استُثمرت في إنشاء بيئات توفر سقوطاً حراً لإجراء التجارب أو لتدريب روّاد الفضاء، ومنها <b>طائرات</b> لا تذهب إلى الفضاء بل تصعد بمناورة سريعة بزاوية <span class="m">45°</span> مع الأفق، فيعيش الركاب انعدام الجاذبية. <b>وعيبها:</b> لا تعطي التجربة مدة طويلة، فهي لا تزيد على <span class="m">25 s</span> في كل مرة، ويكرر قائد الطائرة المناورة.</p></div>
+</div>
+<div class="pf"><span></span></div>
+</section>
+
+<!-- ===== page: book questions (lesson review) ===== -->
+<section class="page" data-ch="2">
+<div class="rh"><svg><use href="#logo"/></svg><b>بحر الفيزياء</b><span class="sp"></span><span>الدرس 2-2 · أسئلة الكتاب</span></div>
+<div class="body">
+<h2 class="sh" data-topic="مراجعة الدرس"><span class="no">✓</span>مراجعة الدرس محلولة<em>Lesson review</em><span class="bk">📖 الكتاب ص 30</span></h2>
+<p><span class="tg book">أسئلة الكتاب</span> <b>أختبر معلوماتي</b></p>
+<div class="sl"><p class="qq"><i>1</i>على ماذا تعتمد قوة الجذب المتبادلة بين الأجسام؟</p><div class="aa"><p>على <b>كتلتي الجسمين</b> (طردياً مع حاصل ضربهما)، وعلى <b>البعد بين مركزيهما</b> (عكسياً مع مربعه).</p></div></div>
+<div class="sl"><p class="qq"><i>2</i>ما سبب الاختلاف الظاهر في سرعة الأجسام عند سقوطها في الهواء؟</p><div class="aa"><p><b>مقاومة الهواء</b> وقوة الاحتكاك، إذ تؤثر في الأجسام الخفيفة أكثر من الثقيلة. أما في الفراغ فتسقط جميعها بالسرعة نفسها.</p></div></div>
+<div class="sl"><p class="qq"><i>3</i>ما الذي يُبقي القمر على مداره حول الأرض؟</p><div class="aa"><p>قوة الجذب المتبادلة بين الأرض والقمر (جاذبية الأرض للقمر) حسب قانون الجذب العام.</p></div></div>
+<div class="sl"><p class="qq"><i>4</i>اكتب نص قانون الجذب العام لنيوتن.</p><div class="aa"><p>أي جسمين في الكون يجذب أحدهما الآخر بقوة متبادلة تتناسب طردياً مع حاصل ضرب كتلتيهما، وعكسياً مع مربع البعد بين مركزيهما.</p></div></div>
+<div class="sl"><p class="qq"><i>5</i>ناقش العبارة: «وزن الجسم يزداد بزيادة كتلته».</p><div class="aa"><p>العبارة <b>صحيحة</b>؛ لأن <span class="f">w = m g</span>، و<span class="f">g</span> ثابت في المكان نفسه، فيتناسب الوزن طردياً مع الكتلة: إذا تضاعفت الكتلة تضاعف الوزن.</p></div></div>
+<p style="margin-top:10px"><span class="tg book">أسئلة الكتاب</span> <b>التفكير الناقد</b></p>
+<div class="sl"><p class="qq"><i>1</i>ما التعجيل الذي تمتلكه الأجسام الساقطة على سطح القمر؟</p><div class="aa"><p>تعجيل جاذبية القمر، وهو نحو <b>سدس</b> تعجيل الجاذبية الأرضية: <span class="m">9.8 ÷ 6 ≈ 1.63 N/kg</span>.</p></div></div>
+<div class="sl"><p class="qq"><i>2</i>قارن بين قوة الجاذبية وقوة الجذب المغناطيسية.</p><div class="aa"><table class="t sm ar" style="margin:2px 0 0"><tr><th>قوة الجاذبية</th><th>قوة الجذب المغناطيسية</th></tr>
+<tr><td>تنشأ بين أي جسمين لهما كتلة</td><td>تنشأ بين المغانط، أو بين مغناطيس ومواد مغناطيسية كالحديد</td></tr>
+<tr><td>تجاذب فقط</td><td>تجاذب أو تنافر</td></tr>
+<tr><td colspan="2" style="text-align:center">كلتاهما تؤثر عن بُعد من دون تلامس</td></tr></table></div></div>
+<div class="sl"><p class="qq"><i>3</i>افترض أن جسماً لا يتحرك، ما القوة التي تؤثر فيه؟ وضّح ذلك.</p><div class="aa"><p>تؤثر فيه قوتان: <b>وزنه</b> نحو الأسفل، و<b>قوة رد فعل السطح</b> نحو الأعلى، وهما متساويتان مقداراً ومتعاكستان اتجاهاً، فمحصلتهما صفر ويبقى ساكناً، مثل كتاب على منضدة.</p></div></div>
+<div class="sl"><p class="qq"><i>4</i>إذا أسقطنا ورقة مضغوطة وأخرى مسطحة على سطح القمر في الوقت نفسه، ماذا تتوقع أن يحدث؟</p><div class="aa"><p>تصلان إلى سطح القمر <b>في الوقت نفسه</b>؛ لعدم وجود هواء حول القمر، فلا توجد مقاومة هواء وتسقطان سقوطاً حراً.</p></div></div>
+</div>
+<div class="pf"><span></span></div>
+</section>
+
+<!-- ===== page: chapter review items on gravity ===== -->
+<section class="page" data-ch="2">
+<div class="rh"><svg><use href="#logo"/></svg><b>بحر الفيزياء</b><span class="sp"></span><span>الدرس 2-2 · أسئلة الفصل الخاصة بالجاذبية</span></div>
+<div class="body">
+<h2 class="sh" data-topic="أسئلة الفصل عن الجاذبية"><span class="no">✓</span>من مراجعة الفصل الثاني<em>Chapter review</em><span class="bk">📖 الكتاب ص 32–33</span></h2>
+<p class="src" style="margin-bottom:8px">الأسئلة المتعلقة بدرس الجاذبية فقط. أما أسئلة قوانين نيوتن فتأتي مع الدرس الأول.</p>
+<div class="sl"><p class="qq"><i>س1</i>أكمل العبارات بما يناسبها:</p><div class="aa">
+<p>2- إذا رميت كرة إلى الأعلى تعود إلى الأرض، وهذا مثال على <span class="r">قانون الجذب العام</span>.</p>
+<p>4- السقوط الحر يحصل تحت تأثير <span class="r">الجاذبية الأرضية</span> فقط.</p>
+<p>5- تقل قوة الجاذبية بين جسمين إذا <span class="r">ازداد</span> البعد بين مركزيهما.</p></div></div>
+<div class="sl"><p class="qq"><i>س3-4</i>ما الذي يُبقي الأرض على مدارها حول الشمس؟</p><div class="aa"><p>قوة الجذب المتبادلة بين الشمس والأرض (جاذبية الشمس للأرض)، ويظهر أثرها لكبر كتلة الشمس.</p></div></div>
+<div class="sl"><p class="qq"><i>س3-5</i>قارن بين كتلة جسم على سطح الأرض وكتلته على كوكب المشتري.</p><div class="aa"><p>الكتلتان <b>متساويتان</b>، لأن الكتلة مقدار المادة في الجسم ولا تتغير بتغير المكان. أما <b>الوزن</b> فيختلف، وهو على المشتري أكبر لأن جاذبيته أكبر.</p></div></div>
+<div class="sl"><p class="qq"><i>س3-6</i>ما السقوط الحر؟ <i style="background:#475569">س3-7</i> ما انعدام الوزن؟</p><div class="aa"><p><b>السقوط الحر:</b> حركة الأجسام بمسار خطي نحو مركز الأرض بتأثير الجاذبية الأرضية فقط وبتعجيل منتظم، ولا يحدث إلا في الفراغ.</p><p><b>انعدام الوزن:</b> مرور الجسم بحالة سقوط حر مستمر نحو الأرض مع انعدام القوى المعيقة له مثل مقاومة الهواء.</p></div></div>
+<div class="sl"><p class="qq"><i>س5</i>لماذا لا يظهر تأثير قوة رد فعل كرة عند سقوطها نحو الأرض بفعل الجاذبية الأرضية؟ وضّح ذلك.</p><div class="aa"><p>الكرة تجذب الأرض بقوة <b>مساوية</b> لوزنها (رد الفعل)، لكن كتلة الأرض <b>هائلة</b> مقارنة بكتلة الكرة، فيكون التعجيل الذي تكتسبه الأرض <span class="f">a = F / m</span> صغيراً جداً لا يُلاحظ.</p></div></div>
+<div class="sl"><p class="qq"><i>س6</i>ما مقدار وزن سيارة كتلتها <span class="m">1500 kg</span>؟</p><div class="aa"><p><span class="m">w = m g = 1500 × 9.8 = <b class="r">14700 N</b></span></p></div></div>
+<div class="sl"><p class="qq"><i>س7</i>لاحظ الشكل وأجب: 1- ماذا تتوقع أن يحصل لو قلّت الجاذبية الأرضية؟ 2- ما نص قانون الجذب العام؟ 3- علامَ تعتمد قوة الجذب بين جسمين؟</p><div class="aa">
+<p>1- يقل <b>وزن</b> الأجسام لأن <span class="f">w = m g</span>، فتسقط ببطء أكبر ويسهل رفعها، وتبقى <b>كتلتها</b> كما هي. ولو انعدمت الجاذبية تماماً لطفت الأجسام كما في الشكل.</p>
+<p>2- أي جسمين في الكون يجذب أحدهما الآخر بقوة متبادلة تتناسب طردياً مع حاصل ضرب كتلتيهما وعكسياً مع مربع البعد بين مركزيهما.</p>
+<p>3- على كتلتي الجسمين، وعلى البعد بين مركزيهما.</p></div></div>
+</div>
+<div class="pf"><span></span></div>
+</section>
+
+<!-- ===== page: repeated + general questions ===== -->
+<section class="page" data-ch="2">
+<div class="rh"><svg><use href="#logo"/></svg><b>بحر الفيزياء</b><span class="sp"></span><span>الدرس 2-2 · أسئلة مكررة وأسئلة عامة</span></div>
+<div class="body">
+<h2 class="sh" data-topic="أسئلة مكررة"><span class="no">★</span>أسئلة مكررة في الامتحانات<em>Frequent questions</em></h2>
+<details class="rv"><summary><span class="tg imp">أسئلة مكررة</span> علّل: يقل وزن الجسم كلما ارتفع عن سطح الأرض.</summary><p class="aa">لأن الوزن قوة جذب الأرض للجسم، وهذه القوة تقل بزيادة البعد عن مركز الأرض، فيقل <span class="f">g</span> ويقل الوزن، أما الكتلة فلا تتغير.</p></details>
+<details class="rv"><summary><span class="tg imp">أسئلة مكررة</span> علّل: تسقط الريشة والكرة معاً داخل أنبوب مفرغ من الهواء.</summary><p class="aa">لانعدام مقاومة الهواء، فيسقط الجسمان سقوطاً حراً بتأثير الجاذبية الأرضية فقط وبالتعجيل نفسه <span class="f">g</span>.</p></details>
+<details class="rv"><summary><span class="tg imp">أسئلة مكررة</span> ما المقصود بـ: الوزن، الفراغ، مركز الثقل، تعجيل الجاذبية الأرضية؟</summary><div class="aa"><p><b>الوزن:</b> قوة جاذبية الأرض للجسم. <b>الفراغ:</b> المكان الذي لا وجود للمادة فيه.</p><p><b>مركز الثقل:</b> النقطة التي تمر بها محصلة قوى جذب الأرض لجميع أجزاء الجسم مهما تغير وضعه. <b>تعجيل الجاذبية الأرضية:</b> التعجيل المنتظم الذي تسقط به الأجسام سقوطاً حراً، ومعدله <span class="m">9.8 N/kg</span>.</p></div></details>
+<details class="rv"><summary><span class="tg imp">أسئلة مكررة</span> طالب كتلته <span class="m">50 kg</span>. ما وزنه على الأرض؟ وما وزنه على القمر؟</summary><div class="aa"><p>على الأرض: <span class="m">w = m g = 50 × 9.8 = 490 N</span></p><p>على القمر: <span class="m">w = 490 ÷ 6 ≈ 81.7 N</span>، وكتلته تبقى <span class="m">50 kg</span>.</p></div></details>
+<details class="rv"><summary><span class="tg imp">أسئلة مكررة</span> جسم وزنه <span class="m">196 N</span>. ما كتلته؟ <span class="m">(g = 9.8 N/kg)</span></summary><p class="aa"><span class="m">m = w / g = 196 ÷ 9.8 = 20 kg</span></p></details>
+<details class="rv"><summary><span class="tg imp">أسئلة مكررة</span> ماذا يحدث لقوة الجذب بين جسمين إذا تضاعف البعد بين مركزيهما؟</summary><p class="aa">تقل إلى <b>الربع</b>؛ لأنها تتناسب عكسياً مع <b>مربع</b> البعد: <span class="m">2² = 4</span>.</p></details>
+<h2 class="sh" style="margin-top:12px!important" data-topic="أسئلة عامة"><span class="no">?</span>أسئلة عامة<em>Practice</em></h2>
+<div class="mcq"><p class="qq"><i>1</i>يُقاس وزن الجسم بـ:</p><div class="op"><span>الميزان ذي الكفتين</span><span class="ok">الميزان النابضي</span><span>المسطرة</span><span>ساعة التوقيت</span></div></div>
+<div class="mcq"><p class="qq"><i>2</i>جسم كتلته <span class="m">6 kg</span> على الأرض، كتلته على القمر:</p><div class="op"><span class="m">1 kg</span><span class="ok m">6 kg</span><span class="m">36 kg</span><span class="m">58.8 kg</span></div></div>
+<div class="mcq"><p class="qq"><i>3</i>يحدث السقوط الحر في:</p><div class="op"><span>الماء</span><span>الهواء</span><span class="ok">الفراغ</span><span>الزيت</span></div></div>
+<div class="mcq"><p class="qq"><i>4</i>يقع مركز ثقل الحلقة:</p><div class="op two"><span>على حافتها الخارجية</span><span class="ok">في مركزها خارج مادتها</span></div></div>
+<div class="mcq"><p class="qq"><i>5</i>وحدة قياس الوزن:</p><div class="op"><span class="m">kg</span><span class="ok m">N</span><span class="m">m/s</span><span class="m">J</span></div></div>
+</div>
+<div class="pf"><span></span></div>
+</section>
+
+</div></main>
+
+<div class="tools" role="toolbar" aria-label="أدوات الكتابة">
+<button data-mode="hand" title="تصفح"><svg viewBox="0 0 24 24"><path d="M18 11V6a2 2 0 0 0-4 0v5M14 10V4a2 2 0 0 0-4 0v6M10 10.5V6a2 2 0 0 0-4 0v8"/><path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.9-6-2.4l-3.6-3.6a2 2 0 0 1 2.8-2.8L7 15"/></svg></button>
+<button data-mode="pen" title="قلم"><svg viewBox="0 0 24 24"><path d="M17 3a2.8 2.8 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/></svg></button>
+<span class="sw"><i data-c="#1d4ed8" class="on" style="background:#1d4ed8"></i><i data-c="#dc2626" style="background:#dc2626"></i><i data-c="#111827" style="background:#111827"></i><i data-c="#15803d" style="background:#15803d"></i></span>
+<button data-mode="hl" title="تظليل"><svg viewBox="0 0 24 24"><path d="m9 11-6 6v3h9l3-3"/><path d="m22 12-4.6 4.6a2 2 0 0 1-2.8 0l-5.2-5.2a2 2 0 0 1 0-2.8L14 4"/><path d="M3 22h18" stroke="#facc15" stroke-width="3"/></svg></button>
+<button data-mode="erase" title="ممحاة"><svg viewBox="0 0 24 24"><path d="m7 21-4.3-4.3a1 1 0 0 1 0-1.4l10-10a1 1 0 0 1 1.4 0l5.6 5.6a1 1 0 0 1 0 1.4L13 19"/><path d="M22 21H7M5 11l9 9"/></svg></button>
+<button id="bClear" title="مسح كتابة الصفحة"><svg viewBox="0 0 24 24"><path d="M3 6h18M8 6V4h8v2M6 6l1 15h10l1-15"/></svg></button>
+<span class="sep"></span>
+<button id="bUndo" title="تراجع"><svg viewBox="0 0 24 24"><path d="M9 14 4 9l5-5"/><path d="M4 9h11a5 5 0 0 1 0 10h-3"/></svg></button>
+<button id="bRedo" title="إعادة"><svg viewBox="0 0 24 24"><path d="m15 14 5-5-5-5"/><path d="M20 9H9a5 5 0 0 0 0 10h3"/></svg></button>
+<span class="sep"></span>
+<button id="bOut" title="تصغير"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M8 11h6"/></svg></button>
+<span class="pct" id="pct">100%</span>
+<button id="bIn" title="تكبير"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M8 11h6M11 8v6"/></svg></button>
+<button class="txt" id="bFitW">ملء العرض</button>
+<button class="txt" id="bFitP">صفحة كاملة</button>
+<span class="sep"></span>
+<button id="bSide" title="المصغّرات"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 3v18"/></svg></button>
+<button id="bPrint" title="طباعة"><svg viewBox="0 0 24 24"><path d="M6 9V3h12v6"/><rect x="3" y="9" width="18" height="8" rx="2"/><path d="M6 14h12v7H6z"/></svg></button>
+<button id="bFull" title="ملء الشاشة"><svg viewBox="0 0 24 24"><path d="M8 3H5a2 2 0 0 0-2 2v3M21 8V5a2 2 0 0 0-2-2h-3M3 16v3a2 2 0 0 0 2 2h3M16 21h3a2 2 0 0 0 2-2v-3"/></svg></button>
+</div>
+
+<script src="book.js?v=2"></script>
+<script src="labs.js?v=3"></script>
+</body>
+</html>
