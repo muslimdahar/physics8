@@ -205,6 +205,93 @@ energy:{t:'مختبر: تحوّلات الطاقة',s:'كرة تتدحرج عل�
       draw(x,state(x));if(t>20)return false})}
   reset();return()=>{if(run)run()}}},
 
+/* ---------- 10. levers ---------- */
+lever:{t:'مختبر: العتلات',s:'اختر نوع العتلة وغيّر المقاومة والذراعين، واحسب القوة اللازمة للاتزان',init(){
+  let kind=1,L=60,dL=20,dF=40,run=null;
+  const s=svgEl('0 0 600 330');
+  const TYPES={1:{n:'النوع الأول',ex:'المقص، الميزان ذو الكفتين'},2:{n:'النوع الثاني',ex:'مفتاح العلبة، كسارة البندق'},3:{n:'النوع الثالث',ex:'الكابسة الورقية، الملقط'}};
+  function geo(){/* positions along the bar (cm from left end of a 100 cm bar drawn 500 px) */
+    if(kind===1)return{p:50,f:50-dF,l:50+dL};
+    if(kind===2)return{p:0,l:dL,f:dF};
+    return{p:0,f:dF,l:dL}}
+  function draw(tilt){const G=geo(),X=c=>50+c*5,F=L*dL/dF;const y=175;
+    const arrow=(x,down,len,col,lab)=>down?`<line x1="${x}" y1="${y-len}" x2="${x}" y2="${y-14}" stroke="${col}" stroke-width="6"/><path d="M${x-9} ${y-16} l9 14 l9 -14z" fill="${col}"/>${lab2(x,y-len-30,col,lab)}`
+      :`<line x1="${x}" y1="${y+len}" x2="${x}" y2="${y+14}" stroke="${col}" stroke-width="6"/><path d="M${x-9} ${y+16} l9 -14 l9 14z" fill="${col}"/>${lab2(x,y+len+20,col,lab)}`;
+    const lab2=(x,yy,col,t)=>{const [a,b]=t.split('|');return `<text x="${x}" y="${yy}" text-anchor="middle" fill="${col}" font-size="14" font-family="IBM Plex Sans Arabic" font-weight="700">${a}</text>`+(b?`<text x="${x}" y="${yy+18}" text-anchor="middle" fill="${col}" font-size="15" font-family="Inter" font-weight="700">${b}</text>`:'')};
+    const fUp=kind!==1;   /* in classes 2 and 3 the force pulls upward */
+    s.innerHTML=`<g transform="rotate(${tilt} ${X(G.p)} ${y})"><rect x="50" y="${y-7}" width="500" height="14" rx="5" fill="#c08a4a" stroke="#f1d48a"/>
+      ${arrow(X(G.l),true,70,'#f87171','المقاومة|'+L+' N')}
+      ${fUp?arrow(X(G.f),false,70,'#4ade80','القوة|F'):arrow(X(G.f),true,70,'#4ade80','القوة|F')}</g>
+      <path d="M${X(G.p)-16} ${y+30} L${X(G.p)} ${y+7} L${X(G.p)+16} ${y+30}z" fill="#94a3b8"/><text x="${X(G.p)}" y="${y+50}" text-anchor="middle" fill="#cbd5e1" font-size="13" font-family="IBM Plex Sans Arabic">المرتكز</text>
+      <text x="300" y="30" text-anchor="middle" fill="#f1d48a" font-size="17" font-family="IBM Plex Sans Arabic">${TYPES[kind].n} · مثل: ${TYPES[kind].ex}</text>
+      <text x="300" y="315" text-anchor="middle" fill="#e8f6fa" font-size="16" font-family="Inter">F × ${dF} = ${L} × ${dL} &nbsp;→&nbsp; F = ${fx(F,2)} N</text>`}
+  const c1=card('نوع العتلة');radio(c1,[['1','الأول'],['2','الثاني'],['3','الثالث']],'1',k=>{kind=+k;fix();reset()});
+  let sL=null,sF=null;const c2=card('المقاومة والذراعان');slider(c2,'المقاومة (الحمل)',10,100,5,L,'N',v=>{L=v;reset()});
+  sL=slider(c2,'ذراع المقاومة',5,50,5,dL,'cm',v=>{dL=v;fix();reset()});sF=slider(c2,'ذراع القوة',5,50,5,dF,'cm',v=>{dF=v;fix();reset()});
+  let fixing=false;
+  function fix(){/* class 2: force arm longer than load arm; class 3: load arm longer (fulcrum at one end) */
+    if(fixing||!sL||!sF)return;fixing=true;
+    if(kind===2&&dF<=dL){if(dL>=50)sL.set(40);sF.set(Math.min(50,dL+10))}
+    if(kind===3&&dL<=dF){if(dF>=50)sF.set(40);sL.set(Math.min(50,dF+10))}
+    fixing=false}
+  const r=ro(card('القراءات'),[['f','القوة اللازمة F'],['ma','الفائدة الميكانيكية'],['g','نوع الربح']]);
+  sum('<b>قانون العتلات:</b> القوة × ذراعها = المقاومة × ذراعها. <b>الفائدة الميكانيكية</b> = المقاومة ÷ القوة = ذراع القوة ÷ ذراع المقاومة. إذا كانت أكبر من 1 نحصل على <b>ربح قوة</b>، وإذا كانت أصغر من 1 نحصل على <b>ربح سرعة</b>، ولا يمكن الحصول على الاثنين معاً.');
+  function reset(){if(run)run();run=null;const F=L*dL/dF,MA=dF/dL;draw(0);r.f.textContent=fx(F,2)+' N';r.ma.textContent=fx(MA,2);
+    r.g.textContent=MA>1?'ربح قوة':(MA<1?'ربح سرعة':'لا ربح قوة ولا سرعة')}
+  reset();}},
+
+/* ---------- 11. pulleys ---------- */
+pulley:{t:'مختبر: البكرات',s:'ارفع الثقل ببكرة ثابتة أو متحركة أو بالاثنتين معاً، وقارن القوة والفائدة الميكانيكية',init(){
+  let kind='fixed',L=200,run=null;
+  const s=svgEl('0 0 600 420');
+  const KIND={fixed:{n:'بكرة ثابتة',ma:1},move:{n:'بكرة متحركة',ma:2},both:{n:'ثابتة ومتحركة معاً',ma:2}};
+  function draw(p){const K=KIND[kind];const lift=p*60;const pull=lift*K.ma;let g='';
+    g+=`<rect x="80" y="20" width="440" height="14" fill="#475569"/>`;
+    const wheel=(x,y)=>`<circle cx="${x}" cy="${y}" r="26" fill="#0b2a43" stroke="#cbd5e1" stroke-width="4"/><circle cx="${x}" cy="${y}" r="5" fill="#cbd5e1"/>`;
+    const box=(x,y)=>`<rect x="${x-34}" y="${y}" width="68" height="54" rx="6" fill="#b45309" stroke="#f1d48a"/><text x="${x}" y="${y+33}" text-anchor="middle" fill="#fff" font-size="14" font-family="Inter" font-weight="700">${L} N</text>`;
+    const rope=(x1,y1,x2,y2)=>`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="#e5e7eb" stroke-width="3"/>`;
+    const down=(x,y,t)=>`<line x1="${x}" y1="${y}" x2="${x}" y2="${y+44}" stroke="#4ade80" stroke-width="6"/><path d="M${x-9} ${y+40} l9 14 l9 -14z" fill="#4ade80"/><text x="${x+14}" y="${y+36}" fill="#4ade80" font-size="15" font-family="Inter" font-weight="700">${t}</text>`;
+    const up=(x,y,t)=>`<line x1="${x}" y1="${y}" x2="${x}" y2="${y-44}" stroke="#4ade80" stroke-width="6"/><path d="M${x-9} ${y-40} l9 -14 l9 14z" fill="#4ade80"/><text x="${x+14}" y="${y-30}" fill="#4ade80" font-size="15" font-family="Inter" font-weight="700">${t}</text>`;
+    if(kind==='fixed'){const by=300-lift,hy=200+pull;
+      g+=rope(300,34,300,74)+wheel(300,100)+rope(274,100,274,by)+rope(326,100,326,hy)+box(274,by)+down(326,hy,'F = '+fx(L,0)+' N')}
+    else{const wy=(kind==='move'?300:260)-lift;
+      g+=rope(210,34,210,wy)+wheel(236,wy)+rope(236,wy,236,wy+30)+box(236,wy+30);
+      if(kind==='move'){const hy=250-pull;g+=rope(262,wy,262,hy)+up(262,hy,'F = '+fx(L/2,0)+' N')}
+      else{const hy=200+pull;g+=rope(288,34,288,74)+wheel(288,100)+rope(262,wy,262,100)+rope(314,100,314,hy)+down(314,hy,'F = '+fx(L/2,0)+' N')}}
+    g+=`<text x="300" y="405" text-anchor="middle" fill="#9fd8e0" font-size="14" font-family="IBM Plex Sans Arabic">ارتفع الثقل <tspan font-family="Inter">${fx(lift/100,2)} m</tspan> · سُحب الحبل <tspan font-family="Inter">${fx(pull/100,2)} m</tspan></text>`;
+    s.innerHTML=g}
+  const c1=card('نوع البكرة');radio(c1,Object.entries(KIND).map(([k,v])=>[k,v.n]),kind,k=>{kind=k;reset()});
+  const c2=card('الثقل');slider(c2,'المقاومة (وزن الثقل)',50,500,50,L,'N',v=>{L=v;reset()});
+  btns(c2,[[ic('play','ارفع الثقل'),go],[ic('reset','أعد'),reset,'alt']]);
+  const r=ro(card('القراءات'),[['f','القوة اللازمة F'],['ma','الفائدة الميكانيكية'],['d','اتجاه القوة']]);
+  sum('<b>البكرة الثابتة</b> محورها ثابت: القوة = المقاومة، والفائدة الميكانيكية = 1، وتُستعمل لتغيير اتجاه القوة. <b>البكرة المتحركة</b> تتحرك مع الثقل: القوة = نصف المقاومة، والفائدة الميكانيكية = 2، لكن نسحب الحبل مسافة ضعف ارتفاع الثقل. وتُستعمل الاثنتان معاً للحصول على ربح القوة مع تغيير اتجاهها.');
+  function out(){const K=KIND[kind];r.f.textContent=fx(L/K.ma,0)+' N';r.ma.textContent=K.ma;r.d.textContent=kind==='move'?'إلى الأعلى':'إلى الأسفل'}
+  function reset(){if(run)run();run=null;draw(0);out()}
+  function go(){reset();if(reduced){draw(1);return}run=anim(t=>{const p=Math.min(t/2.5,1);draw(p);if(p>=1)return false})}
+  reset();return()=>{if(run)run()}}},
+
+/* ---------- 12. inclined plane & efficiency ---------- */
+incline:{t:'مختبر: السطح المائل وكفاءة الآلة',s:'غيّر طول السطح وارتفاعه، وأضف الاحتكاك لترى كفاءة الآلة',init(){
+  let Ln=20,h=2,W=500,fr=0,run=null;
+  const s=svgEl('0 0 600 360');
+  function draw(p){const sc=Math.min(480/Ln,240/h);const x0=60,y0=300,ang=Math.asin(Math.min(h/Ln,1));const base=Math.sqrt(Math.max(Ln*Ln-h*h,0));
+    const X1=x0+base*sc,Y1=y0-h*sc;const bx=x0+(X1-x0)*p,by=y0+(Y1-y0)*p;const deg=-ang*180/Math.PI;
+    s.innerHTML=`<path d="M${x0} ${y0} L${X1} ${Y1} L${X1} ${y0} Z" fill="#1e5a80" stroke="#7dd3fc" stroke-width="2"/>
+    <g transform="translate(${bx},${by}) rotate(${deg})"><rect x="-4" y="-40" width="56" height="40" rx="5" fill="#b45309" stroke="#f1d48a"/><line x1="56" y1="-20" x2="110" y2="-20" stroke="#4ade80" stroke-width="6"/><path d="M110 -29 l14 9 l-14 9z" fill="#4ade80"/></g>
+    <text x="${(x0+X1)/2-14}" y="${(y0+Y1)/2-26}" fill="#cbd5e1" font-size="15" font-family="Inter" transform="rotate(${deg} ${(x0+X1)/2} ${(y0+Y1)/2})">L = ${Ln} m</text>
+    <text x="${X1+10}" y="${(y0+Y1)/2}" fill="#cbd5e1" font-size="15" font-family="Inter">h = ${h} m</text>
+    <line x1="${X1}" y1="${y0}" x2="${X1}" y2="${Y1}" stroke="#f1d48a" stroke-width="2" stroke-dasharray="5 4"/>`}
+  const c1=card('السطح المائل');slider(c1,'طول السطح L',4,30,1,Ln,'m',v=>{Ln=v;if(h>=Ln)h=Ln-1;reset()});slider(c1,'الارتفاع h',1,10,1,h,'m',v=>{h=Math.min(v,Ln-1);reset()});
+  slider(c1,'وزن الجسم (المقاومة)',100,1000,100,W,'N',v=>{W=v;reset()});
+  const c2=card('الاحتكاك');slider(c2,'قوة الاحتكاك على السطح',0,200,10,fr,'N',v=>{fr=v;reset()});
+  btns(c2,[[ic('play','اسحب الجسم'),go],[ic('reset','أعد'),reset,'alt']]);
+  const r=ro(card('القراءات'),[['ma','الفائدة الميكانيكية L/h'],['f','القوة اللازمة F'],['wi','الشغل المنجز F × L'],['wo','الشغل الناتج W × h'],['e','كفاءة الآلة']]);
+  sum('الفائدة الميكانيكية للسطح المائل = طوله ÷ ارتفاعه، فكلما كان أطول وأقل ارتفاعاً احتجنا قوة أقل. <b>الكفاءة</b> = الشغل الناتج ÷ الشغل المنجز <span class="m">× 100%</span>. من دون احتكاك تكون <span class="m">100%</span> (آلة مثالية، وهي غير موجودة عملياً)، ومع الاحتكاك يتحول جزء من الشغل إلى حرارة فتقل الكفاءة.');
+  function out(){const F=W*h/Ln+fr;const wi=F*Ln,wo=W*h;r.ma.textContent=fx(Ln/h,2);r.f.textContent=fx(F,1)+' N';r.wi.textContent=fx(wi,0)+' J';r.wo.textContent=fx(wo,0)+' J';r.e.textContent=fx(wo/wi*100,1)+' %'}
+  function reset(){if(run)run();run=null;draw(0);out()}
+  function go(){reset();if(reduced){draw(1);return}run=anim(t=>{const p=Math.min(t/2.5,1);draw(p*.85);if(p>=1)return false})}
+  reset();return()=>{if(run)run()}}},
+
 /* ---------- 1. free fall ---------- */
 freefall:{t:'مختبر: السقوط الحر ومقاومة الهواء',s:'أسقط جسمين معاً في الهواء، ثم في أنبوب مفرغ، ثم على سطح القمر',init(){
   const PAIRS={
