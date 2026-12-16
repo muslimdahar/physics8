@@ -117,6 +117,94 @@ newton3:{t:'مختبر: القانون الثالث لنيوتن',s:'متزلج�
       draw(Math.min(x1*PX,230),Math.min(x2*PX,230),t<T,v1,v2);if(t>4.5)return false})}
   reset();return()=>{if(run)run()}}},
 
+/* ---------- 7. work ---------- */
+work:{t:'مختبر: الشغل الفيزيائي',s:'اختر الحالة وغيّر القوة والإزاحة، ولاحظ متى تنجز القوة شغلاً',init(){
+  const CASES={
+    push:{n:'دفع صندوق أفقياً',along:true},
+    lift:{n:'رفع صندوق إلى الأعلى',along:true},
+    carry:{n:'حمل صندوق والمشي به',along:false},
+    wall:{n:'دفع جدار ثابت',along:true,stuck:true}};
+  let cs='push',F=20,X=3,run=null;
+  const s=svgEl('0 0 600 360');
+  function draw(p){const C=CASES[cs];const d=C.stuck?0:X*p;const PX=55;let g='';
+    g+=`<rect x="0" y="300" width="600" height="60" fill="#0b2a43"/><line x1="0" y1="300" x2="600" y2="300" stroke="#1e5a80" stroke-width="3"/>`;
+    if(cs==='push'){const x=60+d*PX;g+=`<rect x="${x}" y="230" width="80" height="70" rx="6" fill="#b45309" stroke="#f1d48a"/><line x1="${x-70}" y1="265" x2="${x-6}" y2="265" stroke="#f87171" stroke-width="6"/><path d="M${x-6} 255 l14 10 l-14 10z" fill="#f87171"/><text x="${x-40}" y="250" fill="#fecaca" font-size="15" font-family="Inter" text-anchor="middle">F = ${F} N</text>`;
+      if(p>0)g+=`<line x1="100" y1="325" x2="${100+d*PX}" y2="325" stroke="#38bdf8" stroke-width="4"/><text x="${100+d*PX/2}" y="348" fill="#7dd3fc" font-size="14" font-family="Inter" text-anchor="middle">X = ${fx(d,2)} m</text>`}
+    if(cs==='lift'){const y=230-d*PX*.55;g+=`<rect x="260" y="${y}" width="80" height="70" rx="6" fill="#b45309" stroke="#f1d48a"/><line x1="300" y1="${y-60}" x2="300" y2="${y-6}" stroke="#f87171" stroke-width="6"/><path d="M290 ${y-60} l10 -14 l10 14z" fill="#f87171"/><text x="350" y="${y-40}" fill="#fecaca" font-size="15" font-family="Inter">F = ${F} N ↑</text>
+      <line x1="230" y1="300" x2="230" y2="${300-d*PX*.55}" stroke="#38bdf8" stroke-width="4"/><text x="222" y="${300-d*PX*.3}" fill="#7dd3fc" font-size="14" font-family="Inter" text-anchor="end">X = ${fx(d,2)} m</text>`}
+    if(cs==='carry'){const x=80+X*p*PX;g+=`<rect x="${x}" y="190" width="70" height="50" rx="6" fill="#b45309" stroke="#f1d48a"/><line x1="${x+35}" y1="300" x2="${x+35}" y2="246" stroke="#f87171" stroke-width="6"/><path d="M${x+25} 252 l10 -14 l10 14z" fill="#f87171"/><text x="${x+45}" y="285" fill="#fecaca" font-size="15" font-family="Inter">F ↑</text>
+      <line x1="${x}" y1="160" x2="${x+70}" y2="160" stroke="#38bdf8" stroke-width="4"/><path d="M${x+70} 152 l14 8 l-14 8z" fill="#38bdf8"/><text x="${x+35}" y="148" fill="#7dd3fc" font-size="14" font-family="IBM Plex Sans Arabic" text-anchor="middle">اتجاه الحركة</text>`}
+    if(cs==='wall'){g+=`<rect x="380" y="60" width="60" height="240" fill="#64748b" stroke="#cbd5e1"/><line x1="290" y1="200" x2="372" y2="200" stroke="#f87171" stroke-width="6"/><path d="M372 190 l14 10 l-14 10z" fill="#f87171"/><text x="320" y="185" fill="#fecaca" font-size="15" font-family="Inter" text-anchor="middle">F = ${F} N</text><text x="410" y="330" fill="#9fd8e0" font-size="14" font-family="IBM Plex Sans Arabic" text-anchor="middle">الجدار لا يتحرك: X = 0</text>`}
+    s.innerHTML=g}
+  const c1=card('الحالة');radio(c1,Object.entries(CASES).map(([k,v])=>[k,v.n]),cs,k=>{cs=k;reset()});
+  const c2=card('القوة والإزاحة');slider(c2,'القوة F',5,100,5,F,'N',v=>{F=v;reset()});slider(c2,'الإزاحة X',1,8,.5,X,'m',v=>{X=v;reset()});
+  btns(c2,[[ic('play','نفّذ'),go],[ic('reset','أعد'),reset,'alt']]);
+  const r=ro(card('القراءات <span class="f">W = F × X</span>'),[['f','القوة F'],['x','الإزاحة باتجاه القوة'],['w','الشغل W'],['n','هل أُنجز شغل؟']]);
+  sum('تنجز القوة <b>شغلاً</b> عندما تحرّك الجسم <b>إزاحةً باتجاهها</b>: <span class="f">W = F × X</span>. إذا لم يتحرك الجسم (دفع الجدار)، أو كانت الحركة <b>عمودية</b> على القوة (حمل الصندوق والمشي به)، فالشغل يساوي صفراً.');
+  function out(p){const C=CASES[cs];const xa=(C.stuck||!C.along)?0:X;r.f.textContent=F+' N';r.x.textContent=fx(xa*(p>=1?1:p),2)+' m';const W=F*xa;r.w.textContent=(p>=1?fx(W,0):'–')+(p>=1?' J':'');r.n.textContent=p>=1?(W>0?'نعم':'لا (الشغل صفر)'):'–'}
+  function reset(){if(run)run();run=null;draw(0);out(0)}
+  function go(){reset();if(reduced){draw(1);out(1);return}run=anim(t=>{const p=Math.min(t/2,1);draw(p);if(p>=1){out(1);return false}})}
+  reset();return()=>{if(run)run()}}},
+
+/* ---------- 8. power ---------- */
+power:{t:'مختبر: القدرة',s:'شخصان يصعدان السلّم نفسه: قارن الشغل والزمن والقدرة',init(){
+  let m1=50,m2=50,t1=5,t2=8,h=6,run=null;const g=9.8;
+  const s=svgEl('0 0 600 380');
+  const N=10;
+  function stairs(x0,w){let p='';for(let i=0;i<N;i++){p+=`<rect x="${x0+i*w/N}" y="${330-(i+1)*25}" width="${w/N+.5}" height="${(i+1)*25}" fill="#1e5a80" stroke="#0b2a43"/>`}return p}
+  function person(x0,w,f,col){const i=Math.min(N-1,Math.floor(f*N));const x=x0+(i+.5)*w/N,y=330-(i+1)*25;return `<g transform="translate(${x},${y})"><circle cx="0" cy="-46" r="8" fill="${col}"/><path d="M0 -38 v22 M0 -16 l-7 16 M0 -16 l7 16 M0 -32 l-9 9 M0 -32 l9 9" stroke="${col}" stroke-width="5" stroke-linecap="round"/></g>`}
+  function draw(f1,f2){s.innerHTML=stairs(20,260)+stairs(320,260)+person(20,260,f1,'#38bdf8')+person(320,260,f2,'#f59e0b')+
+    `<text x="150" y="24" text-anchor="middle" fill="#7dd3fc" font-size="15" font-family="IBM Plex Sans Arabic">الأزرق</text><text x="150" y="44" text-anchor="middle" fill="#7dd3fc" font-size="14" font-family="Inter">${m1} kg · ${t1} s</text><text x="450" y="24" text-anchor="middle" fill="#fbbf24" font-size="15" font-family="IBM Plex Sans Arabic">البرتقالي</text><text x="450" y="44" text-anchor="middle" fill="#fbbf24" font-size="14" font-family="Inter">${m2} kg · ${t2} s</text>
+    <text x="300" y="360" text-anchor="middle" fill="#9fd8e0" font-size="14" font-family="IBM Plex Sans Arabic">ارتفاع السلّم <tspan font-family="Inter">${h} m</tspan></text>`}
+  const c1=card('الشخصان');slider(c1,'كتلة الأزرق',30,100,5,m1,'kg',v=>{m1=v;reset()});slider(c1,'زمن الأزرق',2,15,1,t1,'s',v=>{t1=v;reset()});
+  slider(c1,'كتلة البرتقالي',30,100,5,m2,'kg',v=>{m2=v;reset()});slider(c1,'زمن البرتقالي',2,15,1,t2,'s',v=>{t2=v;reset()});
+  slider(c1,'ارتفاع السلّم',2,12,1,h,'m',v=>{h=v;reset()});
+  btns(c1,[[ic('play','ابدأ الصعود'),go],[ic('reset','أعد'),reset,'alt']]);
+  const r=ro(card('القراءات <span class="f">P = W / t</span>'),[['w1','شغل الأزرق'],['w2','شغل البرتقالي'],['p1','قدرة الأزرق'],['p2','قدرة البرتقالي']]);
+  sum('الشغل الذي يبذله كل منهما في الصعود يساوي وزنه × ارتفاع السلّم. <b>القدرة</b> هي معدل الشغل المنجز خلال وحدة الزمن <span class="f">P = W / t</span>: من ينجز الشغل نفسه في <b>زمن أقل</b> تكون قدرته <b>أكبر</b>.');
+  function out(){const W1=m1*g*h,W2=m2*g*h;r.w1.textContent=fx(W1,0)+' J';r.w2.textContent=fx(W2,0)+' J';r.p1.textContent=fx(W1/t1,1)+' watt';r.p2.textContent=fx(W2/t2,1)+' watt'}
+  function reset(){if(run)run();run=null;draw(0,0);out()}
+  function go(){reset();if(reduced){draw(1,1);return}const k=Math.max(t1,t2)>6?6/Math.max(t1,t2):1;
+    run=anim(t=>{const tt=t/k;draw(Math.min(tt/t1,1),Math.min(tt/t2,1));if(tt>=Math.max(t1,t2))return false})}
+  reset();return()=>{if(run)run()}}},
+
+/* ---------- 9. energy conservation ---------- */
+energy:{t:'مختبر: تحوّلات الطاقة',s:'كرة تتدحرج على منحدر: شاهد الطاقة الكامنة تتحول إلى حركية',init(){
+  let m=2,H=5,fric=false,run=null;const g=9.8;
+  const s=svgEl('0 0 600 380');
+  /* track: y(x) for x in [0,1]; height fraction */
+  const hf=x=>.5+.5*Math.cos(Math.PI*x*2);    /* starts high, dips to 0 at middle, back up at end */
+  const X0=40,W=520,Y0=300,HP=220;
+  function draw(x,E){const PE=E.pe,KE=E.ke,Q=E.q,T=m*g*H;
+    let path='M'+Array.from({length:101},(_,i)=>{const u=i/100;return `${X0+u*W} ${Y0-hf(u)*HP}`}).join(' L');
+    const bx=X0+x*W,by=Y0-hf(x)*HP-12;
+    const bar=(xx,v,c,l)=>{const hh=v/T*150;return `<rect x="${xx}" y="${360-hh}" width="34" height="${hh}" fill="${c}"/><text x="${xx+17}" y="375" fill="#e8f6fa" font-size="12" text-anchor="middle" font-family="IBM Plex Sans Arabic">${l}</text>`};
+    s.innerHTML=`<path d="${path}" fill="none" stroke="#7dd3fc" stroke-width="5"/><circle cx="${bx}" cy="${by}" r="12" fill="#f1d48a" stroke="#b45309" stroke-width="2"/>
+    <g transform="translate(-255,-190)"><rect x="470" y="200" width="170" height="165" rx="10" fill="#031827" opacity=".7"/>${bar(480,PE,'#38bdf8','كامنة')}${bar(520,KE,'#f59e0b','حركية')}${bar(560,Q,'#ef4444','حرارة')}${bar(600,PE+KE+Q,'#22c55e','الكلية')}</g>`;
+    r.pe.textContent=fx(PE,0)+' J';r.ke.textContent=fx(KE,0)+' J';r.q.textContent=fx(Q,0)+' J';r.t.textContent=fx(PE+KE+Q,0)+' J'}
+  const c1=card('الكرة والمنحدر');slider(c1,'كتلة الكرة m',1,10,1,m,'kg',v=>{m=v;reset()});slider(c1,'ارتفاع البداية h',1,10,1,H,'m',v=>{H=v;reset()});
+  radio(c1,[['0','بلا احتكاك'],['1','مع احتكاك']],'0',k=>{fric=k==='1';reset()});
+  btns(c1,[[ic('play','أطلق الكرة'),go],[ic('reset','أعد'),reset,'alt']]);
+  const r=ro(card('الطاقة'),[['pe','الكامنة P.E'],['ke','الحركية K.E'],['q','حرارة (احتكاك)'],['t','الطاقة الكلية']]);
+  sum('في أعلى المنحدر طاقة الكرة <b>كامنة</b> <span class="f">P.E = m g h</span>. عند نزولها تتحول إلى <b>حركية</b>، ثم تعود كامنة عند صعودها. ومن دون احتكاك تبقى <b>الطاقة الكلية ثابتة</b> (قانون حفظ الطاقة). ومع الاحتكاك يتحول جزء منها إلى <b>حرارة</b>، ولا تفنى.');
+  const LEN=10;   /* horizontal length of the track in metres */
+  const dh=x=>-.5*Math.PI*2*Math.sin(Math.PI*x*2);   /* d(hf)/dx */
+  let q=0;
+  const XS=.08,HS=hf(.08);   /* the ball starts a little way down the slope, at height h */
+  const state=x=>{const T=m*g*H;const pe=m*g*H*hf(x)/HS;return{pe:Math.min(pe,T),ke:Math.max(0,T-pe-q),q}};
+  function reset(){if(run)run();run=null;q=0;draw(XS,state(XS))}
+  function go(){reset();let x=XS,dir=1,stopped=false;const f=fric?.1*m*g:0;
+    if(reduced){draw(.5,state(.5));return}
+    run=anim(t=>{for(let k=0;k<40;k++){const dt=1/2400;const E=state(x);const v=Math.sqrt(2*E.ke/m);
+        const dsdx=Math.sqrt(LEN*LEN+Math.pow(H/HS*dh(x),2));let dx=(v*dt)/dsdx;if(v<.05)dx=.00004;   /* nudge off turning points */
+        const nx=x+dir*dx;const ds=Math.abs(nx-x)*dsdx;const nq=q+f*ds;
+        if(m*g*H-m*g*H*hf(nx)/HS-nq<0){dir=-dir;continue}
+        x=Math.min(1,Math.max(0,nx));q=nq;if(x>=1||x<=0)dir=-dir;
+        if(fric&&m*g*H-q<m*g*H*.02){stopped=true;break}}
+      if(stopped){x=.5;q=m*g*H;draw(.5,{pe:0,ke:0,q:m*g*H});return false}
+      draw(x,state(x));if(t>20)return false})}
+  reset();return()=>{if(run)run()}}},
+
 /* ---------- 1. free fall ---------- */
 freefall:{t:'مختبر: السقوط الحر ومقاومة الهواء',s:'أسقط جسمين معاً في الهواء، ثم في أنبوب مفرغ، ثم على سطح القمر',init(){
   const PAIRS={
