@@ -75,10 +75,10 @@ inertia:{t:'مختبر: القصور الذاتي',s:'اسحب الورقة من
 newton2:{t:'مختبر: القانون الثاني لنيوتن',s:'غيّر القوة المؤثرة وكتلة العربة، وشاهد كيف يتغير التعجيل',init(){
   let F=20,m=10,run=null;
   const s=svgEl('0 0 600 300');
-  function draw(x,v){const a=F/m,L=Math.min(150,F*2.2);
+  function draw(x,v){const a=F/m,L=Math.min(48,6+F*0.7);
     s.innerHTML=`<rect x="0" y="210" width="600" height="14" fill="#1e5a80"/>
-    ${Array.from({length:7},(_,i)=>`<line x1="${40+i*85}" y1="224" x2="${40+i*85}" y2="236" stroke="#7dd3fc"/><text x="${40+i*85}" y="252" fill="#9fd8e0" font-size="12" text-anchor="middle" font-family="Inter">${i*2} m</text>`).join('')}
-    <g transform="translate(${40+x*42.5},0)"><rect x="0" y="${170-Math.min(50,m*1.2)}" width="90" height="${30+Math.min(50,m*1.2)}" rx="6" fill="#0e7490" stroke="#7dd3fc"/>
+    ${Array.from({length:7},(_,i)=>`<line x1="${40+i*65}" y1="224" x2="${40+i*65}" y2="236" stroke="#7dd3fc"/><text x="${40+i*65}" y="252" fill="#9fd8e0" font-size="12" text-anchor="middle" font-family="Inter">${i*2} m</text>`).join('')}
+    <g transform="translate(${40+x*32.5},0)"><rect x="0" y="${170-Math.min(50,m*1.2)}" width="90" height="${30+Math.min(50,m*1.2)}" rx="6" fill="#0e7490" stroke="#7dd3fc"/>
     <text x="45" y="${195}" text-anchor="middle" fill="#fff" font-size="15" font-family="Inter" font-weight="700">${m} kg</text>
     <circle cx="20" cy="205" r="9" fill="#334155"/><circle cx="70" cy="205" r="9" fill="#334155"/>
     <line x1="92" y1="180" x2="${92+L}" y2="180" stroke="#f87171" stroke-width="6"/><path d="M${92+L} 170 l18 10 l-18 10z" fill="#f87171"/>
@@ -153,12 +153,13 @@ freefall:{t:'مختبر: السقوط الحر ومقاومة الهواء',s:'�
   btns(c3,[[ic('play','أسقط الجسمين'),drop],[ic('reset','أعد'),reset,'alt']]);
   const r=ro(card('القراءات'),[['a','زمن الجسم الأول'],['b','زمن الجسم الثاني'],['d','الفرق بينهما'],['g','التعجيل g']]);
   sum('في <b>الهواء</b> تؤثر مقاومة الهواء في الجسم الخفيف أكثر فيصل متأخراً. في <b>الأنبوب المفرغ</b> وعلى <b>القمر</b> لا يوجد هواء، فيسقط الجسمان <b>سقوطاً حراً</b> ويصلان معاً مهما اختلفت كتلتاهما. وعلى القمر يسقطان أبطأ لأن تعجيل جاذبيته نحو سدس تعجيل الأرض.');
-  function show(){const P=PAIRS[pair];r.a.textContent=fx(res.a.t)+' s';r.b.textContent=fx(res.b.t)+' s';r.d.textContent=fx(Math.abs(res.a.t-res.b.t))+' s';r.g.textContent=ENV[env].g+' N/kg'}
+  function show(){const ta=+fx(res.a.t),tb=+fx(res.b.t);r.a.textContent=fx(ta)+' s';r.b.textContent=fx(tb)+' s';r.d.textContent=fx(Math.abs(ta-tb))+' s';r.g.textContent=ENV[env].g+' N/kg'}
   function reset(){if(run)run();run=null;res=null;draw(0,0);Object.values(r).forEach(x=>x.textContent='–');r.g.textContent=ENV[env].g+' N/kg'}
   function drop(){reset();const P=PAIRS[pair];res={a:sim(P.a),b:sim(P.b)};
     if(reduced){draw(h,h);show();return}
     const T=Math.max(res.a.t,res.b.t),k=T>6?6/T:1;   /* speed up very slow falls */
-    run=anim(t=>{const tt=t/k;draw(at(res.a,tt),at(res.b,tt));if(tt>=T){show();return false}})}
+    
+    run=anim(t=>{const tt=t/k;draw(at(res.a,tt),at(res.b,tt));if(k<1)s.insertAdjacentHTML('beforeend',`<text x="295" y="${bot-12}" text-anchor="middle" fill="#fde68a" font-size="13" font-family="IBM Plex Sans Arabic">العرض أسرع من الحقيقة · الأزمنة في القراءات حقيقية</text>`);if(tt>=T){show();return false}})}
   reset();return()=>{if(run)run()}}},
 
 /* ---------- 2. mass and weight ---------- */
